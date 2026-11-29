@@ -4,8 +4,8 @@
    "task": "build",
    "ok": true,
    "summary": "index.html + reports/2026/week11.html; lineup changes 2, claims 8, signals 16, accuracy weeks 10",
-   "started_utc": "2026-11-28T22:31:56Z",
-   "finished_utc": "2026-11-28T22:31:57Z",
+   "started_utc": "2026-11-29T03:36:09Z",
+   "finished_utc": "2026-11-29T03:36:10Z",
    "error": null
   },
   "pull": {
@@ -39,9 +39,9 @@
   "auto-skip": {
    "task": "auto-skip",
    "ok": true,
-   "summary": "skipped at 2026-11-28T16:31:56-06:00",
-   "started_utc": "2026-11-28T22:31:56Z",
-   "finished_utc": "2026-11-28T22:31:56Z",
+   "summary": "skipped at 2026-11-28T21:36:09-06:00",
+   "started_utc": "2026-11-29T03:36:09Z",
+   "finished_utc": "2026-11-29T03:36:09Z",
    "error": null
   },
   "usage": {
@@ -54,24 +54,6 @@
   }
  },
  "runs": [
-  {
-   "task": "build",
-   "ok": true,
-   "summary": "index.html + reports/2026/week08.html; lineup changes 2, claims 8, signals 16, accuracy weeks 7",
-   "started_utc": "2026-11-11T19:05:06Z",
-   "finished_utc": "2026-11-11T19:05:09Z",
-   "error": null
-  },
-  {
-   "task": "pull",
-   "ok": true,
-   "summary": "completed wk 9, upcoming wk 10, waiver pool 669, matchup weeks 18, scored files 2, record check: median game ON: each team plays its opponent and the league median every week",
-   "started_utc": "2026-11-11T19:10:28Z",
-   "finished_utc": "2026-11-11T19:10:35Z",
-   "error": null,
-   "completed_week": 9,
-   "upcoming_week": 10
-  },
   {
    "task": "injuries",
    "ok": true,
@@ -1669,14 +1651,30 @@
    "started_utc": "2026-11-28T22:31:56Z",
    "finished_utc": "2026-11-28T22:31:57Z",
    "error": null
+  },
+  {
+   "task": "auto-skip",
+   "ok": true,
+   "summary": "skipped at 2026-11-28T21:36:09-06:00",
+   "started_utc": "2026-11-29T03:36:09Z",
+   "finished_utc": "2026-11-29T03:36:09Z",
+   "error": null
+  },
+  {
+   "task": "build",
+   "ok": true,
+   "summary": "index.html + reports/2026/week11.html; lineup changes 2, claims 8, signals 16, accuracy weeks 10",
+   "started_utc": "2026-11-29T03:36:09Z",
+   "finished_utc": "2026-11-29T03:36:10Z",
+   "error": null
   }
  ],
  "last_run": {
   "task": "build",
   "ok": true,
   "summary": "index.html + reports/2026/week11.html; lineup changes 2, claims 8, signals 16, accuracy weeks 10",
-  "started_utc": "2026-11-28T22:31:56Z",
-  "finished_utc": "2026-11-28T22:31:57Z",
+  "started_utc": "2026-11-29T03:36:09Z",
+  "finished_utc": "2026-11-29T03:36:10Z",
   "error": null
  }
 }
