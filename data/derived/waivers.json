@@ -1563,23 +1563,20 @@
      "pos_max": 0
     },
     {
-     "roster_id": 1,
-     "team": "tacocats",
-     "remaining": 23,
-     "score": 3.0,
+     "roster_id": 2,
+     "team": "Amateur Hour",
+     "remaining": 81,
+     "score": 2.5,
      "why": [
-      "owns Chimere Dike (Questionable), a TEN WR he could replace",
-      "just dropped Carnell Tate",
+      "starter ruled out or put on IR this week: A.J. Brown (Out), Michael Wilson (IR)",
       "has bid on a WR before"
      ],
-     "usual_bid": 12,
+     "usual_bid": 3,
      "repeated": [
-      13,
-      12,
-      9,
-      1
+      7,
+      3
      ],
-     "pos_max": 24
+     "pos_max": 7
     }
    ],
    "league_bid": 10,
