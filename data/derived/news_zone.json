@@ -1,7 +1,7 @@
 {
  "machine": {
   "date_central": "2026-12-04",
-  "age_hours": 0.0,
+  "age_hours": 6.9,
   "my_roster": [
    {
     "player_id": "5846",
@@ -847,6 +847,6 @@
   "source_key": "desktop-scheduled-task",
   "n_calls": 5,
   "stale": true,
-  "age_days": 22.7
+  "age_days": 23.0
  }
 }
