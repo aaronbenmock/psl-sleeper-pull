@@ -1,111 +1,29 @@
 {
  "machine": {
-  "date_central": "2026-11-18",
-  "age_hours": 371.5,
+  "date_central": "2026-12-04",
+  "age_hours": 0.0,
   "my_roster": [
-   {
-    "player_id": "5947",
-    "name": "Jakobi Meyers",
-    "pos": "WR",
-    "team": "JAX",
-    "slot": "FLEX",
-    "injury_status": "Questionable",
-    "injury_body_part": "Appendix",
-    "injury_start_date": null,
-    "injury_notes": null,
-    "practice_participation": null,
-    "practice_description": null,
-    "news_updated": "2026-11-18",
-    "depth_chart_order": 2,
-    "history": [
-     "2026-10-13: news updated 1791775223210 to 1791856205169",
-     "2026-10-28: news updated 1791856205169 to 1793027416439",
-     "2026-11-11: news updated 1793027416439 to 1794018007107",
-     "2026-11-18: injury status none to Questionable",
-     "2026-11-18: injury body part none to Appendix",
-     "2026-11-18: news updated 1794018007107 to 1795044955021"
-    ]
-   },
-   {
-    "player_id": "8126",
-    "name": "Wan'Dale Robinson",
-    "pos": "WR",
-    "team": "TEN",
-    "slot": "BN",
-    "injury_status": "IR",
-    "injury_body_part": "Ankle",
-    "injury_start_date": null,
-    "injury_notes": null,
-    "practice_participation": null,
-    "practice_description": null,
-    "news_updated": "2026-11-18",
-    "depth_chart_order": 6,
-    "history": []
-   },
-   {
-    "player_id": "12474",
-    "name": "Woody Marks",
-    "pos": "RB",
-    "team": "HOU",
-    "slot": "BN",
-    "injury_status": "Out",
-    "injury_body_part": "Concussion",
-    "injury_start_date": null,
-    "injury_notes": null,
-    "practice_participation": null,
-    "practice_description": null,
-    "news_updated": "2026-11-18",
-    "depth_chart_order": 3,
-    "history": [
-     "2026-11-11: injury body part Leg to none",
-     "2026-11-11: news updated 1792998314973 to 1794234029410",
-     "2026-11-18: injury status none to Out",
-     "2026-11-18: injury body part none to Concussion",
-     "2026-11-18: news updated 1794234029410 to 1795035654545",
-     "2026-11-18: depth chart order 1 to 3"
-    ]
-   },
-   {
-    "player_id": "2133",
-    "name": "Davante Adams",
-    "pos": "WR",
-    "team": "LAR",
-    "slot": "IR",
-    "injury_status": "IR",
-    "injury_body_part": "Hamstring",
-    "injury_start_date": null,
-    "injury_notes": "Surgery",
-    "practice_participation": null,
-    "practice_description": null,
-    "news_updated": "2026-11-15",
-    "depth_chart_order": 5,
-    "history": [
-     "2026-10-28: depth chart order 2 to 6",
-     "2026-10-28: status Active to Inactive",
-     "2026-11-11: news updated 1792621851028 to 1794026406604",
-     "2026-11-11: depth chart order 6 to 4",
-     "2026-11-18: news updated 1794026406604 to 1794759028643",
-     "2026-11-18: depth chart order 4 to 5"
-    ]
-   },
    {
     "player_id": "5846",
     "name": "DK Metcalf",
     "pos": "WR",
     "team": "PIT",
-    "slot": "WR",
-    "injury_status": null,
-    "injury_body_part": null,
+    "slot": "FLEX",
+    "injury_status": "Questionable",
+    "injury_body_part": "Groin",
     "injury_start_date": null,
     "injury_notes": null,
     "practice_participation": null,
     "practice_description": null,
-    "news_updated": "2026-11-16",
+    "news_updated": "2026-12-03",
     "depth_chart_order": 1,
     "history": [
      "2026-10-28: news updated 1791771923118 to 1792981213452",
      "2026-11-11: news updated 1792981213452 to 1793595343094",
-     "2026-11-18: news updated 1793595343094 to 1794846338542"
+     "2026-11-18: news updated 1793595343094 to 1794846338542",
+     "2026-12-04: injury status none to Questionable",
+     "2026-12-04: injury body part none to Groin",
+     "2026-12-04: news updated 1794846338542 to 1796331657686"
     ]
    },
    {
@@ -114,41 +32,90 @@
     "pos": "WR",
     "team": "SF",
     "slot": "WR",
-    "injury_status": null,
-    "injury_body_part": null,
+    "injury_status": "Questionable",
+    "injury_body_part": "Shoulder",
     "injury_start_date": null,
     "injury_notes": null,
     "practice_participation": null,
     "practice_description": null,
-    "news_updated": "2026-11-16",
+    "news_updated": "2026-12-03",
     "depth_chart_order": 2,
     "history": [
-     "2026-11-11: news updated 1793079029372 to 1794274544076",
-     "2026-11-11: depth chart order 7 to 9",
-     "2026-11-18: injury status Questionable to none",
      "2026-11-18: injury body part Hamstring to none",
      "2026-11-18: news updated 1794274544076 to 1794802833452",
-     "2026-11-18: depth chart order 9 to 2"
+     "2026-11-18: depth chart order 9 to 2",
+     "2026-12-04: injury status none to Questionable",
+     "2026-12-04: injury body part none to Shoulder",
+     "2026-12-04: news updated 1794802833452 to 1796335858167"
     ]
    },
    {
-    "player_id": "6813",
-    "name": "Jonathan Taylor",
-    "pos": "RB",
-    "team": "IND",
-    "slot": "RB",
-    "injury_status": null,
-    "injury_body_part": null,
+    "player_id": "5947",
+    "name": "Jakobi Meyers",
+    "pos": "WR",
+    "team": "JAX",
+    "slot": "FLEX",
+    "injury_status": "Questionable",
+    "injury_body_part": "Ankle",
     "injury_start_date": null,
     "injury_notes": null,
     "practice_participation": null,
     "practice_description": null,
-    "news_updated": "2026-11-18",
+    "news_updated": "2026-12-03",
     "depth_chart_order": 1,
     "history": [
-     "2026-10-28: news updated 1791763821843 to 1793202921421",
-     "2026-11-11: news updated 1793202921421 to 1794342618885",
-     "2026-11-18: news updated 1794342618885 to 1795030553714"
+     "2026-11-18: injury status none to Questionable",
+     "2026-11-18: injury body part none to Appendix",
+     "2026-11-18: news updated 1794018007107 to 1795044955021",
+     "2026-12-04: injury body part Appendix to Ankle",
+     "2026-12-04: news updated 1795044955021 to 1796341258956",
+     "2026-12-04: depth chart order 2 to 1"
+    ]
+   },
+   {
+    "player_id": "2133",
+    "name": "Davante Adams",
+    "pos": "WR",
+    "team": "LAR",
+    "slot": "BN",
+    "injury_status": "IR",
+    "injury_body_part": "Hamstring",
+    "injury_start_date": null,
+    "injury_notes": "Surgery",
+    "practice_participation": null,
+    "practice_description": null,
+    "news_updated": "2026-12-04",
+    "depth_chart_order": 6,
+    "history": [
+     "2026-11-11: news updated 1792621851028 to 1794026406604",
+     "2026-11-11: depth chart order 6 to 4",
+     "2026-11-18: news updated 1794026406604 to 1794759028643",
+     "2026-11-18: depth chart order 4 to 5",
+     "2026-12-04: news updated 1794759028643 to 1796363701684",
+     "2026-12-04: depth chart order 5 to 6"
+    ]
+   },
+   {
+    "player_id": "13346",
+    "name": "Denzel Boston",
+    "pos": "WR",
+    "team": "CLE",
+    "slot": "BN",
+    "injury_status": "Questionable",
+    "injury_body_part": "Quadriceps",
+    "injury_start_date": null,
+    "injury_notes": null,
+    "practice_participation": null,
+    "practice_description": null,
+    "news_updated": "2026-12-03",
+    "depth_chart_order": 2,
+    "history": [
+     "2026-11-18: injury body part Toe to none",
+     "2026-11-18: news updated 1794421228582 to 1794792032298",
+     "2026-12-04: injury status none to Questionable",
+     "2026-12-04: injury body part none to Quadriceps",
+     "2026-12-04: news updated 1794792032298 to 1796322656833",
+     "2026-12-04: depth chart order 1 to 2"
     ]
    },
    {
@@ -163,20 +130,20 @@
     "injury_notes": null,
     "practice_participation": null,
     "practice_description": null,
-    "news_updated": "2026-11-15",
+    "news_updated": "2026-11-29",
     "depth_chart_order": 1,
     "history": [
-     "2026-10-13: news updated 1791662105910 to 1791883809452",
      "2026-10-28: news updated 1791883809452 to 1792414808171",
      "2026-11-11: news updated 1792414808171 to 1794322550611",
-     "2026-11-18: news updated 1794322550611 to 1794780330968"
+     "2026-11-18: news updated 1794322550611 to 1794780330968",
+     "2026-12-04: news updated 1794780330968 to 1795990244847"
     ]
    },
    {
-    "player_id": "12495",
-    "name": "Ollie Gordon II",
+    "player_id": "12534",
+    "name": "Kyle Monangai",
     "pos": "RB",
-    "team": "MIA",
+    "team": "CHI",
     "slot": "RB",
     "injury_status": null,
     "injury_body_part": null,
@@ -184,15 +151,38 @@
     "injury_notes": null,
     "practice_participation": null,
     "practice_description": null,
-    "news_updated": "2026-11-18",
+    "news_updated": "2026-12-03",
+    "depth_chart_order": 2,
+    "history": [
+     "2026-11-18: injury status Out to none",
+     "2026-11-18: injury body part Toe to none",
+     "2026-11-18: injury notes Sprain to none",
+     "2026-11-18: news updated 1794183322490 to 1795042854835",
+     "2026-11-18: depth chart order 6 to 2",
+     "2026-12-04: news updated 1795042854835 to 1796277951309"
+    ]
+   },
+   {
+    "player_id": "11635",
+    "name": "Ladd McConkey",
+    "pos": "WR",
+    "team": "LAC",
+    "slot": "WR",
+    "injury_status": null,
+    "injury_body_part": null,
+    "injury_start_date": null,
+    "injury_notes": null,
+    "practice_participation": null,
+    "practice_description": null,
+    "news_updated": "2026-12-03",
     "depth_chart_order": 1,
     "history": [
-     "2026-10-15: news updated 1791816329623 to 1792034710262",
-     "2026-10-28: injury status Questionable to none",
-     "2026-10-28: injury body part Undisclosed to none",
-     "2026-10-28: news updated 1792034710262 to 1792966210785",
-     "2026-11-11: news updated 1792966210785 to 1794179722643",
-     "2026-11-18: news updated 1794179722643 to 1795016752518"
+     "2026-11-18: injury notes none to Spasms",
+     "2026-11-18: news updated 1794408325339 to 1794773730050",
+     "2026-12-04: injury status Questionable to none",
+     "2026-12-04: injury body part Back to none",
+     "2026-12-04: injury notes Spasms to none",
+     "2026-12-04: news updated 1794773730050 to 1796310955624"
     ]
    },
    {
@@ -200,22 +190,22 @@
     "name": "Rico Dowdle",
     "pos": "RB",
     "team": "PIT",
-    "slot": "FLEX",
+    "slot": "RB",
     "injury_status": null,
     "injury_body_part": null,
     "injury_start_date": null,
     "injury_notes": null,
     "practice_participation": null,
     "practice_description": null,
-    "news_updated": "2026-11-16",
+    "news_updated": "2026-12-03",
     "depth_chart_order": 2,
     "history": [
-     "2026-10-16: injury body part Toe to none",
      "2026-10-16: injury notes Dislocated to none",
      "2026-10-16: news updated 1792008908976 to 1792098932731",
      "2026-10-28: news updated 1792098932731 to 1792982113477",
      "2026-11-11: news updated 1792982113477 to 1794411025553",
-     "2026-11-18: news updated 1794411025553 to 1794846338529"
+     "2026-11-18: news updated 1794411025553 to 1794846338529",
+     "2026-12-04: news updated 1794846338529 to 1796322056607"
     ]
    },
    {
@@ -246,21 +236,22 @@
     "injury_notes": null,
     "practice_participation": null,
     "practice_description": null,
-    "news_updated": "2026-11-17",
+    "news_updated": "2026-11-30",
     "depth_chart_order": 2,
     "history": [
      "2026-10-15: news updated 1791777324031 to 1792009207348",
      "2026-10-16: news updated 1792009207348 to 1792127435069",
      "2026-10-28: news updated 1792127435069 to 1792980312618",
      "2026-11-11: news updated 1792980312618 to 1794196523939",
-     "2026-11-18: news updated 1794196523939 to 1794942645644"
+     "2026-11-18: news updated 1794196523939 to 1794942645644",
+     "2026-12-04: news updated 1794942645644 to 1796048450935"
     ]
    },
    {
-    "player_id": "9501",
-    "name": "DeMario Douglas",
+    "player_id": "13285",
+    "name": "Malachi Fields",
     "pos": "WR",
-    "team": "NE",
+    "team": "NYG",
     "slot": "BN",
     "injury_status": null,
     "injury_body_part": null,
@@ -268,36 +259,31 @@
     "injury_notes": null,
     "practice_participation": null,
     "practice_description": null,
-    "news_updated": "2026-11-18",
+    "news_updated": "2026-11-30",
+    "depth_chart_order": 2,
+    "history": []
+   },
+   {
+    "player_id": "12474",
+    "name": "Woody Marks",
+    "pos": "RB",
+    "team": "HOU",
+    "slot": "BN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "injury_start_date": null,
+    "injury_notes": null,
+    "practice_participation": null,
+    "practice_description": null,
+    "news_updated": "2026-11-30",
     "depth_chart_order": 2,
     "history": [
-     "2026-11-11: news updated 1793065526658 to 1794239128340",
-     "2026-11-11: depth chart order 2 to 1",
-     "2026-11-18: news updated 1794239128340 to 1794968748037",
-     "2026-11-18: depth chart order 1 to 2"
-    ]
-   },
-   {
-    "player_id": "13346",
-    "name": "Denzel Boston",
-    "pos": "WR",
-    "team": "CLE",
-    "slot": "BN",
-    "injury_status": null,
-    "injury_body_part": null,
-    "injury_start_date": null,
-    "injury_notes": null,
-    "practice_participation": null,
-    "practice_description": null,
-    "news_updated": "2026-11-16",
-    "depth_chart_order": 1,
-    "history": [
-     "2026-11-11: injury status none to Questionable",
-     "2026-11-11: injury body part none to Toe",
-     "2026-11-11: news updated 1792985713833 to 1794421228582",
-     "2026-11-18: injury status Questionable to none",
-     "2026-11-18: injury body part Toe to none",
-     "2026-11-18: news updated 1794421228582 to 1794792032298"
+     "2026-11-18: news updated 1794234029410 to 1795035654545",
+     "2026-11-18: depth chart order 1 to 3",
+     "2026-12-04: injury status Out to none",
+     "2026-12-04: injury body part Concussion to none",
+     "2026-12-04: news updated 1795035654545 to 1796022946569",
+     "2026-12-04: depth chart order 3 to 2"
     ]
    },
    {
@@ -312,15 +298,15 @@
     "injury_notes": null,
     "practice_participation": null,
     "practice_description": null,
-    "news_updated": "2026-11-16",
+    "news_updated": "2026-12-04",
     "depth_chart_order": 1,
     "history": [
-     "2026-10-28: status Inactive to Active",
      "2026-11-11: injury status Questionable to none",
      "2026-11-11: injury body part Knee - ACL to none",
      "2026-11-11: injury notes Surgery to none",
      "2026-11-11: news updated 1793035817305 to 1794411625681",
-     "2026-11-18: news updated 1794411625681 to 1794814535737"
+     "2026-11-18: news updated 1794411625681 to 1794814535737",
+     "2026-12-04: news updated 1794814535737 to 1796361901341"
     ]
    }
   ],
@@ -333,15 +319,31 @@
     "roster_id": 1,
     "team_name": "tacocats",
     "is_mine": false,
-    "slot": "BN",
+    "slot": "IR",
     "kind": "changed",
     "fields": {
+     "injury_status": {
+      "from": null,
+      "to": "Out"
+     },
+     "injury_body_part": {
+      "from": null,
+      "to": "Knee - Meniscus"
+     },
+     "injury_notes": {
+      "from": null,
+      "to": "Surgery"
+     },
      "news_updated": {
-      "from": 1794285345518,
-      "to": 1794842136618
+      "from": 1794842136618,
+      "to": 1796236201141
+     },
+     "depth_chart_order": {
+      "from": 2,
+      "to": 10
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "11576",
@@ -355,11 +357,11 @@
     "kind": "changed",
     "fields": {
      "news_updated": {
-      "from": 1794184222929,
-      "to": 1794800432628
+      "from": 1794800432628,
+      "to": 1796034349272
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "8155",
@@ -369,15 +371,15 @@
     "roster_id": 1,
     "team_name": "tacocats",
     "is_mine": false,
-    "slot": "RB",
+    "slot": "BN",
     "kind": "changed",
     "fields": {
      "news_updated": {
-      "from": 1794331850073,
-      "to": 1795015552249
+      "from": 1795015552249,
+      "to": 1796034049513
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "8183",
@@ -387,19 +389,27 @@
     "roster_id": 1,
     "team_name": "tacocats",
     "is_mine": false,
-    "slot": "QB",
+    "slot": "BN",
     "kind": "changed",
     "fields": {
+     "injury_status": {
+      "from": null,
+      "to": "Questionable"
+     },
+     "injury_body_part": {
+      "from": null,
+      "to": "Ankle"
+     },
      "news_updated": {
-      "from": 1794208525420,
-      "to": 1794801333529
+      "from": 1794801333529,
+      "to": 1796354100442
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
-    "player_id": "13279",
-    "name": "Carnell Tate",
+    "player_id": "12540",
+    "name": "Chimere Dike",
     "pos": "WR",
     "team": "TEN",
     "roster_id": 1,
@@ -408,29 +418,24 @@
     "slot": "FLEX",
     "kind": "changed",
     "fields": {
+     "injury_status": {
+      "from": null,
+      "to": "Questionable"
+     },
+     "injury_body_part": {
+      "from": null,
+      "to": "Shoulder"
+     },
      "news_updated": {
-      "from": 1794422126603,
-      "to": 1795041054815
+      "from": 1794892841668,
+      "to": 1796334959740
      },
      "depth_chart_order": {
-      "from": 7,
-      "to": 1
+      "from": 3,
+      "to": 2
      }
     },
-    "date": "2026-11-18"
-   },
-   {
-    "player_id": "10236",
-    "name": "Dalton Kincaid",
-    "pos": "TE",
-    "team": "BUF",
-    "roster_id": 1,
-    "team_name": "tacocats",
-    "is_mine": false,
-    "slot": "FLEX",
-    "kind": "new_on_roster",
-    "fields": {},
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "4217",
@@ -440,37 +445,15 @@
     "roster_id": 1,
     "team_name": "tacocats",
     "is_mine": false,
-    "slot": "BN",
+    "slot": "FLEX",
     "kind": "changed",
     "fields": {
      "news_updated": {
-      "from": 1794206726810,
-      "to": 1795019452639
+      "from": 1795019452639,
+      "to": 1796021148063
      }
     },
-    "date": "2026-11-18"
-   },
-   {
-    "player_id": "13293",
-    "name": "Ja'Kobi Lane",
-    "pos": "WR",
-    "team": "BAL",
-    "roster_id": 1,
-    "team_name": "tacocats",
-    "is_mine": false,
-    "slot": "BN",
-    "kind": "changed",
-    "fields": {
-     "news_updated": {
-      "from": 1794260447421,
-      "to": 1794921345304
-     },
-     "depth_chart_order": {
-      "from": 3,
-      "to": 2
-     }
-    },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "9221",
@@ -484,11 +467,47 @@
     "kind": "changed",
     "fields": {
      "news_updated": {
-      "from": 1794183623879,
-      "to": 1794782732473
+      "from": 1794782732473,
+      "to": 1795747222706
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
+   },
+   {
+    "player_id": "8148",
+    "name": "Jameson Williams",
+    "pos": "WR",
+    "team": "DET",
+    "roster_id": 1,
+    "team_name": "tacocats",
+    "is_mine": false,
+    "slot": "WR",
+    "kind": "changed",
+    "fields": {
+     "news_updated": {
+      "from": 1794783332837,
+      "to": 1796229960254
+     }
+    },
+    "date": "2026-12-04"
+   },
+   {
+    "player_id": "11566",
+    "name": "Jayden Daniels",
+    "pos": "QB",
+    "team": "WAS",
+    "roster_id": 1,
+    "team_name": "tacocats",
+    "is_mine": false,
+    "slot": "QB",
+    "kind": "changed",
+    "fields": {
+     "news_updated": {
+      "from": 1794950746399,
+      "to": 1796053851767
+     }
+    },
+    "date": "2026-12-04"
    },
    {
     "player_id": "13281",
@@ -498,49 +517,27 @@
     "roster_id": 1,
     "team_name": "tacocats",
     "is_mine": false,
-    "slot": "WR",
-    "kind": "changed",
-    "fields": {
-     "injury_status": {
-      "from": null,
-      "to": "Questionable"
-     },
-     "injury_body_part": {
-      "from": null,
-      "to": "Chest"
-     },
-     "news_updated": {
-      "from": 1794196225299,
-      "to": 1795038054596
-     },
-     "depth_chart_order": {
-      "from": 3,
-      "to": 2
-     }
-    },
-    "date": "2026-11-18"
-   },
-   {
-    "player_id": "11635",
-    "name": "Ladd McConkey",
-    "pos": "WR",
-    "team": "LAC",
-    "roster_id": 1,
-    "team_name": "tacocats",
-    "is_mine": false,
     "slot": "BN",
     "kind": "changed",
     "fields": {
-     "injury_notes": {
-      "from": null,
-      "to": "Spasms"
+     "injury_status": {
+      "from": "Questionable",
+      "to": null
+     },
+     "injury_body_part": {
+      "from": "Chest",
+      "to": null
      },
      "news_updated": {
-      "from": 1794408325339,
-      "to": 1794773730050
+      "from": 1795038054596,
+      "to": 1795997745626
+     },
+     "depth_chart_order": {
+      "from": 2,
+      "to": 3
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "12519",
@@ -553,20 +550,30 @@
     "slot": "WR",
     "kind": "changed",
     "fields": {
-     "injury_status": {
-      "from": "Questionable",
-      "to": null
-     },
-     "injury_body_part": {
-      "from": "Undisclosed",
-      "to": null
-     },
      "news_updated": {
-      "from": 1794220228201,
-      "to": 1795041954886
+      "from": 1795041954886,
+      "to": 1796262649414
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
+   },
+   {
+    "player_id": "12495",
+    "name": "Ollie Gordon II",
+    "pos": "RB",
+    "team": "MIA",
+    "roster_id": 1,
+    "team_name": "tacocats",
+    "is_mine": false,
+    "slot": "RB",
+    "kind": "changed",
+    "fields": {
+     "news_updated": {
+      "from": 1795016752518,
+      "to": 1796339159756
+     }
+    },
+    "date": "2026-12-04"
    },
    {
     "player_id": "12481",
@@ -579,16 +586,20 @@
     "slot": "FLEX",
     "kind": "changed",
     "fields": {
-     "news_updated": {
-      "from": 1794347119349,
-      "to": 1795040156246
+     "injury_status": {
+      "from": null,
+      "to": "Questionable"
      },
-     "depth_chart_order": {
-      "from": 7,
-      "to": 1
+     "injury_body_part": {
+      "from": null,
+      "to": "Calf"
+     },
+     "news_updated": {
+      "from": 1795040156246,
+      "to": 1796335259744
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "9224",
@@ -602,11 +613,11 @@
     "kind": "changed",
     "fields": {
      "news_updated": {
-      "from": 1794167122644,
-      "to": 1794844838212
+      "from": 1794844838212,
+      "to": 1796310355243
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "8112",
@@ -620,19 +631,19 @@
     "kind": "changed",
     "fields": {
      "injury_status": {
-      "from": null,
-      "to": "Questionable"
+      "from": "Questionable",
+      "to": null
      },
      "injury_body_part": {
-      "from": null,
-      "to": "Head"
+      "from": "Head",
+      "to": null
      },
      "news_updated": {
-      "from": 1794185422680,
-      "to": 1794856537988
+      "from": 1794856537988,
+      "to": 1795998644095
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "8131",
@@ -646,11 +657,11 @@
     "kind": "changed",
     "fields": {
      "news_updated": {
-      "from": 1794230729225,
-      "to": 1794973248264
+      "from": 1794973248264,
+      "to": 1796311255460
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "11565",
@@ -660,15 +671,15 @@
     "roster_id": 6,
     "team_name": "ScampDaddy",
     "is_mine": false,
-    "slot": "QB",
+    "slot": "BN",
     "kind": "changed",
     "fields": {
      "news_updated": {
-      "from": 1794346819391,
-      "to": 1794848737269
+      "from": 1794848737269,
+      "to": 1796140851064
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "7564",
@@ -682,11 +693,11 @@
     "kind": "changed",
     "fields": {
      "news_updated": {
-      "from": 1794167122631,
-      "to": 1794844838262
+      "from": 1794844838262,
+      "to": 1795998346234
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "13286",
@@ -699,12 +710,20 @@
     "slot": "BN",
     "kind": "changed",
     "fields": {
+     "injury_status": {
+      "from": null,
+      "to": "Questionable"
+     },
+     "injury_body_part": {
+      "from": null,
+      "to": "Knee"
+     },
      "news_updated": {
-      "from": 1794204326928,
-      "to": 1794814535721
+      "from": 1794814535721,
+      "to": 1796362801602
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "7588",
@@ -718,11 +737,29 @@
     "kind": "changed",
     "fields": {
      "news_updated": {
-      "from": 1794234628078,
-      "to": 1794802233501
+      "from": 1794802233501,
+      "to": 1796268350101
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
+   },
+   {
+    "player_id": "12508",
+    "name": "Jaxson Dart",
+    "pos": "QB",
+    "team": "NYG",
+    "roster_id": 6,
+    "team_name": "ScampDaddy",
+    "is_mine": false,
+    "slot": "IR",
+    "kind": "changed",
+    "fields": {
+     "depth_chart_order": {
+      "from": 4,
+      "to": 3
+     }
+    },
+    "date": "2026-12-04"
    },
    {
     "player_id": "1479",
@@ -736,15 +773,11 @@
     "kind": "changed",
     "fields": {
      "news_updated": {
-      "from": 1794416126135,
-      "to": 1795020052690
-     },
-     "depth_chart_order": {
-      "from": 5,
-      "to": 3
+      "from": 1795020052690,
+      "to": 1796095248288
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "8134",
@@ -758,11 +791,11 @@
     "kind": "changed",
     "fields": {
      "news_updated": {
-      "from": 1794319250719,
-      "to": 1795017652602
+      "from": 1795017652602,
+      "to": 1796275850985
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "1166",
@@ -772,19 +805,15 @@
     "roster_id": 6,
     "team_name": "ScampDaddy",
     "is_mine": false,
-    "slot": "BN",
+    "slot": "QB",
     "kind": "changed",
     "fields": {
      "news_updated": {
-      "from": 1794340520204,
-      "to": 1795011652013
-     },
-     "depth_chart_order": {
-      "from": 2,
-      "to": 1
+      "from": 1795011652013,
+      "to": 1796010945421
      }
     },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    },
    {
     "player_id": "11783",
@@ -798,36 +827,14 @@
     "kind": "changed",
     "fields": {
      "news_updated": {
-      "from": 1794276944722,
-      "to": 1794842136603
-     },
-     "depth_chart_order": {
-      "from": 2,
-      "to": 3
+      "from": 1794842136603,
+      "to": 1796192756011
      }
     },
-    "date": "2026-11-18"
-   },
-   {
-    "player_id": "9228",
-    "name": "Bryce Young",
-    "pos": "QB",
-    "team": "CAR",
-    "roster_id": 11,
-    "team_name": "RafiBomb",
-    "is_mine": false,
-    "slot": "QB",
-    "kind": "changed",
-    "fields": {
-     "news_updated": {
-      "from": 1794188124536,
-      "to": 1795038354481
-     }
-    },
-    "date": "2026-11-18"
+    "date": "2026-12-04"
    }
   ],
-  "n_tracked": 180,
+  "n_tracked": 182,
   "source": "Sleeper /v1/players/nfl injury fields, pulled once daily, diffed against the prior day"
  },
  "synthesis": {

@@ -2,38 +2,27 @@
  "week": 11,
  "first_recorded_utc": "2026-11-19T00:01:05Z",
  "source": "live build",
- "updated_utc": "2026-12-04T11:28:42Z",
+ "updated_utc": "2026-12-04T12:39:48Z",
  "start_sit": [
   {
    "type": "start_sit",
    "kind": "change",
-   "player_id": "5872",
-   "name": "Deebo Samuel Sr.",
-   "alt_id": "12474",
-   "alt_name": "Woody Marks",
-   "expected": 9.39,
-   "alt_expected": 0.0,
-   "started": false
-  },
-  {
-   "type": "start_sit",
-   "kind": "change",
-   "player_id": "7021",
-   "name": "Rico Dowdle",
+   "player_id": "12534",
+   "name": "Kyle Monangai",
    "alt_id": "9753",
    "alt_name": "Zach Charbonnet",
-   "expected": 7.76,
+   "expected": 9.2,
    "alt_expected": 0.0,
    "started": false
   },
   {
    "type": "start_sit",
    "kind": "close_call",
-   "player_id": "7021",
-   "name": "Rico Dowdle",
+   "player_id": "5846",
+   "name": "DK Metcalf",
    "alt_id": "5045",
    "alt_name": "Courtland Sutton",
-   "expected": 7.76,
+   "expected": 7.61,
    "alt_expected": 6.78,
    "started": false
   },
@@ -46,6 +35,17 @@
    "alt_name": "Courtland Sutton",
    "expected": 6.79,
    "alt_expected": 6.78,
+   "started": false
+  },
+  {
+   "type": "start_sit",
+   "kind": "close_call",
+   "player_id": "5947",
+   "name": "Jakobi Meyers",
+   "alt_id": "13285",
+   "alt_name": "Malachi Fields",
+   "expected": 6.79,
+   "alt_expected": 5.42,
    "started": false
   }
  ],
@@ -60,17 +60,25 @@
   },
   {
    "slot": "RB",
-   "player_id": "6813",
-   "name": "Jonathan Taylor",
-   "expected": 13.89,
+   "player_id": "12534",
+   "name": "Kyle Monangai",
+   "expected": 9.2,
    "started": false,
    "frozen": false
   },
   {
    "slot": "RB",
-   "player_id": "12495",
-   "name": "Ollie Gordon II",
-   "expected": 9.75,
+   "player_id": "7021",
+   "name": "Rico Dowdle",
+   "expected": 7.76,
+   "started": false,
+   "frozen": false
+  },
+  {
+   "slot": "WR",
+   "player_id": "11635",
+   "name": "Ladd McConkey",
+   "expected": 9.02,
    "started": false,
    "frozen": false
   },
@@ -78,23 +86,15 @@
    "slot": "WR",
    "player_id": "5872",
    "name": "Deebo Samuel Sr.",
-   "expected": 9.39,
-   "started": false,
-   "frozen": false
-  },
-  {
-   "slot": "WR",
-   "player_id": "5846",
-   "name": "DK Metcalf",
-   "expected": 8.45,
+   "expected": 8.46,
    "started": false,
    "frozen": false
   },
   {
    "slot": "FLEX",
-   "player_id": "7021",
-   "name": "Rico Dowdle",
-   "expected": 7.76,
+   "player_id": "5846",
+   "name": "DK Metcalf",
+   "expected": 7.61,
    "started": false,
    "frozen": false
   },

@@ -39,13 +39,13 @@
   "id": "ages",
   "status": "info",
   "title": "Input ages at build time",
-  "finding": "weekly pull 371.5h, injury table 371.5h, players cache 371.5h, newest snapshot 18.5h (week 13)"
+  "finding": "weekly pull 372.6h, injury table 0.0h, players cache 0.0h, newest snapshot 19.7h (week 13)"
  },
  {
   "id": "names_cache",
   "status": "ok",
   "title": "Transaction player names",
-  "finding": "All 152 player ids in the transaction log resolve to a name (876 in data/players/names_cache.json)."
+  "finding": "All 169 player ids in the transaction log resolve to a name (876 in data/players/names_cache.json)."
  },
  {
   "id": "preferences",
