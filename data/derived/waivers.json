@@ -40,10 +40,9 @@
      "roster_id": 3,
      "team": "Be Safe, Get Jaxcinated",
      "remaining": 80,
-     "score": 6.5,
+     "score": 5.5,
      "why": [
       "owns Lamar Jackson (IR), the BAL QB he would replace",
-      "just dropped Bo Nix",
       "bye next week for Jordan Love",
       "has bid on a QB before"
      ],
@@ -149,24 +148,6 @@
      "pos_max": 7
     },
     {
-     "roster_id": 3,
-     "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
-     "score": 2.5,
-     "why": [
-      "just dropped Bo Nix",
-      "bye next week for Jordan Love",
-      "has bid on a QB before"
-     ],
-     "usual_bid": 10,
-     "repeated": [
-      10,
-      9,
-      5
-     ],
-     "pos_max": 39
-    },
-    {
      "roster_id": 4,
      "team": "City of Champyinz",
      "remaining": 59,
@@ -181,6 +162,23 @@
       12
      ],
      "pos_max": 65
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "remaining": 80,
+     "score": 1.5,
+     "why": [
+      "bye next week for Jordan Love",
+      "has bid on a QB before"
+     ],
+     "usual_bid": 10,
+     "repeated": [
+      10,
+      9,
+      5
+     ],
+     "pos_max": 39
     }
    ],
    "league_bid": 9,
@@ -244,24 +242,6 @@
      "pos_max": 7
     },
     {
-     "roster_id": 3,
-     "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
-     "score": 2.5,
-     "why": [
-      "just dropped Bo Nix",
-      "bye next week for Jordan Love",
-      "has bid on a QB before"
-     ],
-     "usual_bid": 10,
-     "repeated": [
-      10,
-      9,
-      5
-     ],
-     "pos_max": 39
-    },
-    {
      "roster_id": 4,
      "team": "City of Champyinz",
      "remaining": 59,
@@ -276,6 +256,23 @@
       12
      ],
      "pos_max": 65
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "remaining": 80,
+     "score": 1.5,
+     "why": [
+      "bye next week for Jordan Love",
+      "has bid on a QB before"
+     ],
+     "usual_bid": 10,
+     "repeated": [
+      10,
+      9,
+      5
+     ],
+     "pos_max": 39
     }
    ],
    "league_bid": 8,
@@ -339,24 +336,6 @@
      "pos_max": 7
     },
     {
-     "roster_id": 3,
-     "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
-     "score": 2.5,
-     "why": [
-      "just dropped Bo Nix",
-      "bye next week for Jordan Love",
-      "has bid on a QB before"
-     ],
-     "usual_bid": 10,
-     "repeated": [
-      10,
-      9,
-      5
-     ],
-     "pos_max": 39
-    },
-    {
      "roster_id": 4,
      "team": "City of Champyinz",
      "remaining": 59,
@@ -371,6 +350,23 @@
       12
      ],
      "pos_max": 65
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "remaining": 80,
+     "score": 1.5,
+     "why": [
+      "bye next week for Jordan Love",
+      "has bid on a QB before"
+     ],
+     "usual_bid": 10,
+     "repeated": [
+      10,
+      9,
+      5
+     ],
+     "pos_max": 39
     }
    ],
    "league_bid": 7,
@@ -434,24 +430,6 @@
      "pos_max": 7
     },
     {
-     "roster_id": 3,
-     "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
-     "score": 2.5,
-     "why": [
-      "just dropped Bo Nix",
-      "bye next week for Jordan Love",
-      "has bid on a QB before"
-     ],
-     "usual_bid": 10,
-     "repeated": [
-      10,
-      9,
-      5
-     ],
-     "pos_max": 39
-    },
-    {
      "roster_id": 4,
      "team": "City of Champyinz",
      "remaining": 59,
@@ -466,6 +444,23 @@
       12
      ],
      "pos_max": 65
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "remaining": 80,
+     "score": 1.5,
+     "why": [
+      "bye next week for Jordan Love",
+      "has bid on a QB before"
+     ],
+     "usual_bid": 10,
+     "repeated": [
+      10,
+      9,
+      5
+     ],
+     "pos_max": 39
     }
    ],
    "league_bid": 7,
@@ -529,24 +524,6 @@
      "pos_max": 7
     },
     {
-     "roster_id": 3,
-     "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
-     "score": 2.5,
-     "why": [
-      "just dropped Bo Nix",
-      "bye next week for Jordan Love",
-      "has bid on a QB before"
-     ],
-     "usual_bid": 10,
-     "repeated": [
-      10,
-      9,
-      5
-     ],
-     "pos_max": 39
-    },
-    {
      "roster_id": 4,
      "team": "City of Champyinz",
      "remaining": 59,
@@ -561,6 +538,23 @@
       12
      ],
      "pos_max": 65
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "remaining": 80,
+     "score": 1.5,
+     "why": [
+      "bye next week for Jordan Love",
+      "has bid on a QB before"
+     ],
+     "usual_bid": 10,
+     "repeated": [
+      10,
+      9,
+      5
+     ],
+     "pos_max": 39
     }
    ],
    "league_bid": 6,
@@ -624,24 +618,6 @@
      "pos_max": 7
     },
     {
-     "roster_id": 3,
-     "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
-     "score": 2.5,
-     "why": [
-      "just dropped Bo Nix",
-      "bye next week for Jordan Love",
-      "has bid on a QB before"
-     ],
-     "usual_bid": 10,
-     "repeated": [
-      10,
-      9,
-      5
-     ],
-     "pos_max": 39
-    },
-    {
      "roster_id": 4,
      "team": "City of Champyinz",
      "remaining": 59,
@@ -656,6 +632,23 @@
       12
      ],
      "pos_max": 65
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "remaining": 80,
+     "score": 1.5,
+     "why": [
+      "bye next week for Jordan Love",
+      "has bid on a QB before"
+     ],
+     "usual_bid": 10,
+     "repeated": [
+      10,
+      9,
+      5
+     ],
+     "pos_max": 39
     }
    ],
    "league_bid": 5,
@@ -739,9 +732,8 @@
      "roster_id": 3,
      "team": "Be Safe, Get Jaxcinated",
      "remaining": 80,
-     "score": 2.5,
+     "score": 1.5,
      "why": [
-      "just dropped Bo Nix",
       "bye next week for Jordan Love",
       "has bid on a QB before"
      ],
