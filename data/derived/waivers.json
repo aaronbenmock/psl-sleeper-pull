@@ -1023,10 +1023,9 @@
      "roster_id": 11,
      "team": "RafiBomb",
      "remaining": 190,
-     "score": 3.5,
+     "score": 2.5,
      "why": [
       "starter Christian Watson Questionable",
-      "just dropped Alec Pierce",
       "bye next week for Christian Watson",
       "has bid on a WR before"
      ],
@@ -1416,22 +1415,6 @@
    "role_open_now": false,
    "threats": [
     {
-     "roster_id": 11,
-     "team": "RafiBomb",
-     "remaining": 190,
-     "score": 5.0,
-     "why": [
-      "owns Marvin Harrison Jr. (Questionable), a HOU WR he could replace",
-      "starter Christian Watson Questionable",
-      "just dropped Alec Pierce",
-      "bye next week for Christian Watson",
-      "has bid on a WR before"
-     ],
-     "usual_bid": 0,
-     "repeated": [],
-     "pos_max": 0
-    },
-    {
      "roster_id": 12,
      "team": "Baker\u2019s Dozen",
      "remaining": 151,
@@ -1447,6 +1430,21 @@
       1
      ],
      "pos_max": 37
+    },
+    {
+     "roster_id": 11,
+     "team": "RafiBomb",
+     "remaining": 190,
+     "score": 4.0,
+     "why": [
+      "owns Marvin Harrison Jr. (Questionable), a HOU WR he could replace",
+      "starter Christian Watson Questionable",
+      "bye next week for Christian Watson",
+      "has bid on a WR before"
+     ],
+     "usual_bid": 0,
+     "repeated": [],
+     "pos_max": 0
     },
     {
      "roster_id": 2,
@@ -1543,10 +1541,9 @@
      "roster_id": 11,
      "team": "RafiBomb",
      "remaining": 190,
-     "score": 3.5,
+     "score": 2.5,
      "why": [
       "starter Christian Watson Questionable",
-      "just dropped Alec Pierce",
       "bye next week for Christian Watson",
       "has bid on a WR before"
      ],
@@ -1752,10 +1749,9 @@
      "roster_id": 11,
      "team": "RafiBomb",
      "remaining": 190,
-     "score": 3.5,
+     "score": 2.5,
      "why": [
       "starter Christian Watson Questionable",
-      "just dropped Alec Pierce",
       "bye next week for Christian Watson",
       "has bid on a WR before"
      ],
