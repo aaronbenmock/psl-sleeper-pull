@@ -1055,6 +1055,18 @@
    "n_players_pre_kickoff": 2430,
    "nfl_state_week": 13,
    "path": "data/snapshots/2026/week13/snap_2026-12-08T0054Z.json"
+  },
+  {
+   "season": "2026",
+   "week": 14,
+   "taken_at_utc": "2026-12-11T13:22:28Z",
+   "taken_at_central": "2026-12-11T07:22:28-06:00",
+   "label": "fri_early",
+   "n_players": 3148,
+   "n_teams_started": 2,
+   "n_players_pre_kickoff": 3093,
+   "nfl_state_week": 14,
+   "path": "data/snapshots/2026/week14/snap_2026-12-11T1322Z.json"
   }
  ]
 }
