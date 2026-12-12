@@ -22,10 +22,10 @@
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 10,
    "bid_why": "2.3 pts/week x 7 weeks left x $0.60 per point",
@@ -34,20 +34,22 @@
    "ceiling_gain": 2.3,
    "ceiling_sig": null,
    "ceiling_why": null,
-   "why": "Rest-of-season value about 16.1 a week (model+season; next week 13.05). He would not start over anyone you have, so the gain is depth only: +2.3 a week (a quarter of his edge over Zach Charbonnet, or just the bye week for a second QB).",
+   "why": "Rest-of-season value about 16.1 a week (model+season; next week 13.05). He would not start over anyone you have, so the gain is depth only: +2.3 a week (a quarter of his edge over Audric Estime, or just the bye week for a second QB).",
    "threats": [
     {
      "roster_id": 3,
      "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
-     "score": 5.5,
+     "remaining": 48,
+     "score": 6.5,
      "why": [
       "owns Lamar Jackson (IR), the BAL QB he would replace",
+      "just dropped Joe Milton",
       "bye next week for Jordan Love",
       "has bid on a QB before"
      ],
-     "usual_bid": 10,
+     "usual_bid": 5,
      "repeated": [
+      22,
       10,
       9,
       5
@@ -71,19 +73,22 @@
      "pos_max": 7
     },
     {
-     "roster_id": 4,
-     "team": "City of Champyinz",
-     "remaining": 59,
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "remaining": 107,
      "score": 1.5,
      "why": [
-      "only 1 healthy QB",
+      "just dropped J.J. McCarthy",
       "has bid on a QB before"
      ],
-     "usual_bid": 12,
+     "usual_bid": 11,
      "repeated": [
-      12
+      26,
+      16,
+      11,
+      6
      ],
-     "pos_max": 65
+     "pos_max": 26
     }
    ],
    "league_bid": 10,
@@ -92,10 +97,10 @@
    "market": 20,
    "market_basis": "median winning bid of each run's most-contested player (n=13)",
    "pace": 1.01,
-   "comparable": "Thu Dec 3 run's top QB add: Joe Milton went $39 to Be Safe, Get Jaxcinated with 2 bidders (losing: City of Champyinz $0).",
-   "comparable_bid": 39,
-   "to_beat": 67,
-   "to_beat_why": "$67: $2 over City of Champyinz, who has bid as much as $65 on a QB",
+   "comparable": "Thu Dec 10 run's top QB add: Shedeur Sanders went $22 to Be Safe, Get Jaxcinated with 1 bidder.",
+   "comparable_bid": 22,
+   "to_beat": 41,
+   "to_beat_why": "$41: $2 over Be Safe, Get Jaxcinated, who has bid as much as $39 on a QB",
    "to_beat_within_value": false
   },
   {
@@ -116,10 +121,10 @@
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 9,
    "bid_why": "2.1 pts/week x 7 weeks left x $0.60 per point",
@@ -128,7 +133,7 @@
    "ceiling_gain": 2.1,
    "ceiling_sig": null,
    "ceiling_why": null,
-   "why": "Rest-of-season value about 14.7 a week (model+season; next week 18.99). He would not start over anyone you have, so the gain is depth only: +2.1 a week (a quarter of his edge over Zach Charbonnet, or just the bye week for a second QB).",
+   "why": "Rest-of-season value about 14.7 a week (model+season; next week 18.99). He would not start over anyone you have, so the gain is depth only: +2.1 a week (a quarter of his edge over Audric Estime, or just the bye week for a second QB).",
    "threats": [
     {
      "roster_id": 2,
@@ -149,14 +154,16 @@
     {
      "roster_id": 3,
      "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
-     "score": 1.5,
+     "remaining": 48,
+     "score": 2.5,
      "why": [
+      "just dropped Joe Milton",
       "bye next week for Jordan Love",
       "has bid on a QB before"
      ],
-     "usual_bid": 10,
+     "usual_bid": 5,
      "repeated": [
+      22,
       10,
       9,
       5
@@ -164,19 +171,22 @@
      "pos_max": 39
     },
     {
-     "roster_id": 4,
-     "team": "City of Champyinz",
-     "remaining": 59,
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "remaining": 107,
      "score": 1.5,
      "why": [
-      "only 1 healthy QB",
+      "just dropped J.J. McCarthy",
       "has bid on a QB before"
      ],
-     "usual_bid": 12,
+     "usual_bid": 11,
      "repeated": [
-      12
+      26,
+      16,
+      11,
+      6
      ],
-     "pos_max": 65
+     "pos_max": 26
     }
    ],
    "league_bid": 9,
@@ -185,10 +195,10 @@
    "market": 20,
    "market_basis": "median winning bid of each run's most-contested player (n=13)",
    "pace": 1.01,
-   "comparable": "Thu Dec 3 run's top QB add: Joe Milton went $39 to Be Safe, Get Jaxcinated with 2 bidders (losing: City of Champyinz $0).",
-   "comparable_bid": 39,
-   "to_beat": 67,
-   "to_beat_why": "$67: $2 over City of Champyinz, who has bid as much as $65 on a QB",
+   "comparable": "Thu Dec 10 run's top QB add: Shedeur Sanders went $22 to Be Safe, Get Jaxcinated with 1 bidder.",
+   "comparable_bid": 22,
+   "to_beat": 41,
+   "to_beat_why": "$41: $2 over Be Safe, Get Jaxcinated, who has bid as much as $39 on a QB",
    "to_beat_within_value": false
   },
   {
@@ -206,13 +216,13 @@
    "starter_gain": 0.0,
    "depth_gain": 1.98,
    "trending": 0,
-   "injury_status": "Questionable",
+   "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 8,
    "bid_why": "2.0 pts/week x 7 weeks left x $0.60 per point",
@@ -221,7 +231,7 @@
    "ceiling_gain": 1.98,
    "ceiling_sig": null,
    "ceiling_why": null,
-   "why": "Rest-of-season value about 13.9 a week (model+season; next week 18.66). He would not start over anyone you have, so the gain is depth only: +2.0 a week (a quarter of his edge over Zach Charbonnet, or just the bye week for a second QB).",
+   "why": "Rest-of-season value about 13.9 a week (model+season; next week 18.66). He would not start over anyone you have, so the gain is depth only: +2.0 a week (a quarter of his edge over Audric Estime, or just the bye week for a second QB).",
    "threats": [
     {
      "roster_id": 2,
@@ -242,14 +252,16 @@
     {
      "roster_id": 3,
      "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
-     "score": 1.5,
+     "remaining": 48,
+     "score": 2.5,
      "why": [
+      "just dropped Joe Milton",
       "bye next week for Jordan Love",
       "has bid on a QB before"
      ],
-     "usual_bid": 10,
+     "usual_bid": 5,
      "repeated": [
+      22,
       10,
       9,
       5
@@ -257,19 +269,22 @@
      "pos_max": 39
     },
     {
-     "roster_id": 4,
-     "team": "City of Champyinz",
-     "remaining": 59,
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "remaining": 107,
      "score": 1.5,
      "why": [
-      "only 1 healthy QB",
+      "just dropped J.J. McCarthy",
       "has bid on a QB before"
      ],
-     "usual_bid": 12,
+     "usual_bid": 11,
      "repeated": [
-      12
+      26,
+      16,
+      11,
+      6
      ],
-     "pos_max": 65
+     "pos_max": 26
     }
    ],
    "league_bid": 8,
@@ -278,10 +293,10 @@
    "market": 20,
    "market_basis": "median winning bid of each run's most-contested player (n=13)",
    "pace": 1.01,
-   "comparable": "Thu Dec 3 run's top QB add: Joe Milton went $39 to Be Safe, Get Jaxcinated with 2 bidders (losing: City of Champyinz $0).",
-   "comparable_bid": 39,
-   "to_beat": 67,
-   "to_beat_why": "$67: $2 over City of Champyinz, who has bid as much as $65 on a QB",
+   "comparable": "Thu Dec 10 run's top QB add: Shedeur Sanders went $22 to Be Safe, Get Jaxcinated with 1 bidder.",
+   "comparable_bid": 22,
+   "to_beat": 41,
+   "to_beat_why": "$41: $2 over Be Safe, Get Jaxcinated, who has bid as much as $39 on a QB",
    "to_beat_within_value": false
   },
   {
@@ -302,10 +317,10 @@
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 7,
    "bid_why": "1.7 pts/week x 7 weeks left x $0.60 per point",
@@ -314,8 +329,21 @@
    "ceiling_gain": 1.71,
    "ceiling_sig": null,
    "ceiling_why": null,
-   "why": "Rest-of-season value about 12.0 a week (model+season; next week 10.5). He would not start over anyone you have, so the gain is depth only: +1.7 a week (a quarter of his edge over Zach Charbonnet, or just the bye week for a second QB).",
+   "why": "Rest-of-season value about 12.0 a week (model+season; next week 10.5). He would not start over anyone you have, so the gain is depth only: +1.7 a week (a quarter of his edge over Audric Estime, or just the bye week for a second QB).",
    "threats": [
+    {
+     "roster_id": 5,
+     "team": "Eazy E Squad",
+     "remaining": 200,
+     "score": 5.0,
+     "why": [
+      "owns Michael Penix Jr. (IR), the ATL QB he would replace",
+      "only 1 healthy QB"
+     ],
+     "usual_bid": null,
+     "repeated": [],
+     "pos_max": null
+    },
     {
      "roster_id": 2,
      "team": "Amateur Hour",
@@ -335,34 +363,21 @@
     {
      "roster_id": 3,
      "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
-     "score": 1.5,
+     "remaining": 48,
+     "score": 2.5,
      "why": [
+      "just dropped Joe Milton",
       "bye next week for Jordan Love",
       "has bid on a QB before"
      ],
-     "usual_bid": 10,
+     "usual_bid": 5,
      "repeated": [
+      22,
       10,
       9,
       5
      ],
      "pos_max": 39
-    },
-    {
-     "roster_id": 4,
-     "team": "City of Champyinz",
-     "remaining": 59,
-     "score": 1.5,
-     "why": [
-      "only 1 healthy QB",
-      "has bid on a QB before"
-     ],
-     "usual_bid": 12,
-     "repeated": [
-      12
-     ],
-     "pos_max": 65
     }
    ],
    "league_bid": 7,
@@ -371,10 +386,10 @@
    "market": 20,
    "market_basis": "median winning bid of each run's most-contested player (n=13)",
    "pace": 1.01,
-   "comparable": "Thu Dec 3 run's top QB add: Joe Milton went $39 to Be Safe, Get Jaxcinated with 2 bidders (losing: City of Champyinz $0).",
-   "comparable_bid": 39,
-   "to_beat": 67,
-   "to_beat_why": "$67: $2 over City of Champyinz, who has bid as much as $65 on a QB",
+   "comparable": "Thu Dec 10 run's top QB add: Shedeur Sanders went $22 to Be Safe, Get Jaxcinated with 1 bidder.",
+   "comparable_bid": 22,
+   "to_beat": 41,
+   "to_beat_why": "$41: $2 over Be Safe, Get Jaxcinated, who has bid as much as $39 on a QB",
    "to_beat_within_value": false
   },
   {
@@ -395,10 +410,10 @@
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 7,
    "bid_why": "1.6 pts/week x 7 weeks left x $0.60 per point",
@@ -407,7 +422,7 @@
    "ceiling_gain": 1.62,
    "ceiling_sig": null,
    "ceiling_why": null,
-   "why": "Rest-of-season value about 11.4 a week (model+season; next week 0.0). He would not start over anyone you have, so the gain is depth only: +1.6 a week (a quarter of his edge over Zach Charbonnet, or just the bye week for a second QB).",
+   "why": "Rest-of-season value about 11.4 a week (model+season; next week 0.0). He would not start over anyone you have, so the gain is depth only: +1.6 a week (a quarter of his edge over Audric Estime, or just the bye week for a second QB).",
    "threats": [
     {
      "roster_id": 2,
@@ -428,14 +443,16 @@
     {
      "roster_id": 3,
      "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
-     "score": 1.5,
+     "remaining": 48,
+     "score": 2.5,
      "why": [
+      "just dropped Joe Milton",
       "bye next week for Jordan Love",
       "has bid on a QB before"
      ],
-     "usual_bid": 10,
+     "usual_bid": 5,
      "repeated": [
+      22,
       10,
       9,
       5
@@ -443,19 +460,22 @@
      "pos_max": 39
     },
     {
-     "roster_id": 4,
-     "team": "City of Champyinz",
-     "remaining": 59,
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "remaining": 107,
      "score": 1.5,
      "why": [
-      "only 1 healthy QB",
+      "just dropped J.J. McCarthy",
       "has bid on a QB before"
      ],
-     "usual_bid": 12,
+     "usual_bid": 11,
      "repeated": [
-      12
+      26,
+      16,
+      11,
+      6
      ],
-     "pos_max": 65
+     "pos_max": 26
     }
    ],
    "league_bid": 7,
@@ -464,10 +484,10 @@
    "market": 20,
    "market_basis": "median winning bid of each run's most-contested player (n=13)",
    "pace": 1.01,
-   "comparable": "Thu Dec 3 run's top QB add: Joe Milton went $39 to Be Safe, Get Jaxcinated with 2 bidders (losing: City of Champyinz $0).",
-   "comparable_bid": 39,
-   "to_beat": 67,
-   "to_beat_why": "$67: $2 over City of Champyinz, who has bid as much as $65 on a QB",
+   "comparable": "Thu Dec 10 run's top QB add: Shedeur Sanders went $22 to Be Safe, Get Jaxcinated with 1 bidder.",
+   "comparable_bid": 22,
+   "to_beat": 41,
+   "to_beat_why": "$41: $2 over Be Safe, Get Jaxcinated, who has bid as much as $39 on a QB",
    "to_beat_within_value": false
   },
   {
@@ -488,10 +508,10 @@
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 6,
    "bid_why": "1.5 pts/week x 7 weeks left x $0.60 per point",
@@ -500,8 +520,28 @@
    "ceiling_gain": 1.49,
    "ceiling_sig": null,
    "ceiling_why": null,
-   "why": "Rest-of-season value about 10.4 a week (model+season; next week 0.0). He would not start over anyone you have, so the gain is depth only: +1.5 a week (a quarter of his edge over Zach Charbonnet, or just the bye week for a second QB).",
+   "why": "Rest-of-season value about 10.4 a week (model+season; next week 0.0). He would not start over anyone you have, so the gain is depth only: +1.5 a week (a quarter of his edge over Audric Estime, or just the bye week for a second QB).",
    "threats": [
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "remaining": 48,
+     "score": 3.5,
+     "why": [
+      "owns Shedeur Sanders, the CLE QB1 (handcuff interest)",
+      "just dropped Joe Milton",
+      "bye next week for Jordan Love",
+      "has bid on a QB before"
+     ],
+     "usual_bid": 5,
+     "repeated": [
+      22,
+      10,
+      9,
+      5
+     ],
+     "pos_max": 39
+    },
     {
      "roster_id": 2,
      "team": "Amateur Hour",
@@ -519,36 +559,22 @@
      "pos_max": 7
     },
     {
-     "roster_id": 3,
-     "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "remaining": 107,
      "score": 1.5,
      "why": [
-      "bye next week for Jordan Love",
+      "just dropped J.J. McCarthy",
       "has bid on a QB before"
      ],
-     "usual_bid": 10,
+     "usual_bid": 11,
      "repeated": [
-      10,
-      9,
-      5
+      26,
+      16,
+      11,
+      6
      ],
-     "pos_max": 39
-    },
-    {
-     "roster_id": 4,
-     "team": "City of Champyinz",
-     "remaining": 59,
-     "score": 1.5,
-     "why": [
-      "only 1 healthy QB",
-      "has bid on a QB before"
-     ],
-     "usual_bid": 12,
-     "repeated": [
-      12
-     ],
-     "pos_max": 65
+     "pos_max": 26
     }
    ],
    "league_bid": 6,
@@ -557,103 +583,10 @@
    "market": 20,
    "market_basis": "median winning bid of each run's most-contested player (n=13)",
    "pace": 1.01,
-   "comparable": "Thu Dec 3 run's top QB add: Joe Milton went $39 to Be Safe, Get Jaxcinated with 2 bidders (losing: City of Champyinz $0).",
-   "comparable_bid": 39,
-   "to_beat": 67,
-   "to_beat_why": "$67: $2 over City of Champyinz, who has bid as much as $65 on a QB",
-   "to_beat_within_value": false
-  },
-  {
-   "player_id": "13272",
-   "name": "Carson Beck",
-   "pos": "QB",
-   "team": "ARI",
-   "opp_next": "KC",
-   "next_proj": 8.48,
-   "last_actual": -0.58,
-   "ros": 8.89,
-   "ros_how": "model+season",
-   "value": 8.68,
-   "gain": 1.27,
-   "starter_gain": 0.0,
-   "depth_gain": 1.27,
-   "trending": 0,
-   "injury_status": "Doubtful",
-   "would_start": false,
-   "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "ros": 4.64
-   },
-   "bid": 5,
-   "bid_why": "1.3 pts/week x 7 weeks left x $0.60 per point",
-   "ceiling": null,
-   "ceiling_gap": null,
-   "ceiling_gain": 1.27,
-   "ceiling_sig": null,
-   "ceiling_why": null,
-   "why": "Rest-of-season value about 8.9 a week (model+season; next week 8.48). He would not start over anyone you have, so the gain is depth only: +1.3 a week (a quarter of his edge over Zach Charbonnet, or just the bye week for a second QB).",
-   "threats": [
-    {
-     "roster_id": 2,
-     "team": "Amateur Hour",
-     "remaining": 81,
-     "score": 2.5,
-     "why": [
-      "starter ruled out or put on IR this week: Drake Maye (Out)",
-      "has bid on a QB before"
-     ],
-     "usual_bid": 3,
-     "repeated": [
-      7,
-      3
-     ],
-     "pos_max": 7
-    },
-    {
-     "roster_id": 3,
-     "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
-     "score": 1.5,
-     "why": [
-      "bye next week for Jordan Love",
-      "has bid on a QB before"
-     ],
-     "usual_bid": 10,
-     "repeated": [
-      10,
-      9,
-      5
-     ],
-     "pos_max": 39
-    },
-    {
-     "roster_id": 4,
-     "team": "City of Champyinz",
-     "remaining": 59,
-     "score": 1.5,
-     "why": [
-      "only 1 healthy QB",
-      "has bid on a QB before"
-     ],
-     "usual_bid": 12,
-     "repeated": [
-      12
-     ],
-     "pos_max": 65
-    }
-   ],
-   "league_bid": 5,
-   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), held to $5, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
-   "value_cap": 5,
-   "market": 20,
-   "market_basis": "median winning bid of each run's most-contested player (n=13)",
-   "pace": 1.01,
-   "comparable": "Thu Dec 3 run's top QB add: Joe Milton went $39 to Be Safe, Get Jaxcinated with 2 bidders (losing: City of Champyinz $0).",
-   "comparable_bid": 39,
-   "to_beat": 67,
-   "to_beat_why": "$67: $2 over City of Champyinz, who has bid as much as $65 on a QB",
+   "comparable": "Thu Dec 10 run's top QB add: Shedeur Sanders went $22 to Be Safe, Get Jaxcinated with 1 bidder.",
+   "comparable_bid": 22,
+   "to_beat": 41,
+   "to_beat_why": "$41: $2 over Be Safe, Get Jaxcinated, who has bid as much as $39 on a QB",
    "to_beat_within_value": false
   },
   {
@@ -674,10 +607,10 @@
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 4,
    "bid_why": "1.0 pts/week x 7 weeks left x $0.60 per point, x1.11 demand premium (134,202 Sleeper adds in 72h; the hottest player on the wire has 2,885,526)",
@@ -686,7 +619,7 @@
    "ceiling_gain": 0.96,
    "ceiling_sig": null,
    "ceiling_why": null,
-   "why": "Rest-of-season value about 6.7 a week (model+season; next week 14.24). He would not start over anyone you have, so the gain is depth only: +1.0 a week (a quarter of his edge over Zach Charbonnet, or just the bye week for a second QB).",
+   "why": "Rest-of-season value about 6.7 a week (model+season; next week 14.24). He would not start over anyone you have, so the gain is depth only: +1.0 a week (a quarter of his edge over Audric Estime, or just the bye week for a second QB).",
    "threats": [
     {
      "roster_id": 2,
@@ -723,14 +656,16 @@
     {
      "roster_id": 3,
      "team": "Be Safe, Get Jaxcinated",
-     "remaining": 80,
-     "score": 1.5,
+     "remaining": 48,
+     "score": 2.5,
      "why": [
+      "just dropped Joe Milton",
       "bye next week for Jordan Love",
       "has bid on a QB before"
      ],
-     "usual_bid": 10,
+     "usual_bid": 5,
      "repeated": [
+      22,
       10,
       9,
       5
@@ -744,54 +679,107 @@
    "market": 20,
    "market_basis": "median winning bid of each run's most-contested player (n=13)",
    "pace": 1.01,
-   "comparable": "Thu Dec 3 run's top QB add: Joe Milton went $39 to Be Safe, Get Jaxcinated with 2 bidders (losing: City of Champyinz $0).",
-   "comparable_bid": 39,
+   "comparable": "Thu Dec 10 run's top QB add: Shedeur Sanders went $22 to Be Safe, Get Jaxcinated with 1 bidder.",
+   "comparable_bid": 22,
    "to_beat": 67,
    "to_beat_why": "$67: $2 over City of Champyinz, who has bid as much as $65 on a QB",
+   "to_beat_within_value": false
+  },
+  {
+   "player_id": "829",
+   "name": "Andy Dalton",
+   "pos": "QB",
+   "team": "ATL",
+   "opp_next": null,
+   "next_proj": 0.0,
+   "last_actual": null,
+   "ros": 6.24,
+   "ros_how": "model+season",
+   "value": 3.12,
+   "gain": 0.89,
+   "starter_gain": 0.0,
+   "depth_gain": 0.89,
+   "trending": 0,
+   "injury_status": null,
+   "would_start": false,
+   "drop": {
+    "player_id": "11579",
+    "name": "Audric Estime",
+    "pos": "RB",
+    "ros": 4.48
+   },
+   "bid": 4,
+   "bid_why": "0.9 pts/week x 7 weeks left x $0.60 per point",
+   "ceiling": null,
+   "ceiling_gap": null,
+   "ceiling_gain": 0.89,
+   "ceiling_sig": null,
+   "ceiling_why": null,
+   "why": "Rest-of-season value about 6.2 a week (model+season; next week 0.0). He would not start over anyone you have, so the gain is depth only: +0.9 a week (a quarter of his edge over Audric Estime, or just the bye week for a second QB).",
+   "threats": [
+    {
+     "roster_id": 5,
+     "team": "Eazy E Squad",
+     "remaining": 200,
+     "score": 5.0,
+     "why": [
+      "owns Michael Penix Jr. (IR), the ATL QB he would replace",
+      "only 1 healthy QB"
+     ],
+     "usual_bid": null,
+     "repeated": [],
+     "pos_max": null
+    },
+    {
+     "roster_id": 2,
+     "team": "Amateur Hour",
+     "remaining": 81,
+     "score": 2.5,
+     "why": [
+      "starter ruled out or put on IR this week: Drake Maye (Out)",
+      "has bid on a QB before"
+     ],
+     "usual_bid": 3,
+     "repeated": [
+      7,
+      3
+     ],
+     "pos_max": 7
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "remaining": 48,
+     "score": 2.5,
+     "why": [
+      "just dropped Joe Milton",
+      "bye next week for Jordan Love",
+      "has bid on a QB before"
+     ],
+     "usual_bid": 5,
+     "repeated": [
+      22,
+      10,
+      9,
+      5
+     ],
+     "pos_max": 39
+    }
+   ],
+   "league_bid": 4,
+   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), held to $4, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
+   "value_cap": 4,
+   "market": 20,
+   "market_basis": "median winning bid of each run's most-contested player (n=13)",
+   "pace": 1.01,
+   "comparable": "Thu Dec 10 run's top QB add: Shedeur Sanders went $22 to Be Safe, Get Jaxcinated with 1 bidder.",
+   "comparable_bid": 22,
+   "to_beat": 41,
+   "to_beat_why": "$41: $2 over Be Safe, Get Jaxcinated, who has bid as much as $39 on a QB",
    "to_beat_within_value": false
   }
  ],
  "flyers": [
-  {
-   "player_id": "9754",
-   "name": "Quentin Johnston",
-   "pos": "WR",
-   "team": "LAC",
-   "opp_next": "NYJ",
-   "next_proj": 6.56,
-   "last_actual": 1.1,
-   "ros": 6.51,
-   "ros_how": "model+season",
-   "value": 6.54,
-   "gain": 0.47,
-   "starter_gain": 0.0,
-   "depth_gain": 0.47,
-   "trending": 299572,
-   "injury_status": null,
-   "would_start": false,
-   "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "ros": 4.64
-   },
-   "bid": 0,
-   "bid_why": "gain under 0.5 points per week, not worth a claim",
-   "ceiling": 7.94,
-   "ceiling_gap": 1.43,
-   "ceiling_gain": 0.83,
-   "ceiling_sig": {
-    "bump_now": 0.0,
-    "bump_if_lead": 1.43,
-    "lead": "00-0040727",
-    "lead_name": "Tre Harris",
-    "bump": 1.43,
-    "out_now": [],
-    "lead_sleeper_id": "12509"
-   },
-   "ceiling_why": "if Tre Harris misses time: about +1.4 a week. Ceiling 7.9 a week vs 6.5 expected.",
-   "why": "Rest-of-season value about 6.5 a week (model+season; next week 6.56). He would not start over anyone you have, so the gain is depth only: +0.5 a week (a quarter of his edge over Zach Charbonnet)."
-  },
   {
    "player_id": "TB",
    "name": "TB DEF",
@@ -835,36 +823,34 @@
    "ros": 6.1,
    "ros_how": "model+season",
    "value": 6.34,
-   "gain": 0.37,
+   "gain": 0.41,
    "starter_gain": 0.0,
-   "depth_gain": 0.37,
+   "depth_gain": 0.41,
    "trending": 113154,
-   "injury_status": null,
+   "injury_status": "Questionable",
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 0,
    "bid_why": "gain under 0.5 points per week, not worth a claim",
    "ceiling": 9.88,
    "ceiling_gap": 3.78,
-   "ceiling_gain": 1.31,
+   "ceiling_gain": 1.55,
    "ceiling_sig": {
     "bump_now": 0.0,
     "bump_if_lead": 3.78,
     "lead": "00-0040129",
     "lead_name": "Emeka Egbuka",
     "bump": 3.78,
-    "out_now": [
-     "Jalen McMillan"
-    ],
+    "out_now": [],
     "lead_sleeper_id": "12514"
    },
    "ceiling_why": "if Emeka Egbuka misses time: about +3.8 a week. Ceiling 9.9 a week vs 6.1 expected.",
-   "why": "Rest-of-season value about 6.1 a week (model+season; next week 6.58). He would not start over anyone you have, so the gain is depth only: +0.4 a week (a quarter of his edge over Zach Charbonnet)."
+   "why": "Rest-of-season value about 6.1 a week (model+season; next week 6.58). He would not start over anyone you have, so the gain is depth only: +0.4 a week (a quarter of his edge over Audric Estime)."
   },
   {
    "player_id": "8135",
@@ -877,38 +863,38 @@
    "ros": 5.71,
    "ros_how": "model+season",
    "value": 5.81,
-   "gain": 0.27,
+   "gain": 0.31,
    "starter_gain": 0.0,
-   "depth_gain": 0.27,
+   "depth_gain": 0.31,
    "trending": 93079,
-   "injury_status": "Questionable",
+   "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 0,
    "bid_why": "gain under 0.5 points per week, not worth a claim",
-   "ceiling": 8.85,
-   "ceiling_gap": 3.14,
-   "ceiling_gain": 0.28,
+   "ceiling": 8.45,
+   "ceiling_gap": 2.74,
+   "ceiling_gain": 0.12,
    "ceiling_sig": {
-    "bump_now": 1.39,
-    "bump_if_lead": 3.14,
+    "bump_now": 1.12,
+    "bump_if_lead": 2.74,
     "lead": "00-0031588",
     "lead_name": "Stefon Diggs",
-    "bump": 3.14,
+    "bump": 2.74,
     "out_now": [
-     "Dyami Brown",
+     "Luke McCaffrey",
      "Jaylin Lane",
      "Antonio Williams"
     ],
     "lead_sleeper_id": "2449"
    },
-   "ceiling_why": "Dyami Brown, Jaylin Lane out now: about +1.4 a week of vacated usage; if Stefon Diggs misses time: about +3.1 a week. Ceiling 8.8 a week vs 5.7 expected.",
-   "why": "Rest-of-season value about 5.7 a week (model+season; next week 5.91). He would not start over anyone you have, so the gain is depth only: +0.3 a week (a quarter of his edge over Zach Charbonnet)."
+   "ceiling_why": "Luke McCaffrey, Jaylin Lane out now: about +1.1 a week of vacated usage; if Stefon Diggs misses time: about +2.7 a week. Ceiling 8.4 a week vs 5.7 expected.",
+   "why": "Rest-of-season value about 5.7 a week (model+season; next week 5.91). He would not start over anyone you have, so the gain is depth only: +0.3 a week (a quarter of his edge over Audric Estime)."
   },
   {
    "player_id": "12509",
@@ -921,36 +907,193 @@
    "ros": 5.44,
    "ros_how": "model+season",
    "value": 4.78,
-   "gain": 0.2,
+   "gain": 0.24,
    "starter_gain": 0.0,
-   "depth_gain": 0.2,
+   "depth_gain": 0.24,
    "trending": 170408,
    "injury_status": "Questionable",
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 0,
    "bid_why": "gain under 0.5 points per week, not worth a claim",
-   "ceiling": 5.44,
-   "ceiling_gap": 0.0,
-   "ceiling_gain": 0.2,
+   "ceiling": 8.98,
+   "ceiling_gap": 3.54,
+   "ceiling_gain": 0.65,
    "ceiling_sig": {
-    "bump_now": 0.0,
+    "bump_now": 3.54,
     "bump_if_lead": 0.0,
     "lead": null,
     "lead_name": null,
-    "bump": 0.0,
-    "out_now": []
+    "bump": 3.54,
+    "out_now": [
+     "Brenen Thompson"
+    ]
    },
-   "ceiling_why": "No role-change upside measured.",
-   "why": "Rest-of-season value about 5.4 a week (model+season; next week 4.11). He would not start over anyone you have, so the gain is depth only: +0.2 a week (a quarter of his edge over Zach Charbonnet)."
+   "ceiling_why": "Brenen Thompson out now: about +3.5 a week of vacated usage. Ceiling 9.0 a week vs 5.4 expected.",
+   "why": "Rest-of-season value about 5.4 a week (model+season; next week 4.11). He would not start over anyone you have, so the gain is depth only: +0.2 a week (a quarter of his edge over Audric Estime)."
+  },
+  {
+   "player_id": "11729",
+   "name": "Sione Vaki",
+   "pos": "RB",
+   "team": "DET",
+   "opp_next": "TB",
+   "next_proj": 3.6,
+   "last_actual": 5.0,
+   "ros": 3.91,
+   "ros_how": "model+season",
+   "value": 3.75,
+   "gain": 0.0,
+   "starter_gain": 0.0,
+   "depth_gain": 0.0,
+   "trending": 112539,
+   "injury_status": null,
+   "would_start": false,
+   "drop": {
+    "player_id": "11579",
+    "name": "Audric Estime",
+    "pos": "RB",
+    "ros": 4.48
+   },
+   "bid": 0,
+   "bid_why": "gain under 0.5 points per week, not worth a claim",
+   "ceiling": 7.78,
+   "ceiling_gap": 3.87,
+   "ceiling_gain": 0.82,
+   "ceiling_sig": {
+    "bump_now": 0.0,
+    "bump_if_lead": 3.87,
+    "lead": "00-0039139",
+    "lead_name": "Jahmyr Gibbs",
+    "bump": 3.87,
+    "out_now": [],
+    "lead_sleeper_id": "9221"
+   },
+   "ceiling_why": "if Jahmyr Gibbs misses time: about +3.9 a week. Ceiling 7.8 a week vs 3.9 expected.",
+   "why": "Rest-of-season value about 3.9 a week (model+season; next week 3.6). He would not start over anyone you have, so the gain is depth only: +0.0 a week (a quarter of his edge over Audric Estime)."
   }
  ],
  "speculative": [
+  {
+   "player_id": "13405",
+   "name": "Kaytron Allen",
+   "pos": "RB",
+   "team": "MIA",
+   "opp_next": "BUF",
+   "next_proj": 2.03,
+   "last_actual": 0.1,
+   "ros": 2.66,
+   "ros_how": "model+season",
+   "value": 2.34,
+   "gain": 0.0,
+   "starter_gain": 0.0,
+   "depth_gain": 0.0,
+   "trending": 0,
+   "injury_status": null,
+   "would_start": false,
+   "drop": {
+    "player_id": "11579",
+    "name": "Audric Estime",
+    "pos": "RB",
+    "ros": 4.48
+   },
+   "bid": 0,
+   "bid_why": "gain under 0.5 points per week, not worth a claim",
+   "ceiling": 16.78,
+   "ceiling_gap": 14.12,
+   "ceiling_gain": 8.45,
+   "ceiling_sig": {
+    "bump_now": 4.3,
+    "bump_if_lead": 14.12,
+    "lead": "00-0039874",
+    "lead_name": "Jaylen Wright",
+    "bump": 14.12,
+    "out_now": [
+     "De'Von Achane",
+     "Ollie Gordon II"
+    ],
+    "lead_sleeper_id": "11643"
+   },
+   "ceiling_why": "De'Von Achane, Ollie Gordon II out now: about +4.3 a week of vacated usage; if Jaylen Wright misses time: about +14.1 a week. Ceiling 16.8 a week vs 2.7 expected.",
+   "why": "Rest-of-season value about 2.7 a week (model+season; next week 2.03). He would not start over anyone you have, so the gain is depth only: +0.0 a week (a quarter of his edge over Audric Estime).",
+   "role_open_now": true,
+   "threats": [
+    {
+     "roster_id": 1,
+     "team": "tacocats",
+     "remaining": 22,
+     "score": 6.5,
+     "why": [
+      "owns Ollie Gordon II (Doubtful), the MIA RB he would replace",
+      "starter Jahmyr Gibbs Questionable",
+      "just dropped Tank Bigsby",
+      "has bid on a RB before"
+     ],
+     "usual_bid": 1,
+     "repeated": [
+      13,
+      12,
+      9,
+      1
+     ],
+     "pos_max": 58
+    },
+    {
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "remaining": 107,
+     "score": 1.5,
+     "why": [
+      "just dropped Devin Singletary",
+      "has bid on a RB before"
+     ],
+     "usual_bid": 11,
+     "repeated": [
+      26,
+      16,
+      11,
+      6
+     ],
+     "pos_max": 11
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "remaining": 48,
+     "score": 1.5,
+     "why": [
+      "just dropped Sean Tucker, Chris Rodriguez Jr.",
+      "has bid on a RB before"
+     ],
+     "usual_bid": 5,
+     "repeated": [
+      22,
+      10,
+      9,
+      5
+     ],
+     "pos_max": 15
+    }
+   ],
+   "league_bid": 20,
+   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), under your $35 value; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
+   "value_cap": 35,
+   "market": 20,
+   "market_basis": "median winning bid of each run's most-contested player (n=13)",
+   "pace": 1.01,
+   "comparable": "Thu Dec 10 run's top RB add: J.K. Dobbins went $10 to Be Safe, Get Jaxcinated with 1 bidder.",
+   "comparable_bid": 10,
+   "to_beat": 60,
+   "to_beat_why": "$60: $2 over tacocats, who has bid as much as $58 on a RB",
+   "to_beat_within_value": false,
+   "spec_bid": 4,
+   "spec_why": "Untested: priced from the display-only vacated-share signal. De'Von Achane, Ollie Gordon II out now: about +4.3 a week of vacated usage; if Jaylen Wright misses time: about +14.1 a week. Ceiling 16.8 a week vs 2.7 expected. At that ceiling he adds +8.4 a week; bid = min(5% of your $83, 8.4 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
+  },
   {
    "player_id": "3155",
    "name": "Laquon Treadwell",
@@ -969,16 +1112,16 @@
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 0,
    "bid_why": "gain under 0.5 points per week, not worth a claim",
    "ceiling": 9.17,
    "ceiling_gap": 5.18,
-   "ceiling_gain": 0.6,
+   "ceiling_gain": 0.84,
    "ceiling_sig": {
     "bump_now": 3.67,
     "bump_if_lead": 5.18,
@@ -991,39 +1134,41 @@
     "lead_sleeper_id": "1479"
    },
    "ceiling_why": "Alec Pierce out now: about +3.7 a week of vacated usage; if Keenan Allen misses time: about +5.2 a week. Ceiling 9.2 a week vs 4.0 expected.",
-   "why": "Rest-of-season value about 4.0 a week (model+season; next week 5.02). He would not start over anyone you have, so the gain is depth only: +0.0 a week (a quarter of his edge over Zach Charbonnet).",
+   "why": "Rest-of-season value about 4.0 a week (model+season; next week 5.02). He would not start over anyone you have, so the gain is depth only: +0.0 a week (a quarter of his edge over Audric Estime).",
    "role_open_now": true,
    "threats": [
-    {
-     "roster_id": 12,
-     "team": "Baker\u2019s Dozen",
-     "remaining": 151,
-     "score": 4.5,
-     "why": [
-      "starter Tee Higgins Questionable, Matthew Golden Questionable",
-      "starter ruled out or put on IR this week: Tre' Harris (Doubtful)",
-      "bye next week for Matthew Golden",
-      "has bid on a WR before"
-     ],
-     "usual_bid": 1,
-     "repeated": [
-      1
-     ],
-     "pos_max": 37
-    },
     {
      "roster_id": 11,
      "team": "RafiBomb",
      "remaining": 190,
      "score": 2.5,
      "why": [
-      "starter Christian Watson Questionable",
+      "starter Parker Washington Questionable",
       "bye next week for Christian Watson",
       "has bid on a WR before"
      ],
      "usual_bid": 0,
      "repeated": [],
      "pos_max": 0
+    },
+    {
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "remaining": 107,
+     "score": 2.5,
+     "why": [
+      "just dropped Ryan Flournoy",
+      "bye next week for Drake London",
+      "has bid on a WR before"
+     ],
+     "usual_bid": 11,
+     "repeated": [
+      26,
+      16,
+      11,
+      6
+     ],
+     "pos_max": 23
     },
     {
      "roster_id": 2,
@@ -1042,19 +1187,129 @@
      "pos_max": 7
     }
    ],
-   "league_bid": 3,
-   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), held to $3, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
-   "value_cap": 3,
+   "league_bid": 4,
+   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), held to $4, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
+   "value_cap": 4,
    "market": 20,
    "market_basis": "median winning bid of each run's most-contested player (n=13)",
    "pace": 1.01,
-   "comparable": "Thu Dec 3 run's top WR add: Malachi Fields went $27 to ValKilmersComeback with 3 bidders (losing: ScampDaddy $11, Girthenheimer $0).",
-   "comparable_bid": 27,
-   "to_beat": 39,
-   "to_beat_why": "$39: $2 over Baker\u2019s Dozen, who has bid as much as $37 on a WR",
+   "comparable": "Thu Dec 10 run's top WR add: Harrison Wallace III went $1 to tacocats with 1 bidder.",
+   "comparable_bid": 1,
+   "to_beat": 28,
+   "to_beat_why": "$28: $2 over ScampDaddy, who has bid $26 more than once",
    "to_beat_within_value": false,
    "spec_bid": 1,
-   "spec_why": "Untested: priced from the display-only vacated-share signal. Alec Pierce out now: about +3.7 a week of vacated usage; if Keenan Allen misses time: about +5.2 a week. Ceiling 9.2 a week vs 4.0 expected. At that ceiling he adds +0.6 a week; bid = min(5% of your $83, 0.6 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
+   "spec_why": "Untested: priced from the display-only vacated-share signal. Alec Pierce out now: about +3.7 a week of vacated usage; if Keenan Allen misses time: about +5.2 a week. Ceiling 9.2 a week vs 4.0 expected. At that ceiling he adds +0.8 a week; bid = min(5% of your $83, 0.8 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
+  },
+  {
+   "player_id": "10218",
+   "name": "Xavier Hutchinson",
+   "pos": "WR",
+   "team": "HOU",
+   "opp_next": "IND",
+   "next_proj": 6.32,
+   "last_actual": 13.8,
+   "ros": 7.09,
+   "ros_how": "model+season",
+   "value": 6.71,
+   "gain": 0.65,
+   "starter_gain": 0.0,
+   "depth_gain": 0.65,
+   "trending": 2885526,
+   "injury_status": null,
+   "would_start": false,
+   "drop": {
+    "player_id": "11579",
+    "name": "Audric Estime",
+    "pos": "RB",
+    "ros": 4.48
+   },
+   "bid": 4,
+   "bid_why": "0.7 pts/week x 7 weeks left x $0.60 per point, x1.50 demand premium (2,885,526 Sleeper adds in 72h; the hottest player on the wire has 2,885,526)",
+   "ceiling": 14.69,
+   "ceiling_gap": 7.6,
+   "ceiling_gain": 6.36,
+   "ceiling_sig": {
+    "bump_now": 3.51,
+    "bump_if_lead": 7.6,
+    "lead": "00-0036554",
+    "lead_name": "Nico Collins",
+    "bump": 7.6,
+    "out_now": [
+     "Kayshon Boutte",
+     "Jared Wayne",
+     "Jayden Higgins",
+     "Jaylin Noel"
+    ],
+    "lead_sleeper_id": "7569"
+   },
+   "ceiling_why": "Kayshon Boutte, Jared Wayne out now: about +3.5 a week of vacated usage; if Nico Collins misses time: about +7.6 a week. Ceiling 14.7 a week vs 7.1 expected.",
+   "why": "Rest-of-season value about 7.1 a week (model+season; next week 6.32). He would not start over anyone you have, so the gain is depth only: +0.7 a week (a quarter of his edge over Audric Estime).",
+   "role_open_now": true,
+   "threats": [
+    {
+     "roster_id": 11,
+     "team": "RafiBomb",
+     "remaining": 190,
+     "score": 2.5,
+     "why": [
+      "starter Parker Washington Questionable",
+      "bye next week for Christian Watson",
+      "has bid on a WR before"
+     ],
+     "usual_bid": 0,
+     "repeated": [],
+     "pos_max": 0
+    },
+    {
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "remaining": 107,
+     "score": 2.5,
+     "why": [
+      "just dropped Ryan Flournoy",
+      "bye next week for Drake London",
+      "has bid on a WR before"
+     ],
+     "usual_bid": 11,
+     "repeated": [
+      26,
+      16,
+      11,
+      6
+     ],
+     "pos_max": 23
+    },
+    {
+     "roster_id": 2,
+     "team": "Amateur Hour",
+     "remaining": 81,
+     "score": 2.5,
+     "why": [
+      "starter ruled out or put on IR this week: A.J. Brown (Out), Michael Wilson (IR)",
+      "has bid on a WR before"
+     ],
+     "usual_bid": 3,
+     "repeated": [
+      7,
+      3
+     ],
+     "pos_max": 7
+    }
+   ],
+   "league_bid": 20,
+   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), under your $27 value; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
+   "value_cap": 27,
+   "market": 20,
+   "market_basis": "median winning bid of each run's most-contested player (n=13)",
+   "pace": 1.01,
+   "comparable": "Thu Dec 10 run's top WR add: Harrison Wallace III went $1 to tacocats with 1 bidder.",
+   "comparable_bid": 1,
+   "to_beat": 28,
+   "to_beat_why": "$28: $2 over ScampDaddy, who has bid $26 more than once",
+   "to_beat_within_value": false,
+   "spec_bid": 4,
+   "spec_why": "Untested: priced from the display-only vacated-share signal. Kayshon Boutte, Jared Wayne out now: about +3.5 a week of vacated usage; if Nico Collins misses time: about +7.6 a week. Ceiling 14.7 a week vs 7.1 expected. At that ceiling he adds +6.4 a week; bid = min(5% of your $83, 6.4 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
   },
   {
    "player_id": "9506",
@@ -1067,23 +1322,23 @@
    "ros": 4.98,
    "ros_how": "model+season",
    "value": 3.03,
-   "gain": 0.08,
+   "gain": 0.12,
    "starter_gain": 0.0,
-   "depth_gain": 0.08,
+   "depth_gain": 0.12,
    "trending": 0,
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 0,
    "bid_why": "gain under 0.5 points per week, not worth a claim",
    "ceiling": 23.27,
    "ceiling_gap": 18.29,
-   "ceiling_gain": 14.7,
+   "ceiling_gain": 14.94,
    "ceiling_sig": {
     "bump_now": 1.52,
     "bump_if_lead": 18.29,
@@ -1096,7 +1351,7 @@
     "lead_sleeper_id": "11584"
    },
    "ceiling_why": "Kenny Gainwell out now: about +1.5 a week of vacated usage; if Bucky Irving misses time: about +18.3 a week. Ceiling 23.3 a week vs 5.0 expected.",
-   "why": "Rest-of-season value about 5.0 a week (model+season; next week 1.09). He would not start over anyone you have, so the gain is depth only: +0.1 a week (a quarter of his edge over Zach Charbonnet).",
+   "why": "Rest-of-season value about 5.0 a week (model+season; next week 1.09). He would not start over anyone you have, so the gain is depth only: +0.1 a week (a quarter of his edge over Audric Estime).",
    "role_open_now": false,
    "threats": [
     {
@@ -1116,31 +1371,38 @@
      "pos_max": 53
     },
     {
-     "roster_id": 5,
-     "team": "Eazy E Squad",
-     "remaining": 200,
-     "score": 3.0,
-     "why": [
-      "starter Saquon Barkley Questionable",
-      "starter ruled out or put on IR this week: David Montgomery (Doubtful)"
-     ],
-     "usual_bid": null,
-     "repeated": [],
-     "pos_max": null
-    },
-    {
-     "roster_id": 11,
-     "team": "RafiBomb",
-     "remaining": 190,
+     "roster_id": 1,
+     "team": "tacocats",
+     "remaining": 22,
      "score": 2.5,
      "why": [
-      "starter James Cook III Questionable",
-      "bye next week for Quinshon Judkins",
+      "starter Jahmyr Gibbs Questionable",
+      "just dropped Tank Bigsby",
       "has bid on a RB before"
      ],
-     "usual_bid": 0,
-     "repeated": [],
-     "pos_max": 25
+     "usual_bid": 1,
+     "repeated": [
+      13,
+      12,
+      9,
+      1
+     ],
+     "pos_max": 58
+    },
+    {
+     "roster_id": 12,
+     "team": "Baker\u2019s Dozen",
+     "remaining": 149,
+     "score": 1.5,
+     "why": [
+      "owns Bucky Irving, the TB RB1 (handcuff interest)",
+      "has bid on a RB before"
+     ],
+     "usual_bid": 1,
+     "repeated": [
+      1
+     ],
+     "pos_max": 39
     }
    ],
    "league_bid": 20,
@@ -1149,13 +1411,13 @@
    "market": 20,
    "market_basis": "median winning bid of each run's most-contested player (n=13)",
    "pace": 1.01,
-   "comparable": "Thu Nov 12 run's top RB add: Corey Kiner went $126 to Cheeky Nando\u2019s with 5 bidders (losing: ValKilmersComeback $53, Baker\u2019s Dozen $39, RafiBomb $25).",
-   "comparable_bid": 126,
-   "to_beat": 55,
-   "to_beat_why": "$55: $2 over Amateur Hour, who has bid as much as $53 on a RB",
+   "comparable": "Thu Dec 10 run's top RB add: J.K. Dobbins went $10 to Be Safe, Get Jaxcinated with 1 bidder.",
+   "comparable_bid": 10,
+   "to_beat": 60,
+   "to_beat_why": "$60: $2 over tacocats, who has bid as much as $58 on a RB",
    "to_beat_within_value": false,
    "spec_bid": 4,
-   "spec_why": "Untested: priced from the display-only vacated-share signal. Kenny Gainwell out now: about +1.5 a week of vacated usage; if Bucky Irving misses time: about +18.3 a week. Ceiling 23.3 a week vs 5.0 expected. At that ceiling he adds +14.7 a week; bid = min(5% of your $83, 14.7 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
+   "spec_why": "Untested: priced from the display-only vacated-share signal. Kenny Gainwell out now: about +1.5 a week of vacated usage; if Bucky Irving misses time: about +18.3 a week. Ceiling 23.3 a week vs 5.0 expected. At that ceiling he adds +14.9 a week; bid = min(5% of your $83, 14.9 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
   },
   {
    "player_id": "4147",
@@ -1168,23 +1430,23 @@
    "ros": 6.07,
    "ros_how": "model+season",
    "value": 6.39,
-   "gain": 0.36,
+   "gain": 0.4,
    "starter_gain": 0.0,
-   "depth_gain": 0.36,
+   "depth_gain": 0.4,
    "trending": 266140,
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 0,
    "bid_why": "gain under 0.5 points per week, not worth a claim",
    "ceiling": 17.43,
    "ceiling_gap": 11.36,
-   "ceiling_gain": 8.86,
+   "ceiling_gain": 9.1,
    "ceiling_sig": {
     "bump_now": 0.0,
     "bump_if_lead": 11.36,
@@ -1195,36 +1457,9 @@
     "lead_sleeper_id": "9224"
    },
    "ceiling_why": "if Chase Brown misses time: about +11.4 a week. Ceiling 17.4 a week vs 6.1 expected.",
-   "why": "Rest-of-season value about 6.1 a week (model+season; next week 6.71). He would not start over anyone you have, so the gain is depth only: +0.4 a week (a quarter of his edge over Zach Charbonnet).",
+   "why": "Rest-of-season value about 6.1 a week (model+season; next week 6.71). He would not start over anyone you have, so the gain is depth only: +0.4 a week (a quarter of his edge over Audric Estime).",
    "role_open_now": false,
    "threats": [
-    {
-     "roster_id": 5,
-     "team": "Eazy E Squad",
-     "remaining": 200,
-     "score": 3.0,
-     "why": [
-      "starter Saquon Barkley Questionable",
-      "starter ruled out or put on IR this week: David Montgomery (Doubtful)"
-     ],
-     "usual_bid": null,
-     "repeated": [],
-     "pos_max": null
-    },
-    {
-     "roster_id": 11,
-     "team": "RafiBomb",
-     "remaining": 190,
-     "score": 2.5,
-     "why": [
-      "starter James Cook III Questionable",
-      "bye next week for Quinshon Judkins",
-      "has bid on a RB before"
-     ],
-     "usual_bid": 0,
-     "repeated": [],
-     "pos_max": 25
-    },
     {
      "roster_id": 6,
      "team": "ScampDaddy",
@@ -1232,7 +1467,7 @@
      "score": 2.5,
      "why": [
       "owns Chase Brown, the CIN RB1 (handcuff interest)",
-      "starter Cam Skattebo Questionable",
+      "just dropped Devin Singletary",
       "has bid on a RB before"
      ],
      "usual_bid": 11,
@@ -1243,91 +1478,118 @@
       6
      ],
      "pos_max": 11
+    },
+    {
+     "roster_id": 1,
+     "team": "tacocats",
+     "remaining": 22,
+     "score": 2.5,
+     "why": [
+      "starter Jahmyr Gibbs Questionable",
+      "just dropped Tank Bigsby",
+      "has bid on a RB before"
+     ],
+     "usual_bid": 1,
+     "repeated": [
+      13,
+      12,
+      9,
+      1
+     ],
+     "pos_max": 58
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "remaining": 48,
+     "score": 1.5,
+     "why": [
+      "just dropped Sean Tucker, Chris Rodriguez Jr.",
+      "has bid on a RB before"
+     ],
+     "usual_bid": 5,
+     "repeated": [
+      22,
+      10,
+      9,
+      5
+     ],
+     "pos_max": 15
     }
    ],
    "league_bid": 20,
-   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), under your $37 value; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
-   "value_cap": 37,
+   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), under your $38 value; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
+   "value_cap": 38,
    "market": 20,
    "market_basis": "median winning bid of each run's most-contested player (n=13)",
    "pace": 1.01,
-   "comparable": "Thu Nov 12 run's top RB add: Corey Kiner went $126 to Cheeky Nando\u2019s with 5 bidders (losing: ValKilmersComeback $53, Baker\u2019s Dozen $39, RafiBomb $25).",
-   "comparable_bid": 126,
-   "to_beat": 28,
-   "to_beat_why": "$28: $2 over ScampDaddy, who has bid $26 more than once",
-   "to_beat_within_value": true,
+   "comparable": "Thu Dec 10 run's top RB add: J.K. Dobbins went $10 to Be Safe, Get Jaxcinated with 1 bidder.",
+   "comparable_bid": 10,
+   "to_beat": 60,
+   "to_beat_why": "$60: $2 over tacocats, who has bid as much as $58 on a RB",
+   "to_beat_within_value": false,
    "spec_bid": 4,
-   "spec_why": "Untested: priced from the display-only vacated-share signal. if Chase Brown misses time: about +11.4 a week. Ceiling 17.4 a week vs 6.1 expected. At that ceiling he adds +8.9 a week; bid = min(5% of your $83, 8.9 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
+   "spec_why": "Untested: priced from the display-only vacated-share signal. if Chase Brown misses time: about +11.4 a week. Ceiling 17.4 a week vs 6.1 expected. At that ceiling he adds +9.1 a week; bid = min(5% of your $83, 9.1 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
   },
   {
-   "player_id": "9511",
-   "name": "Keaton Mitchell",
+   "player_id": "13424",
+   "name": "Seth McGowan",
    "pos": "RB",
-   "team": "LAC",
-   "opp_next": "NYJ",
-   "next_proj": 5.04,
-   "last_actual": 0.9,
-   "ros": 6.67,
+   "team": "IND",
+   "opp_next": "HOU",
+   "next_proj": 5.32,
+   "last_actual": 16.75,
+   "ros": 7.26,
    "ros_how": "model+season",
-   "value": 5.86,
-   "gain": 0.51,
+   "value": 6.29,
+   "gain": 0.69,
    "starter_gain": 0.0,
-   "depth_gain": 0.51,
-   "trending": 0,
+   "depth_gain": 0.69,
+   "trending": 1522856,
    "injury_status": "Questionable",
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
-   "bid": 2,
-   "bid_why": "0.5 pts/week x 7 weeks left x $0.60 per point",
-   "ceiling": 11.79,
-   "ceiling_gap": 5.12,
-   "ceiling_gain": 3.22,
+   "bid": 4,
+   "bid_why": "0.7 pts/week x 7 weeks left x $0.60 per point, x1.36 demand premium (1,522,856 Sleeper adds in 72h; the hottest player on the wire has 2,885,526)",
+   "ceiling": 16.38,
+   "ceiling_gap": 9.12,
+   "ceiling_gain": 8.05,
    "ceiling_sig": {
-    "bump_now": 1.22,
-    "bump_if_lead": 5.12,
-    "lead": "00-0040666",
-    "lead_name": "Omarion Hampton",
-    "bump": 5.12,
-    "out_now": [
-     "Kimani Vidal"
-    ],
-    "lead_sleeper_id": "12507"
+    "bump_now": 0.0,
+    "bump_if_lead": 9.12,
+    "lead": "00-0036223",
+    "lead_name": "Jonathan Taylor",
+    "bump": 9.12,
+    "out_now": [],
+    "lead_sleeper_id": "6813"
    },
-   "ceiling_why": "Kimani Vidal out now: about +1.2 a week of vacated usage; if Omarion Hampton misses time: about +5.1 a week. Ceiling 11.8 a week vs 6.7 expected.",
-   "why": "Rest-of-season value about 6.7 a week (model+season; next week 5.04). He would not start over anyone you have, so the gain is depth only: +0.5 a week (a quarter of his edge over Zach Charbonnet).",
+   "ceiling_why": "if Jonathan Taylor misses time: about +9.1 a week. Ceiling 16.4 a week vs 7.3 expected.",
+   "why": "Rest-of-season value about 7.3 a week (model+season; next week 5.32). He would not start over anyone you have, so the gain is depth only: +0.7 a week (a quarter of his edge over Audric Estime).",
    "role_open_now": false,
    "threats": [
     {
-     "roster_id": 5,
-     "team": "Eazy E Squad",
-     "remaining": 200,
-     "score": 3.0,
-     "why": [
-      "starter Saquon Barkley Questionable",
-      "starter ruled out or put on IR this week: David Montgomery (Doubtful)"
-     ],
-     "usual_bid": null,
-     "repeated": [],
-     "pos_max": null
-    },
-    {
-     "roster_id": 11,
-     "team": "RafiBomb",
-     "remaining": 190,
+     "roster_id": 1,
+     "team": "tacocats",
+     "remaining": 22,
      "score": 2.5,
      "why": [
-      "starter James Cook III Questionable",
-      "bye next week for Quinshon Judkins",
+      "starter Jahmyr Gibbs Questionable",
+      "just dropped Tank Bigsby",
       "has bid on a RB before"
      ],
-     "usual_bid": 0,
-     "repeated": [],
-     "pos_max": 25
+     "usual_bid": 1,
+     "repeated": [
+      13,
+      12,
+      9,
+      1
+     ],
+     "pos_max": 58
     },
     {
      "roster_id": 6,
@@ -1335,7 +1597,7 @@
      "remaining": 107,
      "score": 1.5,
      "why": [
-      "starter Cam Skattebo Questionable",
+      "just dropped Devin Singletary",
       "has bid on a RB before"
      ],
      "usual_bid": 11,
@@ -1346,128 +1608,39 @@
       6
      ],
      "pos_max": 11
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "remaining": 48,
+     "score": 1.5,
+     "why": [
+      "just dropped Sean Tucker, Chris Rodriguez Jr.",
+      "has bid on a RB before"
+     ],
+     "usual_bid": 5,
+     "repeated": [
+      22,
+      10,
+      9,
+      5
+     ],
+     "pos_max": 15
     }
    ],
-   "league_bid": 14,
-   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), held to $14, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
-   "value_cap": 14,
+   "league_bid": 20,
+   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), under your $34 value; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
+   "value_cap": 34,
    "market": 20,
    "market_basis": "median winning bid of each run's most-contested player (n=13)",
    "pace": 1.01,
-   "comparable": "Thu Nov 12 run's top RB add: Corey Kiner went $126 to Cheeky Nando\u2019s with 5 bidders (losing: ValKilmersComeback $53, Baker\u2019s Dozen $39, RafiBomb $25).",
-   "comparable_bid": 126,
-   "to_beat": 28,
-   "to_beat_why": "$28: $2 over ScampDaddy, who has bid $26 more than once",
+   "comparable": "Thu Dec 10 run's top RB add: J.K. Dobbins went $10 to Be Safe, Get Jaxcinated with 1 bidder.",
+   "comparable_bid": 10,
+   "to_beat": 60,
+   "to_beat_why": "$60: $2 over tacocats, who has bid as much as $58 on a RB",
    "to_beat_within_value": false,
-   "spec_bid": 3,
-   "spec_why": "Untested: priced from the display-only vacated-share signal. Kimani Vidal out now: about +1.2 a week of vacated usage; if Omarion Hampton misses time: about +5.1 a week. Ceiling 11.8 a week vs 6.7 expected. At that ceiling he adds +3.2 a week; bid = min(5% of your $83, 3.2 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
-  },
-  {
-   "player_id": "10218",
-   "name": "Xavier Hutchinson",
-   "pos": "WR",
-   "team": "HOU",
-   "opp_next": "IND",
-   "next_proj": 6.32,
-   "last_actual": 13.8,
-   "ros": 7.09,
-   "ros_how": "model+season",
-   "value": 6.71,
-   "gain": 0.61,
-   "starter_gain": 0.0,
-   "depth_gain": 0.61,
-   "trending": 2885526,
-   "injury_status": null,
-   "would_start": false,
-   "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "ros": 4.64
-   },
-   "bid": 4,
-   "bid_why": "0.6 pts/week x 7 weeks left x $0.60 per point, x1.50 demand premium (2,885,526 Sleeper adds in 72h; the hottest player on the wire has 2,885,526)",
-   "ceiling": 11.61,
-   "ceiling_gap": 4.52,
-   "ceiling_gain": 3.04,
-   "ceiling_sig": {
-    "bump_now": 1.63,
-    "bump_if_lead": 4.52,
-    "lead": "00-0036554",
-    "lead_name": "Nico Collins",
-    "bump": 4.52,
-    "out_now": [
-     "Jayden Higgins",
-     "Jaylin Noel"
-    ],
-    "lead_sleeper_id": "7569"
-   },
-   "ceiling_why": "Jayden Higgins, Jaylin Noel out now: about +1.6 a week of vacated usage; if Nico Collins misses time: about +4.5 a week. Ceiling 11.6 a week vs 7.1 expected.",
-   "why": "Rest-of-season value about 7.1 a week (model+season; next week 6.32). He would not start over anyone you have, so the gain is depth only: +0.6 a week (a quarter of his edge over Zach Charbonnet).",
-   "role_open_now": false,
-   "threats": [
-    {
-     "roster_id": 12,
-     "team": "Baker\u2019s Dozen",
-     "remaining": 151,
-     "score": 4.5,
-     "why": [
-      "starter Tee Higgins Questionable, Matthew Golden Questionable",
-      "starter ruled out or put on IR this week: Tre' Harris (Doubtful)",
-      "bye next week for Matthew Golden",
-      "has bid on a WR before"
-     ],
-     "usual_bid": 1,
-     "repeated": [
-      1
-     ],
-     "pos_max": 37
-    },
-    {
-     "roster_id": 11,
-     "team": "RafiBomb",
-     "remaining": 190,
-     "score": 4.0,
-     "why": [
-      "owns Marvin Harrison Jr. (Questionable), a HOU WR he could replace",
-      "starter Christian Watson Questionable",
-      "bye next week for Christian Watson",
-      "has bid on a WR before"
-     ],
-     "usual_bid": 0,
-     "repeated": [],
-     "pos_max": 0
-    },
-    {
-     "roster_id": 2,
-     "team": "Amateur Hour",
-     "remaining": 81,
-     "score": 2.5,
-     "why": [
-      "starter ruled out or put on IR this week: A.J. Brown (Out), Michael Wilson (IR)",
-      "has bid on a WR before"
-     ],
-     "usual_bid": 3,
-     "repeated": [
-      7,
-      3
-     ],
-     "pos_max": 7
-    }
-   ],
-   "league_bid": 13,
-   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), held to $13, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
-   "value_cap": 13,
-   "market": 20,
-   "market_basis": "median winning bid of each run's most-contested player (n=13)",
-   "pace": 1.01,
-   "comparable": "Thu Dec 3 run's top WR add: Malachi Fields went $27 to ValKilmersComeback with 3 bidders (losing: ScampDaddy $11, Girthenheimer $0).",
-   "comparable_bid": 27,
-   "to_beat": 39,
-   "to_beat_why": "$39: $2 over Baker\u2019s Dozen, who has bid as much as $37 on a WR",
-   "to_beat_within_value": false,
-   "spec_bid": 3,
-   "spec_why": "Untested: priced from the display-only vacated-share signal. Jayden Higgins, Jaylin Noel out now: about +1.6 a week of vacated usage; if Nico Collins misses time: about +4.5 a week. Ceiling 11.6 a week vs 7.1 expected. At that ceiling he adds +3.0 a week; bid = min(5% of your $83, 3.0 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
+   "spec_bid": 4,
+   "spec_why": "Untested: priced from the display-only vacated-share signal. if Jonathan Taylor misses time: about +9.1 a week. Ceiling 16.4 a week vs 7.3 expected. At that ceiling he adds +8.1 a week; bid = min(5% of your $83, 8.1 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
   },
   {
    "player_id": "12499",
@@ -1480,68 +1653,71 @@
    "ros": 5.29,
    "ros_how": "model+season",
    "value": 6.95,
-   "gain": 0.16,
+   "gain": 0.2,
    "starter_gain": 0.0,
-   "depth_gain": 0.16,
+   "depth_gain": 0.2,
    "trending": 1152560,
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 0,
    "bid_why": "gain under 0.5 points per week, not worth a claim",
-   "ceiling": 10.93,
-   "ceiling_gap": 5.64,
-   "ceiling_gain": 2.36,
+   "ceiling": 13.13,
+   "ceiling_gap": 7.84,
+   "ceiling_gain": 4.8,
    "ceiling_sig": {
-    "bump_now": 1.69,
-    "bump_if_lead": 5.64,
+    "bump_now": 2.57,
+    "bump_if_lead": 7.84,
     "lead": "00-0041438",
     "lead_name": "Carnell Tate",
-    "bump": 5.64,
+    "bump": 7.84,
     "out_now": [
-     "Wan'Dale Robinson"
+     "Wan'Dale Robinson",
+     "Chimere Dike"
     ],
     "lead_sleeper_id": "13279"
    },
-   "ceiling_why": "Wan'Dale Robinson out now: about +1.7 a week of vacated usage; if Carnell Tate misses time: about +5.6 a week. Ceiling 10.9 a week vs 5.3 expected.",
-   "why": "Rest-of-season value about 5.3 a week (model+season; next week 8.61). He would not start over anyone you have, so the gain is depth only: +0.2 a week (a quarter of his edge over Zach Charbonnet).",
+   "ceiling_why": "Wan'Dale Robinson, Chimere Dike out now: about +2.6 a week of vacated usage; if Carnell Tate misses time: about +7.8 a week. Ceiling 13.1 a week vs 5.3 expected.",
+   "why": "Rest-of-season value about 5.3 a week (model+season; next week 8.61). He would not start over anyone you have, so the gain is depth only: +0.2 a week (a quarter of his edge over Audric Estime).",
    "role_open_now": false,
    "threats": [
-    {
-     "roster_id": 12,
-     "team": "Baker\u2019s Dozen",
-     "remaining": 151,
-     "score": 4.5,
-     "why": [
-      "starter Tee Higgins Questionable, Matthew Golden Questionable",
-      "starter ruled out or put on IR this week: Tre' Harris (Doubtful)",
-      "bye next week for Matthew Golden",
-      "has bid on a WR before"
-     ],
-     "usual_bid": 1,
-     "repeated": [
-      1
-     ],
-     "pos_max": 37
-    },
     {
      "roster_id": 11,
      "team": "RafiBomb",
      "remaining": 190,
      "score": 2.5,
      "why": [
-      "starter Christian Watson Questionable",
+      "starter Parker Washington Questionable",
       "bye next week for Christian Watson",
       "has bid on a WR before"
      ],
      "usual_bid": 0,
      "repeated": [],
      "pos_max": 0
+    },
+    {
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "remaining": 107,
+     "score": 2.5,
+     "why": [
+      "just dropped Ryan Flournoy",
+      "bye next week for Drake London",
+      "has bid on a WR before"
+     ],
+     "usual_bid": 11,
+     "repeated": [
+      26,
+      16,
+      11,
+      6
+     ],
+     "pos_max": 23
     },
     {
      "roster_id": 2,
@@ -1560,87 +1736,81 @@
      "pos_max": 7
     }
    ],
-   "league_bid": 10,
-   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), held to $10, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
-   "value_cap": 10,
+   "league_bid": 20,
+   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), under your $20 value; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
+   "value_cap": 20,
    "market": 20,
    "market_basis": "median winning bid of each run's most-contested player (n=13)",
    "pace": 1.01,
-   "comparable": "Thu Dec 3 run's top WR add: Malachi Fields went $27 to ValKilmersComeback with 3 bidders (losing: ScampDaddy $11, Girthenheimer $0).",
-   "comparable_bid": 27,
-   "to_beat": 39,
-   "to_beat_why": "$39: $2 over Baker\u2019s Dozen, who has bid as much as $37 on a WR",
+   "comparable": "Thu Dec 10 run's top WR add: Harrison Wallace III went $1 to tacocats with 1 bidder.",
+   "comparable_bid": 1,
+   "to_beat": 28,
+   "to_beat_why": "$28: $2 over ScampDaddy, who has bid $26 more than once",
    "to_beat_within_value": false,
-   "spec_bid": 2,
-   "spec_why": "Untested: priced from the display-only vacated-share signal. Wan'Dale Robinson out now: about +1.7 a week of vacated usage; if Carnell Tate misses time: about +5.6 a week. Ceiling 10.9 a week vs 5.3 expected. At that ceiling he adds +2.4 a week; bid = min(5% of your $83, 2.4 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
+   "spec_bid": 4,
+   "spec_why": "Untested: priced from the display-only vacated-share signal. Wan'Dale Robinson, Chimere Dike out now: about +2.6 a week of vacated usage; if Carnell Tate misses time: about +7.8 a week. Ceiling 13.1 a week vs 5.3 expected. At that ceiling he adds +4.8 a week; bid = min(5% of your $83, 4.8 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
   },
   {
-   "player_id": "11575",
-   "name": "Ray Davis",
+   "player_id": "9511",
+   "name": "Keaton Mitchell",
    "pos": "RB",
-   "team": "BUF",
-   "opp_next": "MIA",
-   "next_proj": 1.46,
-   "last_actual": 3.05,
-   "ros": 4.26,
+   "team": "LAC",
+   "opp_next": "NYJ",
+   "next_proj": 5.04,
+   "last_actual": 0.9,
+   "ros": 6.67,
    "ros_how": "model+season",
-   "value": 2.86,
-   "gain": 0.0,
+   "value": 5.86,
+   "gain": 0.55,
    "starter_gain": 0.0,
-   "depth_gain": 0.0,
+   "depth_gain": 0.55,
    "trending": 0,
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
-   "bid": 0,
-   "bid_why": "gain under 0.5 points per week, not worth a claim",
-   "ceiling": 8.47,
-   "ceiling_gap": 4.21,
-   "ceiling_gain": 0.96,
+   "bid": 2,
+   "bid_why": "0.5 pts/week x 7 weeks left x $0.60 per point",
+   "ceiling": 11.79,
+   "ceiling_gap": 5.12,
+   "ceiling_gain": 3.46,
    "ceiling_sig": {
-    "bump_now": 0.0,
-    "bump_if_lead": 4.21,
-    "lead": "00-0037248",
-    "lead_name": "James Cook",
-    "bump": 4.21,
-    "out_now": [],
-    "lead_sleeper_id": "8138"
+    "bump_now": 1.22,
+    "bump_if_lead": 5.12,
+    "lead": "00-0040666",
+    "lead_name": "Omarion Hampton",
+    "bump": 5.12,
+    "out_now": [
+     "Kimani Vidal"
+    ],
+    "lead_sleeper_id": "12507"
    },
-   "ceiling_why": "if James Cook misses time: about +4.2 a week. Ceiling 8.5 a week vs 4.3 expected.",
-   "why": "Rest-of-season value about 4.3 a week (model+season; next week 1.46). He would not start over anyone you have, so the gain is depth only: +0.0 a week (a quarter of his edge over Zach Charbonnet).",
+   "ceiling_why": "Kimani Vidal out now: about +1.2 a week of vacated usage; if Omarion Hampton misses time: about +5.1 a week. Ceiling 11.8 a week vs 6.7 expected.",
+   "why": "Rest-of-season value about 6.7 a week (model+season; next week 5.04). He would not start over anyone you have, so the gain is depth only: +0.5 a week (a quarter of his edge over Audric Estime).",
    "role_open_now": false,
    "threats": [
     {
-     "roster_id": 5,
-     "team": "Eazy E Squad",
-     "remaining": 200,
-     "score": 3.0,
+     "roster_id": 1,
+     "team": "tacocats",
+     "remaining": 22,
+     "score": 2.5,
      "why": [
-      "starter Saquon Barkley Questionable",
-      "starter ruled out or put on IR this week: David Montgomery (Doubtful)"
-     ],
-     "usual_bid": null,
-     "repeated": [],
-     "pos_max": null
-    },
-    {
-     "roster_id": 11,
-     "team": "RafiBomb",
-     "remaining": 190,
-     "score": 3.0,
-     "why": [
-      "owns James Cook III (Questionable), a BUF RB he could replace",
-      "bye next week for Quinshon Judkins",
+      "starter Jahmyr Gibbs Questionable",
+      "just dropped Tank Bigsby",
       "has bid on a RB before"
      ],
-     "usual_bid": 0,
-     "repeated": [],
-     "pos_max": 25
+     "usual_bid": 1,
+     "repeated": [
+      13,
+      12,
+      9,
+      1
+     ],
+     "pos_max": 58
     },
     {
      "roster_id": 6,
@@ -1648,7 +1818,7 @@
      "remaining": 107,
      "score": 1.5,
      "why": [
-      "starter Cam Skattebo Questionable",
+      "just dropped Devin Singletary",
       "has bid on a RB before"
      ],
      "usual_bid": 11,
@@ -1659,167 +1829,124 @@
       6
      ],
      "pos_max": 11
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "remaining": 48,
+     "score": 1.5,
+     "why": [
+      "just dropped Sean Tucker, Chris Rodriguez Jr.",
+      "has bid on a RB before"
+     ],
+     "usual_bid": 5,
+     "repeated": [
+      22,
+      10,
+      9,
+      5
+     ],
+     "pos_max": 15
     }
    ],
-   "league_bid": 4,
-   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), held to $4, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
-   "value_cap": 4,
+   "league_bid": 15,
+   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), held to $15, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
+   "value_cap": 15,
    "market": 20,
    "market_basis": "median winning bid of each run's most-contested player (n=13)",
    "pace": 1.01,
-   "comparable": "Thu Nov 12 run's top RB add: Corey Kiner went $126 to Cheeky Nando\u2019s with 5 bidders (losing: ValKilmersComeback $53, Baker\u2019s Dozen $39, RafiBomb $25).",
-   "comparable_bid": 126,
-   "to_beat": 28,
-   "to_beat_why": "$28: $2 over ScampDaddy, who has bid $26 more than once",
+   "comparable": "Thu Dec 10 run's top RB add: J.K. Dobbins went $10 to Be Safe, Get Jaxcinated with 1 bidder.",
+   "comparable_bid": 10,
+   "to_beat": 60,
+   "to_beat_why": "$60: $2 over tacocats, who has bid as much as $58 on a RB",
    "to_beat_within_value": false,
-   "spec_bid": 1,
-   "spec_why": "Untested: priced from the display-only vacated-share signal. if James Cook misses time: about +4.2 a week. Ceiling 8.5 a week vs 4.3 expected. At that ceiling he adds +1.0 a week; bid = min(5% of your $83, 1.0 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
-  },
+   "spec_bid": 4,
+   "spec_why": "Untested: priced from the display-only vacated-share signal. Kimani Vidal out now: about +1.2 a week of vacated usage; if Omarion Hampton misses time: about +5.1 a week. Ceiling 11.8 a week vs 6.7 expected. At that ceiling he adds +3.5 a week; bid = min(5% of your $83, 3.5 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
+  }
+ ],
+ "speculative_more": [
+  "Reggie Virgil (WR, +5.1)",
+  "Jonathon Brooks (RB, +6.5)",
+  "Isaac TeSlaa (WR, +4.6)",
+  "Jauan Jennings (WR, +4.1)",
+  "Ray Davis (RB, +4.2)"
+ ],
+ "excluded_claims": [
   {
-   "player_id": "13297",
-   "name": "Reggie Virgil",
-   "pos": "WR",
-   "team": "ARI",
-   "opp_next": "KC",
-   "next_proj": 3.14,
-   "last_actual": 0.0,
-   "ros": 2.75,
+   "player_id": "5844",
+   "name": "T.J. Hockenson",
+   "pos": "TE",
+   "team": "MIN",
+   "opp_next": "SF",
+   "next_proj": 7.1,
+   "last_actual": null,
+   "ros": 7.86,
    "ros_how": "model+season",
-   "value": 2.94,
-   "gain": 0.0,
+   "value": 7.48,
+   "gain": 0.85,
    "starter_gain": 0.0,
-   "depth_gain": 0.0,
+   "depth_gain": 0.85,
    "trending": 0,
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
-   },
-   "bid": 0,
-   "bid_why": "gain under 0.5 points per week, not worth a claim",
-   "ceiling": 7.88,
-   "ceiling_gap": 5.13,
-   "ceiling_gain": 0.81,
-   "ceiling_sig": {
-    "bump_now": 2.94,
-    "bump_if_lead": 5.13,
-    "lead": "00-0039849",
-    "lead_name": "Marvin Harrison Jr.",
-    "bump": 5.13,
-    "out_now": [
-     "Kendrick Bourne",
-     "Michael Wilson",
-     "Jalen Brooks"
-    ],
-    "lead_sleeper_id": "11628"
-   },
-   "ceiling_why": "Kendrick Bourne, Michael Wilson out now: about +2.9 a week of vacated usage; if Marvin Harrison Jr. misses time: about +5.1 a week. Ceiling 7.9 a week vs 2.7 expected.",
-   "why": "Rest-of-season value about 2.7 a week (model+season; next week 3.14). He would not start over anyone you have, so the gain is depth only: +0.0 a week (a quarter of his edge over Zach Charbonnet).",
-   "role_open_now": false,
-   "threats": [
-    {
-     "roster_id": 12,
-     "team": "Baker\u2019s Dozen",
-     "remaining": 151,
-     "score": 4.5,
-     "why": [
-      "starter Tee Higgins Questionable, Matthew Golden Questionable",
-      "starter ruled out or put on IR this week: Tre' Harris (Doubtful)",
-      "bye next week for Matthew Golden",
-      "has bid on a WR before"
-     ],
-     "usual_bid": 1,
-     "repeated": [
-      1
-     ],
-     "pos_max": 37
-    },
-    {
-     "roster_id": 11,
-     "team": "RafiBomb",
-     "remaining": 190,
-     "score": 2.5,
-     "why": [
-      "starter Christian Watson Questionable",
-      "bye next week for Christian Watson",
-      "has bid on a WR before"
-     ],
-     "usual_bid": 0,
-     "repeated": [],
-     "pos_max": 0
-    },
-    {
-     "roster_id": 2,
-     "team": "Amateur Hour",
-     "remaining": 81,
-     "score": 2.5,
-     "why": [
-      "starter ruled out or put on IR this week: A.J. Brown (Out), Michael Wilson (IR)",
-      "has bid on a WR before"
-     ],
-     "usual_bid": 3,
-     "repeated": [
-      7,
-      3
-     ],
-     "pos_max": 7
-    }
-   ],
-   "league_bid": 3,
-   "league_bid_why": "$20 market (median winning bid of each run's most-contested player (n=13), 4 likely bidders counting you), held to $3, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
-   "value_cap": 3,
-   "market": 20,
-   "market_basis": "median winning bid of each run's most-contested player (n=13)",
-   "pace": 1.01,
-   "comparable": "Thu Dec 3 run's top WR add: Malachi Fields went $27 to ValKilmersComeback with 3 bidders (losing: ScampDaddy $11, Girthenheimer $0).",
-   "comparable_bid": 27,
-   "to_beat": 39,
-   "to_beat_why": "$39: $2 over Baker\u2019s Dozen, who has bid as much as $37 on a WR",
-   "to_beat_within_value": false,
-   "spec_bid": 1,
-   "spec_why": "Untested: priced from the display-only vacated-share signal. Kendrick Bourne, Michael Wilson out now: about +2.9 a week of vacated usage; if Marvin Harrison Jr. misses time: about +5.1 a week. Ceiling 7.9 a week vs 2.7 expected. At that ceiling he adds +0.8 a week; bid = min(5% of your $83, 0.8 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
-  }
- ],
- "speculative_more": [
-  "Jonathon Brooks (RB, +6.5)",
-  "Kaytron Allen (RB, +4.3)",
-  "Isaac TeSlaa (WR, +4.6)"
- ],
- "excluded_claims": [
-  {
-   "player_id": "5022",
-   "name": "Dallas Goedert",
-   "pos": "TE",
-   "team": "PHI",
-   "opp_next": "PIT",
-   "next_proj": 7.96,
-   "last_actual": null,
-   "ros": 8.5,
-   "ros_how": "model+season",
-   "value": 8.23,
-   "gain": 0.97,
-   "starter_gain": 0.0,
-   "depth_gain": 0.97,
-   "trending": 107632,
-   "injury_status": "Doubtful",
-   "would_start": false,
-   "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 4,
-   "bid_why": "1.0 pts/week x 7 weeks left x $0.60 per point, x1.10 demand premium (107,632 Sleeper adds in 72h; the hottest player on the wire has 2,885,526)",
+   "bid_why": "0.8 pts/week x 7 weeks left x $0.60 per point",
    "ceiling": null,
    "ceiling_gap": null,
-   "ceiling_gain": 0.97,
+   "ceiling_gain": 0.85,
    "ceiling_sig": null,
    "ceiling_why": null,
-   "why": "Rest-of-season value about 8.5 a week (model+season; next week 7.96). He would not start over anyone you have, so the gain is depth only: +1.0 a week (a quarter of his edge over Zach Charbonnet).",
+   "why": "Rest-of-season value about 7.9 a week (model+season; next week 7.1). He would not start over anyone you have, so the gain is depth only: +0.8 a week (a quarter of his edge over Audric Estime).",
+   "threats": [],
+   "league_bid": 4,
+   "league_bid_why": "$8 market (median TE winning bid (n=9), 1 likely bidder counting you), held to $4, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
+   "value_cap": 4,
+   "market": 8,
+   "market_basis": "median TE winning bid (n=9)",
+   "pace": 1.01,
+   "comparable": "Thu Nov 5 run's top TE add: Harold Fannin Jr. went $0 to tacocats with 2 bidders (losing: Be Safe, Get Jaxcinated $8).",
+   "comparable_bid": 0,
+   "to_beat": null,
+   "to_beat_why": "No likely bidder has a bidding pattern yet.",
+   "to_beat_within_value": null
+  },
+  {
+   "player_id": "7600",
+   "name": "Pat Freiermuth",
+   "pos": "TE",
+   "team": "PIT",
+   "opp_next": "PHI",
+   "next_proj": 6.18,
+   "last_actual": 10.5,
+   "ros": 7.88,
+   "ros_how": "model+season",
+   "value": 7.03,
+   "gain": 0.85,
+   "starter_gain": 0.0,
+   "depth_gain": 0.85,
+   "trending": 0,
+   "injury_status": null,
+   "would_start": false,
+   "drop": {
+    "player_id": "11579",
+    "name": "Audric Estime",
+    "pos": "RB",
+    "ros": 4.48
+   },
+   "bid": 4,
+   "bid_why": "0.9 pts/week x 7 weeks left x $0.60 per point",
+   "ceiling": null,
+   "ceiling_gap": null,
+   "ceiling_gain": 0.85,
+   "ceiling_sig": null,
+   "ceiling_why": null,
+   "why": "Rest-of-season value about 7.9 a week (model+season; next week 6.18). He would not start over anyone you have, so the gain is depth only: +0.9 a week (a quarter of his edge over Audric Estime).",
    "threats": [],
    "league_bid": 4,
    "league_bid_why": "$8 market (median TE winning bid (n=9), 1 likely bidder counting you), held to $4, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
@@ -1844,114 +1971,26 @@
    "ros": 7.51,
    "ros_how": "model+season",
    "value": 7.37,
-   "gain": 0.72,
+   "gain": 0.76,
    "starter_gain": 0.0,
-   "depth_gain": 0.72,
+   "depth_gain": 0.76,
    "trending": 363105,
    "injury_status": "Questionable",
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 4,
-   "bid_why": "0.7 pts/week x 7 weeks left x $0.60 per point, x1.18 demand premium (363,105 Sleeper adds in 72h; the hottest player on the wire has 2,885,526)",
+   "bid_why": "0.8 pts/week x 7 weeks left x $0.60 per point, x1.18 demand premium (363,105 Sleeper adds in 72h; the hottest player on the wire has 2,885,526)",
    "ceiling": null,
    "ceiling_gap": null,
-   "ceiling_gain": 0.72,
+   "ceiling_gain": 0.76,
    "ceiling_sig": null,
    "ceiling_why": null,
-   "why": "Rest-of-season value about 7.5 a week (model+season; next week 7.23). He would not start over anyone you have, so the gain is depth only: +0.7 a week (a quarter of his edge over Zach Charbonnet).",
-   "threats": [],
-   "league_bid": 3,
-   "league_bid_why": "$8 market (median TE winning bid (n=9), 1 likely bidder counting you), held to $3, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
-   "value_cap": 3,
-   "market": 8,
-   "market_basis": "median TE winning bid (n=9)",
-   "pace": 1.01,
-   "comparable": "Thu Nov 5 run's top TE add: Harold Fannin Jr. went $0 to tacocats with 2 bidders (losing: Be Safe, Get Jaxcinated $8).",
-   "comparable_bid": 0,
-   "to_beat": null,
-   "to_beat_why": "No likely bidder has a bidding pattern yet.",
-   "to_beat_within_value": null
-  },
-  {
-   "player_id": "5844",
-   "name": "T.J. Hockenson",
-   "pos": "TE",
-   "team": "MIN",
-   "opp_next": "SF",
-   "next_proj": 7.1,
-   "last_actual": null,
-   "ros": 7.86,
-   "ros_how": "model+season",
-   "value": 7.48,
-   "gain": 0.81,
-   "starter_gain": 0.0,
-   "depth_gain": 0.81,
-   "trending": 0,
-   "injury_status": null,
-   "would_start": false,
-   "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "ros": 4.64
-   },
-   "bid": 3,
-   "bid_why": "0.8 pts/week x 7 weeks left x $0.60 per point",
-   "ceiling": null,
-   "ceiling_gap": null,
-   "ceiling_gain": 0.81,
-   "ceiling_sig": null,
-   "ceiling_why": null,
-   "why": "Rest-of-season value about 7.9 a week (model+season; next week 7.1). He would not start over anyone you have, so the gain is depth only: +0.8 a week (a quarter of his edge over Zach Charbonnet).",
-   "threats": [],
-   "league_bid": 3,
-   "league_bid_why": "$8 market (median TE winning bid (n=9), 1 likely bidder counting you), held to $3, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
-   "value_cap": 3,
-   "market": 8,
-   "market_basis": "median TE winning bid (n=9)",
-   "pace": 1.01,
-   "comparable": "Thu Nov 5 run's top TE add: Harold Fannin Jr. went $0 to tacocats with 2 bidders (losing: Be Safe, Get Jaxcinated $8).",
-   "comparable_bid": 0,
-   "to_beat": null,
-   "to_beat_why": "No likely bidder has a bidding pattern yet.",
-   "to_beat_within_value": null
-  },
-  {
-   "player_id": "7600",
-   "name": "Pat Freiermuth",
-   "pos": "TE",
-   "team": "PIT",
-   "opp_next": "PHI",
-   "next_proj": 6.18,
-   "last_actual": 10.5,
-   "ros": 7.88,
-   "ros_how": "model+season",
-   "value": 7.03,
-   "gain": 0.81,
-   "starter_gain": 0.0,
-   "depth_gain": 0.81,
-   "trending": 0,
-   "injury_status": "Questionable",
-   "would_start": false,
-   "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "ros": 4.64
-   },
-   "bid": 3,
-   "bid_why": "0.8 pts/week x 7 weeks left x $0.60 per point",
-   "ceiling": null,
-   "ceiling_gap": null,
-   "ceiling_gain": 0.81,
-   "ceiling_sig": null,
-   "ceiling_why": null,
-   "why": "Rest-of-season value about 7.9 a week (model+season; next week 6.18). He would not start over anyone you have, so the gain is depth only: +0.8 a week (a quarter of his edge over Zach Charbonnet).",
+   "why": "Rest-of-season value about 7.5 a week (model+season; next week 7.23). He would not start over anyone you have, so the gain is depth only: +0.8 a week (a quarter of his edge over Audric Estime).",
    "threats": [],
    "league_bid": 3,
    "league_bid_why": "$8 market (median TE winning bid (n=9), 1 likely bidder counting you), held to $3, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
@@ -1976,26 +2015,26 @@
    "ros": 7.44,
    "ros_how": "model+season",
    "value": 7.25,
-   "gain": 0.7,
+   "gain": 0.74,
    "starter_gain": 0.0,
-   "depth_gain": 0.7,
+   "depth_gain": 0.74,
    "trending": 0,
-   "injury_status": "Questionable",
+   "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 3,
    "bid_why": "0.7 pts/week x 7 weeks left x $0.60 per point",
    "ceiling": null,
    "ceiling_gap": null,
-   "ceiling_gain": 0.7,
+   "ceiling_gain": 0.74,
    "ceiling_sig": null,
    "ceiling_why": null,
-   "why": "Rest-of-season value about 7.4 a week (model+season; next week 7.07). He would not start over anyone you have, so the gain is depth only: +0.7 a week (a quarter of his edge over Zach Charbonnet).",
+   "why": "Rest-of-season value about 7.4 a week (model+season; next week 7.07). He would not start over anyone you have, so the gain is depth only: +0.7 a week (a quarter of his edge over Audric Estime).",
    "threats": [],
    "league_bid": 3,
    "league_bid_why": "$8 market (median TE winning bid (n=9), 1 likely bidder counting you), held to $3, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
@@ -2020,26 +2059,70 @@
    "ros": 7.13,
    "ros_how": "model+season",
    "value": 7.44,
-   "gain": 0.62,
+   "gain": 0.66,
    "starter_gain": 0.0,
-   "depth_gain": 0.62,
+   "depth_gain": 0.66,
    "trending": 249192,
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
    "bid": 3,
-   "bid_why": "0.6 pts/week x 7 weeks left x $0.60 per point, x1.15 demand premium (249,192 Sleeper adds in 72h; the hottest player on the wire has 2,885,526)",
+   "bid_why": "0.7 pts/week x 7 weeks left x $0.60 per point, x1.15 demand premium (249,192 Sleeper adds in 72h; the hottest player on the wire has 2,885,526)",
    "ceiling": null,
    "ceiling_gap": null,
-   "ceiling_gain": 0.62,
+   "ceiling_gain": 0.66,
    "ceiling_sig": null,
    "ceiling_why": null,
-   "why": "Rest-of-season value about 7.1 a week (model+season; next week 7.75). He would not start over anyone you have, so the gain is depth only: +0.6 a week (a quarter of his edge over Zach Charbonnet).",
+   "why": "Rest-of-season value about 7.1 a week (model+season; next week 7.75). He would not start over anyone you have, so the gain is depth only: +0.7 a week (a quarter of his edge over Audric Estime).",
+   "threats": [],
+   "league_bid": 3,
+   "league_bid_why": "$8 market (median TE winning bid (n=9), 1 likely bidder counting you), held to $3, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
+   "value_cap": 3,
+   "market": 8,
+   "market_basis": "median TE winning bid (n=9)",
+   "pace": 1.01,
+   "comparable": "Thu Nov 5 run's top TE add: Harold Fannin Jr. went $0 to tacocats with 2 bidders (losing: Be Safe, Get Jaxcinated $8).",
+   "comparable_bid": 0,
+   "to_beat": null,
+   "to_beat_why": "No likely bidder has a bidding pattern yet.",
+   "to_beat_within_value": null
+  },
+  {
+   "player_id": "5001",
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "team": "HOU",
+   "opp_next": "IND",
+   "next_proj": 6.44,
+   "last_actual": 7.6,
+   "ros": 6.88,
+   "ros_how": "model+season",
+   "value": 6.66,
+   "gain": 0.6,
+   "starter_gain": 0.0,
+   "depth_gain": 0.6,
+   "trending": 0,
+   "injury_status": null,
+   "would_start": false,
+   "drop": {
+    "player_id": "11579",
+    "name": "Audric Estime",
+    "pos": "RB",
+    "ros": 4.48
+   },
+   "bid": 3,
+   "bid_why": "0.6 pts/week x 7 weeks left x $0.60 per point",
+   "ceiling": null,
+   "ceiling_gap": null,
+   "ceiling_gain": 0.6,
+   "ceiling_sig": null,
+   "ceiling_why": null,
+   "why": "Rest-of-season value about 6.9 a week (model+season; next week 6.44). He would not start over anyone you have, so the gain is depth only: +0.6 a week (a quarter of his edge over Audric Estime).",
    "threats": [],
    "league_bid": 3,
    "league_bid_why": "$8 market (median TE winning bid (n=9), 1 likely bidder counting you), held to $3, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
@@ -2064,70 +2147,26 @@
    "ros": 6.75,
    "ros_how": "model+season",
    "value": 7.01,
-   "gain": 0.53,
+   "gain": 0.57,
    "starter_gain": 0.0,
-   "depth_gain": 0.53,
+   "depth_gain": 0.57,
    "trending": 330993,
-   "injury_status": "Questionable",
-   "would_start": false,
-   "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "ros": 4.64
-   },
-   "bid": 3,
-   "bid_why": "0.5 pts/week x 7 weeks left x $0.60 per point, x1.17 demand premium (330,993 Sleeper adds in 72h; the hottest player on the wire has 2,885,526)",
-   "ceiling": null,
-   "ceiling_gap": null,
-   "ceiling_gain": 0.53,
-   "ceiling_sig": null,
-   "ceiling_why": null,
-   "why": "Rest-of-season value about 6.7 a week (model+season; next week 7.27). He would not start over anyone you have, so the gain is depth only: +0.5 a week (a quarter of his edge over Zach Charbonnet).",
-   "threats": [],
-   "league_bid": 2,
-   "league_bid_why": "$8 market (median TE winning bid (n=9), 1 likely bidder counting you), held to $2, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
-   "value_cap": 2,
-   "market": 8,
-   "market_basis": "median TE winning bid (n=9)",
-   "pace": 1.01,
-   "comparable": "Thu Nov 5 run's top TE add: Harold Fannin Jr. went $0 to tacocats with 2 bidders (losing: Be Safe, Get Jaxcinated $8).",
-   "comparable_bid": 0,
-   "to_beat": null,
-   "to_beat_why": "No likely bidder has a bidding pattern yet.",
-   "to_beat_within_value": null
-  },
-  {
-   "player_id": "5001",
-   "name": "Dalton Schultz",
-   "pos": "TE",
-   "team": "HOU",
-   "opp_next": "IND",
-   "next_proj": 6.44,
-   "last_actual": 7.6,
-   "ros": 6.88,
-   "ros_how": "model+season",
-   "value": 6.66,
-   "gain": 0.56,
-   "starter_gain": 0.0,
-   "depth_gain": 0.56,
-   "trending": 0,
    "injury_status": null,
    "would_start": false,
    "drop": {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
+    "player_id": "11579",
+    "name": "Audric Estime",
     "pos": "RB",
-    "ros": 4.64
+    "ros": 4.48
    },
-   "bid": 2,
-   "bid_why": "0.6 pts/week x 7 weeks left x $0.60 per point",
+   "bid": 3,
+   "bid_why": "0.6 pts/week x 7 weeks left x $0.60 per point, x1.17 demand premium (330,993 Sleeper adds in 72h; the hottest player on the wire has 2,885,526)",
    "ceiling": null,
    "ceiling_gap": null,
-   "ceiling_gain": 0.56,
+   "ceiling_gain": 0.57,
    "ceiling_sig": null,
    "ceiling_why": null,
-   "why": "Rest-of-season value about 6.9 a week (model+season; next week 6.44). He would not start over anyone you have, so the gain is depth only: +0.6 a week (a quarter of his edge over Zach Charbonnet).",
+   "why": "Rest-of-season value about 6.7 a week (model+season; next week 7.27). He would not start over anyone you have, so the gain is depth only: +0.6 a week (a quarter of his edge over Audric Estime).",
    "threats": [],
    "league_bid": 2,
    "league_bid_why": "$8 market (median TE winning bid (n=9), 1 likely bidder counting you), held to $2, what he is worth to you; x1.01 budget pace: $83 of $200 left with 7 of 17 weeks to go, and you usually finish with FAAB unspent, so bids are scaled up to spend it down toward $0",
@@ -2154,8 +2193,79 @@
   "projected_leftover": 1,
   "summary": "At your pace ($117 spent in 10 weeks) you would finish with about $1 unspent; league bids are scaled x1.01 to spend it down."
  },
- "all_evaluated": 115,
+ "all_evaluated": 109,
  "drop_candidates": [
+  {
+   "player_id": "11579",
+   "name": "Audric Estime",
+   "pos": "RB",
+   "team": "NO",
+   "opp": "CHI",
+   "sleeper": 4.24,
+   "preseason": 6.4,
+   "season_avg": 3.39,
+   "n_games": 7,
+   "baseline": 4.48,
+   "expected": 4.33,
+   "injury_status": null,
+   "injury_body_part": null,
+   "practice": null,
+   "bye": false,
+   "playing": true,
+   "inj_mult": 1.0,
+   "boom_rate": 0.056,
+   "sd_wk": 4.691,
+   "vor": -63.8,
+   "started": false,
+   "actual_so_far": null,
+   "slot": "BN",
+   "why": "Sleeper projects 4.2, season average 3.4 over 7 games, preseason model 6.4. Blended expectation 4.3 vs CHI.",
+   "vacated": {
+    "player_id": "00-0039373",
+    "pos": "RB",
+    "team": "NO",
+    "estimator": "historical",
+    "n_out": 1,
+    "out": [
+     {
+      "player_id": "00-0041326",
+      "name": "CJ Donaldson",
+      "car": 0.0293,
+      "tgt": 0.004
+     }
+    ],
+    "vacated_tgt": 0.027,
+    "vacated_car": 0.127,
+    "absorbed_tgt": 0.004,
+    "absorbed_car": 0.029,
+    "own_tgt_share": 0.051,
+    "own_car_share": 0.364,
+    "ppt": 1.218,
+    "ppc": 0.661,
+    "team_tgt_pg": 34.74,
+    "team_car_pg": 25.3,
+    "hist_pairs_used": 0,
+    "hist_min_games": null,
+    "points": 0.66,
+    "n_games": 3,
+    "name": "Audric Estime",
+    "why": "CJ Donaldson out, vacating 3% of the targets and 13% of the carries. The proportional split gives him 0% of targets and 3% of carries, worth about 0.7 points. Display only: it does not change the expected number."
+   },
+   "vacated_pts": 0.66,
+   "ros": 4.48,
+   "ros_how": "model+season",
+   "protected": null,
+   "handcuff": {
+    "lead": "Travis Etienne",
+    "bump": 4.27
+   },
+   "drop_reasons": [
+    "rest-of-season 4.5/wk, the lowest of your 12 droppable players (model+season)",
+    "not in this week's recommended lineup",
+    "handcuff: NO backup to Travis Etienne, about +4.3/wk if Travis Etienne misses time"
+   ],
+   "held_from_auto_drop": false
+  },
   {
    "player_id": "9753",
    "name": "Zach Charbonnet",
@@ -2186,7 +2296,7 @@
     "pos": "RB",
     "team": "SEA",
     "estimator": "historical",
-    "n_out": 3,
+    "n_out": 4,
     "out": [
      {
       "player_id": "00-0039299",
@@ -2197,7 +2307,7 @@
      {
       "player_id": "00-0040067",
       "name": "Jacardia Wright",
-      "car": 0.0459,
+      "car": 0.061,
       "tgt": 0.0
      },
      {
@@ -2205,12 +2315,18 @@
       "name": "Robbie Ouzts",
       "car": 0.0,
       "tgt": 0.0
+     },
+     {
+      "player_id": "00-0041512",
+      "name": "Jadarian Price",
+      "car": 0.1386,
+      "tgt": 0.0405
      }
     ],
-    "vacated_tgt": 0.038,
-    "vacated_car": 0.262,
-    "absorbed_tgt": 0.038,
-    "absorbed_car": 0.046,
+    "vacated_tgt": 0.13,
+    "vacated_car": 0.606,
+    "absorbed_tgt": 0.078,
+    "absorbed_car": 0.2,
     "own_tgt_share": 0.055,
     "own_car_share": 0.422,
     "ppt": 0.872,
@@ -2219,23 +2335,23 @@
     "team_car_pg": 29.83,
     "hist_pairs_used": 2,
     "hist_min_games": 6,
-    "points": 1.67,
+    "points": 5.14,
     "n_games": 3,
     "name": "Zach Charbonnet",
-    "why": "George Holani, Jacardia Wright, Robbie Ouzts out, vacating 4% of the targets and 26% of the carries. The historical split gives him 4% of targets and 5% of carries, worth about 1.7 points. Display only: it does not change the expected number."
+    "why": "George Holani, Jacardia Wright, Robbie Ouzts and 1 more out, vacating 13% of the targets and 61% of the carries. The historical split gives him 8% of targets and 20% of carries, worth about 5.1 points. Display only: it does not change the expected number."
    },
-   "vacated_pts": 1.67,
+   "vacated_pts": 5.14,
    "ros": 4.64,
    "ros_how": "model+season",
    "protected": null,
    "handcuff": {
     "lead": "Emanuel Wilson",
-    "bump": 5.45
+    "bump": 13.65
    },
    "drop_reasons": [
-    "rest-of-season 4.6/wk, the lowest of your 12 droppable players (model+season)",
+    "rest-of-season 4.6/wk, the #2 lowest of your 12 droppable players (model+season)",
     "not in this week's recommended lineup",
-    "handcuff: SEA backup to Emanuel Wilson, about +5.5/wk if Emanuel Wilson misses time"
+    "handcuff: SEA backup to Emanuel Wilson, about +13.7/wk if Emanuel Wilson misses time"
    ],
    "held_from_auto_drop": false
   },
@@ -2269,17 +2385,22 @@
     "pos": "WR",
     "team": "NYG",
     "estimator": "historical",
-    "n_out": 1,
+    "n_out": 2,
     "out": [
      {
       "player_id": "00-0034419",
       "name": "Braxton Berrios",
       "tgt": 0.0045
+     },
+     {
+      "player_id": "00-0038576",
+      "name": "Charlie Jones",
+      "tgt": 0.0011
      }
     ],
-    "vacated_tgt": 0.03,
+    "vacated_tgt": 0.037,
     "vacated_car": null,
-    "absorbed_tgt": 0.004,
+    "absorbed_tgt": 0.006,
     "absorbed_car": null,
     "own_tgt_share": 0.14,
     "own_car_share": 0.0,
@@ -2289,18 +2410,18 @@
     "team_car_pg": 29.08,
     "hist_pairs_used": 0,
     "hist_min_games": null,
-    "points": 0.19,
+    "points": 0.24,
     "n_games": 9,
     "name": "Malachi Fields",
-    "why": "Braxton Berrios out, vacating 3% of the targets. The proportional split gives him 0% of targets, worth about 0.2 points. Display only: it does not change the expected number."
+    "why": "Braxton Berrios, Charlie Jones out, vacating 4% of the targets. The proportional split gives him 1% of targets, worth about 0.2 points. Display only: it does not change the expected number."
    },
-   "vacated_pts": 0.19,
+   "vacated_pts": 0.24,
    "ros": 5.79,
    "ros_how": "model+season",
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 5.8/wk, the #2 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 5.8/wk, the #3 lowest of your 12 droppable players (model+season)",
     "not in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
@@ -2335,9 +2456,15 @@
     "pos": "WR",
     "team": "LAC",
     "estimator": "historical",
-    "n_out": 0,
-    "out": [],
-    "vacated_tgt": 0.0,
+    "n_out": 1,
+    "out": [
+     {
+      "player_id": "00-0041550",
+      "name": "Brenen Thompson",
+      "tgt": 0.0
+     }
+    ],
+    "vacated_tgt": 0.115,
     "vacated_car": null,
     "absorbed_tgt": 0.0,
     "absorbed_car": null,
@@ -2347,12 +2474,12 @@
     "ppc": 0.746,
     "team_tgt_pg": 28.74,
     "team_car_pg": 28.52,
-    "hist_pairs_used": 0,
-    "hist_min_games": null,
+    "hist_pairs_used": 1,
+    "hist_min_games": 4,
     "points": 0.0,
     "n_games": 6,
     "name": "Ladd McConkey",
-    "why": "No teammate at his position is ruled out, so nothing is vacated."
+    "why": "Brenen Thompson out, vacating 12% of the targets. The historical split gives him none of it, worth about 0.0 points. Display only: it does not change the expected number."
    },
    "vacated_pts": 0.0,
    "ros": 6.81,
@@ -2360,7 +2487,7 @@
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 6.8/wk, the #3 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 6.8/wk, the #4 lowest of your 12 droppable players (model+season)",
     "starts in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
@@ -2420,75 +2547,85 @@
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 7.1/wk, the #4 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 7.1/wk, the #5 lowest of your 12 droppable players (model+season)",
     "not in this week's recommended lineup"
-   ],
-   "held_from_auto_drop": false
-  },
-  {
-   "player_id": "5947",
-   "name": "Jakobi Meyers",
-   "pos": "WR",
-   "team": "JAX",
-   "opp": "NYG",
-   "sleeper": 7.29,
-   "preseason": 9.21,
-   "season_avg": 7.5,
-   "n_games": 9,
-   "baseline": 8.03,
-   "expected": 6.79,
-   "injury_status": "Questionable",
-   "injury_body_part": "Ankle",
-   "practice": null,
-   "bye": false,
-   "playing": true,
-   "inj_mult": 0.9,
-   "boom_rate": 0.129,
-   "sd_wk": 4.947,
-   "vor": 13.1,
-   "started": false,
-   "actual_so_far": null,
-   "slot": "FLEX",
-   "why": "Sleeper projects 7.3, season average 7.5 over 9 games, preseason model 9.2, Questionable (Ankle) cuts it by 9%. Blended expectation 6.8 vs NYG.",
-   "vacated": {
-    "player_id": " 00-0034960",
-    "pos": "WR",
-    "team": "JAX",
-    "estimator": "historical",
-    "n_out": 0,
-    "out": [],
-    "vacated_tgt": 0.0,
-    "vacated_car": null,
-    "absorbed_tgt": 0.0,
-    "absorbed_car": null,
-    "own_tgt_share": 0.0,
-    "own_car_share": 0.0,
-    "ppt": 0.0,
-    "ppc": 0.0,
-    "team_tgt_pg": 29.83,
-    "team_car_pg": 29.67,
-    "hist_pairs_used": 0,
-    "hist_min_games": null,
-    "points": 0.0,
-    "n_games": 0,
-    "name": "Jakobi Meyers",
-    "why": "No teammate at his position is ruled out, so nothing is vacated."
-   },
-   "vacated_pts": 0.0,
-   "ros": 8.03,
-   "ros_how": "model+season",
-   "protected": null,
-   "handcuff": null,
-   "drop_reasons": [
-    "rest-of-season 8.0/wk, the #5 lowest of your 12 droppable players (model+season)",
-    "starts in this week's recommended lineup",
-    "Questionable (Ankle)"
    ],
    "held_from_auto_drop": false
   }
  ],
  "drop_list": [
   {
+   "player_id": "11579",
+   "name": "Audric Estime",
+   "pos": "RB",
+   "team": "NO",
+   "opp": "CHI",
+   "sleeper": 4.24,
+   "preseason": 6.4,
+   "season_avg": 3.39,
+   "n_games": 7,
+   "baseline": 4.48,
+   "expected": 4.33,
+   "injury_status": null,
+   "injury_body_part": null,
+   "practice": null,
+   "bye": false,
+   "playing": true,
+   "inj_mult": 1.0,
+   "boom_rate": 0.056,
+   "sd_wk": 4.691,
+   "vor": -63.8,
+   "started": false,
+   "actual_so_far": null,
+   "slot": "BN",
+   "why": "Sleeper projects 4.2, season average 3.4 over 7 games, preseason model 6.4. Blended expectation 4.3 vs CHI.",
+   "vacated": {
+    "player_id": "00-0039373",
+    "pos": "RB",
+    "team": "NO",
+    "estimator": "historical",
+    "n_out": 1,
+    "out": [
+     {
+      "player_id": "00-0041326",
+      "name": "CJ Donaldson",
+      "car": 0.0293,
+      "tgt": 0.004
+     }
+    ],
+    "vacated_tgt": 0.027,
+    "vacated_car": 0.127,
+    "absorbed_tgt": 0.004,
+    "absorbed_car": 0.029,
+    "own_tgt_share": 0.051,
+    "own_car_share": 0.364,
+    "ppt": 1.218,
+    "ppc": 0.661,
+    "team_tgt_pg": 34.74,
+    "team_car_pg": 25.3,
+    "hist_pairs_used": 0,
+    "hist_min_games": null,
+    "points": 0.66,
+    "n_games": 3,
+    "name": "Audric Estime",
+    "why": "CJ Donaldson out, vacating 3% of the targets and 13% of the carries. The proportional split gives him 0% of targets and 3% of carries, worth about 0.7 points. Display only: it does not change the expected number."
+   },
+   "vacated_pts": 0.66,
+   "ros": 4.48,
+   "ros_how": "model+season",
+   "protected": null,
+   "handcuff": {
+    "lead": "Travis Etienne",
+    "bump": 4.27
+   },
+   "drop_reasons": [
+    "rest-of-season 4.5/wk, the lowest of your 12 droppable players (model+season)",
+    "not in this week's recommended lineup",
+    "handcuff: NO backup to Travis Etienne, about +4.3/wk if Travis Etienne misses time"
+   ],
+   "held_from_auto_drop": false
+  },
+  {
    "player_id": "9753",
    "name": "Zach Charbonnet",
    "pos": "RB",
@@ -2518,7 +2655,7 @@
     "pos": "RB",
     "team": "SEA",
     "estimator": "historical",
-    "n_out": 3,
+    "n_out": 4,
     "out": [
      {
       "player_id": "00-0039299",
@@ -2529,7 +2666,7 @@
      {
       "player_id": "00-0040067",
       "name": "Jacardia Wright",
-      "car": 0.0459,
+      "car": 0.061,
       "tgt": 0.0
      },
      {
@@ -2537,12 +2674,18 @@
       "name": "Robbie Ouzts",
       "car": 0.0,
       "tgt": 0.0
+     },
+     {
+      "player_id": "00-0041512",
+      "name": "Jadarian Price",
+      "car": 0.1386,
+      "tgt": 0.0405
      }
     ],
-    "vacated_tgt": 0.038,
-    "vacated_car": 0.262,
-    "absorbed_tgt": 0.038,
-    "absorbed_car": 0.046,
+    "vacated_tgt": 0.13,
+    "vacated_car": 0.606,
+    "absorbed_tgt": 0.078,
+    "absorbed_car": 0.2,
     "own_tgt_share": 0.055,
     "own_car_share": 0.422,
     "ppt": 0.872,
@@ -2551,23 +2694,23 @@
     "team_car_pg": 29.83,
     "hist_pairs_used": 2,
     "hist_min_games": 6,
-    "points": 1.67,
+    "points": 5.14,
     "n_games": 3,
     "name": "Zach Charbonnet",
-    "why": "George Holani, Jacardia Wright, Robbie Ouzts out, vacating 4% of the targets and 26% of the carries. The historical split gives him 4% of targets and 5% of carries, worth about 1.7 points. Display only: it does not change the expected number."
+    "why": "George Holani, Jacardia Wright, Robbie Ouzts and 1 more out, vacating 13% of the targets and 61% of the carries. The historical split gives him 8% of targets and 20% of carries, worth about 5.1 points. Display only: it does not change the expected number."
    },
-   "vacated_pts": 1.67,
+   "vacated_pts": 5.14,
    "ros": 4.64,
    "ros_how": "model+season",
    "protected": null,
    "handcuff": {
     "lead": "Emanuel Wilson",
-    "bump": 5.45
+    "bump": 13.65
    },
    "drop_reasons": [
-    "rest-of-season 4.6/wk, the lowest of your 12 droppable players (model+season)",
+    "rest-of-season 4.6/wk, the #2 lowest of your 12 droppable players (model+season)",
     "not in this week's recommended lineup",
-    "handcuff: SEA backup to Emanuel Wilson, about +5.5/wk if Emanuel Wilson misses time"
+    "handcuff: SEA backup to Emanuel Wilson, about +13.7/wk if Emanuel Wilson misses time"
    ],
    "held_from_auto_drop": false
   },
@@ -2601,17 +2744,22 @@
     "pos": "WR",
     "team": "NYG",
     "estimator": "historical",
-    "n_out": 1,
+    "n_out": 2,
     "out": [
      {
       "player_id": "00-0034419",
       "name": "Braxton Berrios",
       "tgt": 0.0045
+     },
+     {
+      "player_id": "00-0038576",
+      "name": "Charlie Jones",
+      "tgt": 0.0011
      }
     ],
-    "vacated_tgt": 0.03,
+    "vacated_tgt": 0.037,
     "vacated_car": null,
-    "absorbed_tgt": 0.004,
+    "absorbed_tgt": 0.006,
     "absorbed_car": null,
     "own_tgt_share": 0.14,
     "own_car_share": 0.0,
@@ -2621,18 +2769,18 @@
     "team_car_pg": 29.08,
     "hist_pairs_used": 0,
     "hist_min_games": null,
-    "points": 0.19,
+    "points": 0.24,
     "n_games": 9,
     "name": "Malachi Fields",
-    "why": "Braxton Berrios out, vacating 3% of the targets. The proportional split gives him 0% of targets, worth about 0.2 points. Display only: it does not change the expected number."
+    "why": "Braxton Berrios, Charlie Jones out, vacating 4% of the targets. The proportional split gives him 1% of targets, worth about 0.2 points. Display only: it does not change the expected number."
    },
-   "vacated_pts": 0.19,
+   "vacated_pts": 0.24,
    "ros": 5.79,
    "ros_how": "model+season",
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 5.8/wk, the #2 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 5.8/wk, the #3 lowest of your 12 droppable players (model+season)",
     "not in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
@@ -2667,9 +2815,15 @@
     "pos": "WR",
     "team": "LAC",
     "estimator": "historical",
-    "n_out": 0,
-    "out": [],
-    "vacated_tgt": 0.0,
+    "n_out": 1,
+    "out": [
+     {
+      "player_id": "00-0041550",
+      "name": "Brenen Thompson",
+      "tgt": 0.0
+     }
+    ],
+    "vacated_tgt": 0.115,
     "vacated_car": null,
     "absorbed_tgt": 0.0,
     "absorbed_car": null,
@@ -2679,12 +2833,12 @@
     "ppc": 0.746,
     "team_tgt_pg": 28.74,
     "team_car_pg": 28.52,
-    "hist_pairs_used": 0,
-    "hist_min_games": null,
+    "hist_pairs_used": 1,
+    "hist_min_games": 4,
     "points": 0.0,
     "n_games": 6,
     "name": "Ladd McConkey",
-    "why": "No teammate at his position is ruled out, so nothing is vacated."
+    "why": "Brenen Thompson out, vacating 12% of the targets. The historical split gives him none of it, worth about 0.0 points. Display only: it does not change the expected number."
    },
    "vacated_pts": 0.0,
    "ros": 6.81,
@@ -2692,7 +2846,7 @@
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 6.8/wk, the #3 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 6.8/wk, the #4 lowest of your 12 droppable players (model+season)",
     "starts in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
@@ -2752,7 +2906,7 @@
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 7.1/wk, the #4 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 7.1/wk, the #5 lowest of your 12 droppable players (model+season)",
     "not in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
@@ -2812,7 +2966,7 @@
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 8.0/wk, the #5 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 8.0/wk, the #6 lowest of your 12 droppable players (model+season)",
     "starts in this week's recommended lineup",
     "Questionable (Ankle)"
    ],
@@ -2829,20 +2983,20 @@
    "season_avg": 6.92,
    "n_games": 6,
    "baseline": 8.33,
-   "expected": 7.76,
-   "injury_status": null,
-   "injury_body_part": null,
+   "expected": 6.98,
+   "injury_status": "Questionable",
+   "injury_body_part": "Concussion",
    "practice": null,
    "bye": false,
    "playing": true,
-   "inj_mult": 1.0,
+   "inj_mult": 0.9,
    "boom_rate": 0.242,
    "sd_wk": 7.725,
    "vor": 39.2,
    "started": false,
    "actual_so_far": null,
    "slot": "RB",
-   "why": "Sleeper projects 7.5, season average 6.9 over 6 games, preseason model 10.4. Blended expectation 7.8 vs PHI.",
+   "why": "Sleeper projects 7.5, season average 6.9 over 6 games, preseason model 10.4, Questionable (Concussion) cuts it by 9%. Blended expectation 7.0 vs PHI.",
    "vacated": {
     "player_id": "00-0036139",
     "pos": "RB",
@@ -2876,11 +3030,13 @@
     "bump": 9.71
    },
    "drop_reasons": [
-    "rest-of-season 8.3/wk, the #6 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 8.3/wk, the #7 lowest of your 12 droppable players (model+season)",
     "starts in this week's recommended lineup",
-    "handcuff: PIT backup to Jaylen Warren, about +9.7/wk if Jaylen Warren misses time"
+    "Questionable (Concussion)",
+    "handcuff: PIT backup to Jaylen Warren, about +9.7/wk if Jaylen Warren misses time",
+    "held back from the auto-drop: injured handcuff, and Malachi Fields (5.8/wk, healthy) is a lower-value drop"
    ],
-   "held_from_auto_drop": false
+   "held_from_auto_drop": true
   },
   {
    "player_id": "13346",
@@ -2894,12 +3050,12 @@
    "n_games": 10,
    "baseline": 8.57,
    "expected": 0.0,
-   "injury_status": "Questionable",
-   "injury_body_part": "Quadriceps",
+   "injury_status": null,
+   "injury_body_part": null,
    "practice": null,
    "bye": true,
    "playing": false,
-   "inj_mult": 0.9,
+   "inj_mult": 1.0,
    "boom_rate": null,
    "sd_wk": null,
    "vor": -49.7,
@@ -2937,9 +3093,8 @@
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 8.6/wk, the #7 lowest of your 12 droppable players (model+season)",
-    "not in this week's recommended lineup",
-    "Questionable (Quadriceps)"
+    "rest-of-season 8.6/wk, the #8 lowest of your 12 droppable players (model+season)",
+    "not in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
   },
@@ -2973,25 +3128,19 @@
     "pos": "RB",
     "team": "HOU",
     "estimator": "historical",
-    "n_out": 2,
+    "n_out": 1,
     "out": [
-     {
-      "player_id": "00-0039405",
-      "name": "Jawhar Jordan",
-      "car": 0.1167,
-      "tgt": 0.0162
-     },
      {
       "player_id": "00-0039603",
       "name": "British Brooks",
-      "car": 0.0189,
+      "car": 0.0153,
       "tgt": 0.0
      }
     ],
-    "vacated_tgt": 0.051,
-    "vacated_car": 0.386,
-    "absorbed_tgt": 0.016,
-    "absorbed_car": 0.136,
+    "vacated_tgt": 0.0,
+    "vacated_car": 0.054,
+    "absorbed_tgt": 0.0,
+    "absorbed_car": 0.015,
     "own_tgt_share": 0.068,
     "own_car_share": 0.491,
     "ppt": 1.066,
@@ -3000,18 +3149,18 @@
     "team_car_pg": 25.57,
     "hist_pairs_used": 0,
     "hist_min_games": null,
-    "points": 2.21,
+    "points": 0.18,
     "n_games": 9,
     "name": "Woody Marks",
-    "why": "Jawhar Jordan, British Brooks out, vacating 5% of the targets and 39% of the carries. The proportional split gives him 2% of targets and 14% of carries, worth about 2.2 points. Display only: it does not change the expected number."
+    "why": "British Brooks out, vacating 5% of the carries. The proportional split gives him 2% of carries, worth about 0.2 points. Display only: it does not change the expected number."
    },
-   "vacated_pts": 2.21,
+   "vacated_pts": 0.18,
    "ros": 8.61,
    "ros_how": "model+season",
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 8.6/wk, the #8 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 8.6/wk, the #9 lowest of your 12 droppable players (model+season)",
     "not in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
@@ -3027,20 +3176,20 @@
    "season_avg": 8.42,
    "n_games": 9,
    "baseline": 8.91,
-   "expected": 7.61,
-   "injury_status": "Questionable",
-   "injury_body_part": "Groin",
+   "expected": 8.45,
+   "injury_status": null,
+   "injury_body_part": null,
    "practice": null,
    "bye": false,
    "playing": true,
-   "inj_mult": 0.9,
+   "inj_mult": 1.0,
    "boom_rate": 0.2,
    "sd_wk": 6.058,
    "vor": 22.3,
    "started": false,
    "actual_so_far": null,
    "slot": "FLEX",
-   "why": "Sleeper projects 8.2, season average 8.4 over 9 games, preseason model 10.0, Questionable (Groin) cuts it by 9%. Blended expectation 7.6 vs PHI.",
+   "why": "Sleeper projects 8.2, season average 8.4 over 9 games, preseason model 10.0. Blended expectation 8.4 vs PHI.",
    "vacated": {
     "player_id": " 00-0035640",
     "pos": "WR",
@@ -3077,81 +3226,8 @@
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 8.9/wk, the #9 lowest of your 12 droppable players (model+season)",
-    "starts in this week's recommended lineup",
-    "Questionable (Groin)"
-   ],
-   "held_from_auto_drop": false
-  },
-  {
-   "player_id": "2133",
-   "name": "Davante Adams",
-   "pos": "WR",
-   "team": "LAR",
-   "opp": null,
-   "sleeper": 0.0,
-   "preseason": 12.3,
-   "season_avg": 8.9,
-   "n_games": 10,
-   "baseline": 9.87,
-   "expected": 0.0,
-   "injury_status": "IR",
-   "injury_body_part": "Hamstring",
-   "practice": null,
-   "bye": false,
-   "playing": false,
-   "inj_mult": 0.0,
-   "boom_rate": 0.357,
-   "sd_wk": 8.123,
-   "vor": 51.4,
-   "started": false,
-   "actual_so_far": null,
-   "slot": "BN",
-   "why": "Ruled IR, 0 points.",
-   "vacated": {
-    "player_id": "00-0031381",
-    "pos": "WR",
-    "team": "LA",
-    "estimator": "historical",
-    "n_out": 2,
-    "out": [
-     {
-      "player_id": "00-0039075",
-      "name": "Puka Nacua",
-      "tgt": 0.0
-     },
-     {
-      "player_id": "00-0039751",
-      "name": "Jordan Whittington",
-      "tgt": 0.0244
-     }
-    ],
-    "vacated_tgt": 0.378,
-    "vacated_car": null,
-    "absorbed_tgt": 0.024,
-    "absorbed_car": null,
-    "own_tgt_share": 0.22,
-    "own_car_share": 0.0,
-    "ppt": 1.794,
-    "ppc": 0.746,
-    "team_tgt_pg": 35.05,
-    "team_car_pg": 29.3,
-    "hist_pairs_used": 2,
-    "hist_min_games": 3,
-    "points": 1.53,
-    "n_games": 6,
-    "name": "Davante Adams",
-    "why": "Puka Nacua, Jordan Whittington out, vacating 38% of the targets. The historical split gives him 2% of targets, worth about 1.5 points. Display only: it does not change the expected number."
-   },
-   "vacated_pts": 1.53,
-   "ros": 9.87,
-   "ros_how": "model+season",
-   "protected": null,
-   "handcuff": null,
-   "drop_reasons": [
-    "rest-of-season 9.9/wk, the #10 lowest of your 12 droppable players (model+season)",
-    "not in this week's recommended lineup",
-    "IR (Hamstring)"
+    "rest-of-season 8.9/wk, the #10 lowest of your 12 droppable players (model+season)",
+    "starts in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
   },
@@ -3508,78 +3584,6 @@
    "handcuff": null
   },
   {
-   "player_id": "2133",
-   "name": "Davante Adams",
-   "pos": "WR",
-   "team": "LAR",
-   "opp": null,
-   "sleeper": 0.0,
-   "preseason": 12.3,
-   "season_avg": 8.9,
-   "n_games": 10,
-   "baseline": 9.87,
-   "expected": 0.0,
-   "injury_status": "IR",
-   "injury_body_part": "Hamstring",
-   "practice": null,
-   "bye": false,
-   "playing": false,
-   "inj_mult": 0.0,
-   "boom_rate": 0.357,
-   "sd_wk": 8.123,
-   "vor": 51.4,
-   "started": false,
-   "actual_so_far": null,
-   "slot": "BN",
-   "why": "Ruled IR, 0 points.",
-   "vacated": {
-    "player_id": "00-0031381",
-    "pos": "WR",
-    "team": "LA",
-    "estimator": "historical",
-    "n_out": 2,
-    "out": [
-     {
-      "player_id": "00-0039075",
-      "name": "Puka Nacua",
-      "tgt": 0.0
-     },
-     {
-      "player_id": "00-0039751",
-      "name": "Jordan Whittington",
-      "tgt": 0.0244
-     }
-    ],
-    "vacated_tgt": 0.378,
-    "vacated_car": null,
-    "absorbed_tgt": 0.024,
-    "absorbed_car": null,
-    "own_tgt_share": 0.22,
-    "own_car_share": 0.0,
-    "ppt": 1.794,
-    "ppc": 0.746,
-    "team_tgt_pg": 35.05,
-    "team_car_pg": 29.3,
-    "hist_pairs_used": 2,
-    "hist_min_games": 3,
-    "points": 1.53,
-    "n_games": 6,
-    "name": "Davante Adams",
-    "why": "Puka Nacua, Jordan Whittington out, vacating 38% of the targets. The historical split gives him 2% of targets, worth about 1.5 points. Display only: it does not change the expected number."
-   },
-   "vacated_pts": 1.53,
-   "ros": 9.87,
-   "ros_how": "model+season",
-   "protected": null,
-   "handcuff": null,
-   "drop_reasons": [
-    "rest-of-season 9.9/wk, the #10 lowest of your 12 droppable players (model+season)",
-    "not in this week's recommended lineup",
-    "IR (Hamstring)"
-   ],
-   "held_from_auto_drop": false
-  },
-  {
    "player_id": "5846",
    "name": "DK Metcalf",
    "pos": "WR",
@@ -3590,20 +3594,20 @@
    "season_avg": 8.42,
    "n_games": 9,
    "baseline": 8.91,
-   "expected": 7.61,
-   "injury_status": "Questionable",
-   "injury_body_part": "Groin",
+   "expected": 8.45,
+   "injury_status": null,
+   "injury_body_part": null,
    "practice": null,
    "bye": false,
    "playing": true,
-   "inj_mult": 0.9,
+   "inj_mult": 1.0,
    "boom_rate": 0.2,
    "sd_wk": 6.058,
    "vor": 22.3,
    "started": false,
    "actual_so_far": null,
    "slot": "FLEX",
-   "why": "Sleeper projects 8.2, season average 8.4 over 9 games, preseason model 10.0, Questionable (Groin) cuts it by 9%. Blended expectation 7.6 vs PHI.",
+   "why": "Sleeper projects 8.2, season average 8.4 over 9 games, preseason model 10.0. Blended expectation 8.4 vs PHI.",
    "vacated": {
     "player_id": " 00-0035640",
     "pos": "WR",
@@ -3640,9 +3644,8 @@
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 8.9/wk, the #9 lowest of your 12 droppable players (model+season)",
-    "starts in this week's recommended lineup",
-    "Questionable (Groin)"
+    "rest-of-season 8.9/wk, the #10 lowest of your 12 droppable players (model+season)",
+    "starts in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
   },
@@ -3676,25 +3679,19 @@
     "pos": "RB",
     "team": "HOU",
     "estimator": "historical",
-    "n_out": 2,
+    "n_out": 1,
     "out": [
-     {
-      "player_id": "00-0039405",
-      "name": "Jawhar Jordan",
-      "car": 0.1167,
-      "tgt": 0.0162
-     },
      {
       "player_id": "00-0039603",
       "name": "British Brooks",
-      "car": 0.0189,
+      "car": 0.0153,
       "tgt": 0.0
      }
     ],
-    "vacated_tgt": 0.051,
-    "vacated_car": 0.386,
-    "absorbed_tgt": 0.016,
-    "absorbed_car": 0.136,
+    "vacated_tgt": 0.0,
+    "vacated_car": 0.054,
+    "absorbed_tgt": 0.0,
+    "absorbed_car": 0.015,
     "own_tgt_share": 0.068,
     "own_car_share": 0.491,
     "ppt": 1.066,
@@ -3703,18 +3700,18 @@
     "team_car_pg": 25.57,
     "hist_pairs_used": 0,
     "hist_min_games": null,
-    "points": 2.21,
+    "points": 0.18,
     "n_games": 9,
     "name": "Woody Marks",
-    "why": "Jawhar Jordan, British Brooks out, vacating 5% of the targets and 39% of the carries. The proportional split gives him 2% of targets and 14% of carries, worth about 2.2 points. Display only: it does not change the expected number."
+    "why": "British Brooks out, vacating 5% of the carries. The proportional split gives him 2% of carries, worth about 0.2 points. Display only: it does not change the expected number."
    },
-   "vacated_pts": 2.21,
+   "vacated_pts": 0.18,
    "ros": 8.61,
    "ros_how": "model+season",
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 8.6/wk, the #8 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 8.6/wk, the #9 lowest of your 12 droppable players (model+season)",
     "not in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
@@ -3731,12 +3728,12 @@
    "n_games": 10,
    "baseline": 8.57,
    "expected": 0.0,
-   "injury_status": "Questionable",
-   "injury_body_part": "Quadriceps",
+   "injury_status": null,
+   "injury_body_part": null,
    "practice": null,
    "bye": true,
    "playing": false,
-   "inj_mult": 0.9,
+   "inj_mult": 1.0,
    "boom_rate": null,
    "sd_wk": null,
    "vor": -49.7,
@@ -3774,9 +3771,8 @@
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 8.6/wk, the #7 lowest of your 12 droppable players (model+season)",
-    "not in this week's recommended lineup",
-    "Questionable (Quadriceps)"
+    "rest-of-season 8.6/wk, the #8 lowest of your 12 droppable players (model+season)",
+    "not in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
   },
@@ -3791,20 +3787,20 @@
    "season_avg": 6.92,
    "n_games": 6,
    "baseline": 8.33,
-   "expected": 7.76,
-   "injury_status": null,
-   "injury_body_part": null,
+   "expected": 6.98,
+   "injury_status": "Questionable",
+   "injury_body_part": "Concussion",
    "practice": null,
    "bye": false,
    "playing": true,
-   "inj_mult": 1.0,
+   "inj_mult": 0.9,
    "boom_rate": 0.242,
    "sd_wk": 7.725,
    "vor": 39.2,
    "started": false,
    "actual_so_far": null,
    "slot": "RB",
-   "why": "Sleeper projects 7.5, season average 6.9 over 6 games, preseason model 10.4. Blended expectation 7.8 vs PHI.",
+   "why": "Sleeper projects 7.5, season average 6.9 over 6 games, preseason model 10.4, Questionable (Concussion) cuts it by 9%. Blended expectation 7.0 vs PHI.",
    "vacated": {
     "player_id": "00-0036139",
     "pos": "RB",
@@ -3838,11 +3834,13 @@
     "bump": 9.71
    },
    "drop_reasons": [
-    "rest-of-season 8.3/wk, the #6 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 8.3/wk, the #7 lowest of your 12 droppable players (model+season)",
     "starts in this week's recommended lineup",
-    "handcuff: PIT backup to Jaylen Warren, about +9.7/wk if Jaylen Warren misses time"
+    "Questionable (Concussion)",
+    "handcuff: PIT backup to Jaylen Warren, about +9.7/wk if Jaylen Warren misses time",
+    "held back from the auto-drop: injured handcuff, and Malachi Fields (5.8/wk, healthy) is a lower-value drop"
    ],
-   "held_from_auto_drop": false
+   "held_from_auto_drop": true
   },
   {
    "player_id": "5947",
@@ -3899,7 +3897,7 @@
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 8.0/wk, the #5 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 8.0/wk, the #6 lowest of your 12 droppable players (model+season)",
     "starts in this week's recommended lineup",
     "Questionable (Ankle)"
    ],
@@ -3960,7 +3958,7 @@
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 7.1/wk, the #4 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 7.1/wk, the #5 lowest of your 12 droppable players (model+season)",
     "not in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
@@ -3995,9 +3993,15 @@
     "pos": "WR",
     "team": "LAC",
     "estimator": "historical",
-    "n_out": 0,
-    "out": [],
-    "vacated_tgt": 0.0,
+    "n_out": 1,
+    "out": [
+     {
+      "player_id": "00-0041550",
+      "name": "Brenen Thompson",
+      "tgt": 0.0
+     }
+    ],
+    "vacated_tgt": 0.115,
     "vacated_car": null,
     "absorbed_tgt": 0.0,
     "absorbed_car": null,
@@ -4007,12 +4011,12 @@
     "ppc": 0.746,
     "team_tgt_pg": 28.74,
     "team_car_pg": 28.52,
-    "hist_pairs_used": 0,
-    "hist_min_games": null,
+    "hist_pairs_used": 1,
+    "hist_min_games": 4,
     "points": 0.0,
     "n_games": 6,
     "name": "Ladd McConkey",
-    "why": "No teammate at his position is ruled out, so nothing is vacated."
+    "why": "Brenen Thompson out, vacating 12% of the targets. The historical split gives him none of it, worth about 0.0 points. Display only: it does not change the expected number."
    },
    "vacated_pts": 0.0,
    "ros": 6.81,
@@ -4020,7 +4024,7 @@
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 6.8/wk, the #3 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 6.8/wk, the #4 lowest of your 12 droppable players (model+season)",
     "starts in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
@@ -4055,17 +4059,22 @@
     "pos": "WR",
     "team": "NYG",
     "estimator": "historical",
-    "n_out": 1,
+    "n_out": 2,
     "out": [
      {
       "player_id": "00-0034419",
       "name": "Braxton Berrios",
       "tgt": 0.0045
+     },
+     {
+      "player_id": "00-0038576",
+      "name": "Charlie Jones",
+      "tgt": 0.0011
      }
     ],
-    "vacated_tgt": 0.03,
+    "vacated_tgt": 0.037,
     "vacated_car": null,
-    "absorbed_tgt": 0.004,
+    "absorbed_tgt": 0.006,
     "absorbed_car": null,
     "own_tgt_share": 0.14,
     "own_car_share": 0.0,
@@ -4075,18 +4084,18 @@
     "team_car_pg": 29.08,
     "hist_pairs_used": 0,
     "hist_min_games": null,
-    "points": 0.19,
+    "points": 0.24,
     "n_games": 9,
     "name": "Malachi Fields",
-    "why": "Braxton Berrios out, vacating 3% of the targets. The proportional split gives him 0% of targets, worth about 0.2 points. Display only: it does not change the expected number."
+    "why": "Braxton Berrios, Charlie Jones out, vacating 4% of the targets. The proportional split gives him 1% of targets, worth about 0.2 points. Display only: it does not change the expected number."
    },
-   "vacated_pts": 0.19,
+   "vacated_pts": 0.24,
    "ros": 5.79,
    "ros_how": "model+season",
    "protected": null,
    "handcuff": null,
    "drop_reasons": [
-    "rest-of-season 5.8/wk, the #2 lowest of your 12 droppable players (model+season)",
+    "rest-of-season 5.8/wk, the #3 lowest of your 12 droppable players (model+season)",
     "not in this week's recommended lineup"
    ],
    "held_from_auto_drop": false
@@ -4121,7 +4130,7 @@
     "pos": "RB",
     "team": "SEA",
     "estimator": "historical",
-    "n_out": 3,
+    "n_out": 4,
     "out": [
      {
       "player_id": "00-0039299",
@@ -4132,7 +4141,7 @@
      {
       "player_id": "00-0040067",
       "name": "Jacardia Wright",
-      "car": 0.0459,
+      "car": 0.061,
       "tgt": 0.0
      },
      {
@@ -4140,12 +4149,18 @@
       "name": "Robbie Ouzts",
       "car": 0.0,
       "tgt": 0.0
+     },
+     {
+      "player_id": "00-0041512",
+      "name": "Jadarian Price",
+      "car": 0.1386,
+      "tgt": 0.0405
      }
     ],
-    "vacated_tgt": 0.038,
-    "vacated_car": 0.262,
-    "absorbed_tgt": 0.038,
-    "absorbed_car": 0.046,
+    "vacated_tgt": 0.13,
+    "vacated_car": 0.606,
+    "absorbed_tgt": 0.078,
+    "absorbed_car": 0.2,
     "own_tgt_share": 0.055,
     "own_car_share": 0.422,
     "ppt": 0.872,
@@ -4154,23 +4169,94 @@
     "team_car_pg": 29.83,
     "hist_pairs_used": 2,
     "hist_min_games": 6,
-    "points": 1.67,
+    "points": 5.14,
     "n_games": 3,
     "name": "Zach Charbonnet",
-    "why": "George Holani, Jacardia Wright, Robbie Ouzts out, vacating 4% of the targets and 26% of the carries. The historical split gives him 4% of targets and 5% of carries, worth about 1.7 points. Display only: it does not change the expected number."
+    "why": "George Holani, Jacardia Wright, Robbie Ouzts and 1 more out, vacating 13% of the targets and 61% of the carries. The historical split gives him 8% of targets and 20% of carries, worth about 5.1 points. Display only: it does not change the expected number."
    },
-   "vacated_pts": 1.67,
+   "vacated_pts": 5.14,
    "ros": 4.64,
    "ros_how": "model+season",
    "protected": null,
    "handcuff": {
     "lead": "Emanuel Wilson",
-    "bump": 5.45
+    "bump": 13.65
    },
    "drop_reasons": [
-    "rest-of-season 4.6/wk, the lowest of your 12 droppable players (model+season)",
+    "rest-of-season 4.6/wk, the #2 lowest of your 12 droppable players (model+season)",
     "not in this week's recommended lineup",
-    "handcuff: SEA backup to Emanuel Wilson, about +5.5/wk if Emanuel Wilson misses time"
+    "handcuff: SEA backup to Emanuel Wilson, about +13.7/wk if Emanuel Wilson misses time"
+   ],
+   "held_from_auto_drop": false
+  },
+  {
+   "player_id": "11579",
+   "name": "Audric Estime",
+   "pos": "RB",
+   "team": "NO",
+   "opp": "CHI",
+   "sleeper": 4.24,
+   "preseason": 6.4,
+   "season_avg": 3.39,
+   "n_games": 7,
+   "baseline": 4.48,
+   "expected": 4.33,
+   "injury_status": null,
+   "injury_body_part": null,
+   "practice": null,
+   "bye": false,
+   "playing": true,
+   "inj_mult": 1.0,
+   "boom_rate": 0.056,
+   "sd_wk": 4.691,
+   "vor": -63.8,
+   "started": false,
+   "actual_so_far": null,
+   "slot": "BN",
+   "why": "Sleeper projects 4.2, season average 3.4 over 7 games, preseason model 6.4. Blended expectation 4.3 vs CHI.",
+   "vacated": {
+    "player_id": "00-0039373",
+    "pos": "RB",
+    "team": "NO",
+    "estimator": "historical",
+    "n_out": 1,
+    "out": [
+     {
+      "player_id": "00-0041326",
+      "name": "CJ Donaldson",
+      "car": 0.0293,
+      "tgt": 0.004
+     }
+    ],
+    "vacated_tgt": 0.027,
+    "vacated_car": 0.127,
+    "absorbed_tgt": 0.004,
+    "absorbed_car": 0.029,
+    "own_tgt_share": 0.051,
+    "own_car_share": 0.364,
+    "ppt": 1.218,
+    "ppc": 0.661,
+    "team_tgt_pg": 34.74,
+    "team_car_pg": 25.3,
+    "hist_pairs_used": 0,
+    "hist_min_games": null,
+    "points": 0.66,
+    "n_games": 3,
+    "name": "Audric Estime",
+    "why": "CJ Donaldson out, vacating 3% of the targets and 13% of the carries. The proportional split gives him 0% of targets and 3% of carries, worth about 0.7 points. Display only: it does not change the expected number."
+   },
+   "vacated_pts": 0.66,
+   "ros": 4.48,
+   "ros_how": "model+season",
+   "protected": null,
+   "handcuff": {
+    "lead": "Travis Etienne",
+    "bump": 4.27
+   },
+   "drop_reasons": [
+    "rest-of-season 4.5/wk, the lowest of your 12 droppable players (model+season)",
+    "not in this week's recommended lineup",
+    "handcuff: NO backup to Travis Etienne, about +4.3/wk if Travis Etienne misses time"
    ],
    "held_from_auto_drop": false
   }

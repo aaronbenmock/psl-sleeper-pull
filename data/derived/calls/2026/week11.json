@@ -2,28 +2,39 @@
  "week": 11,
  "first_recorded_utc": "2026-11-19T00:01:05Z",
  "source": "live build",
- "updated_utc": "2026-12-12T08:19:43Z",
+ "updated_utc": "2026-12-12T12:14:30Z",
  "start_sit": [
   {
    "type": "start_sit",
    "kind": "change",
-   "player_id": "12534",
-   "name": "Kyle Monangai",
+   "player_id": "7021",
+   "name": "Rico Dowdle",
    "alt_id": "9753",
    "alt_name": "Zach Charbonnet",
-   "expected": 9.2,
+   "expected": 6.98,
    "alt_expected": 0.0,
    "started": false
   },
   {
    "type": "start_sit",
-   "kind": "close_call",
-   "player_id": "5846",
-   "name": "DK Metcalf",
-   "alt_id": "5045",
-   "alt_name": "Courtland Sutton",
-   "expected": 7.61,
-   "alt_expected": 6.78,
+   "kind": "change",
+   "player_id": "5872",
+   "name": "Deebo Samuel Sr.",
+   "alt_id": "12474",
+   "alt_name": "Woody Marks",
+   "expected": 8.46,
+   "alt_expected": 0.0,
+   "started": false
+  },
+  {
+   "type": "start_sit",
+   "kind": "change",
+   "player_id": "5947",
+   "name": "Jakobi Meyers",
+   "alt_id": "11579",
+   "alt_name": "Audric Estime",
+   "expected": 6.79,
+   "alt_expected": 4.33,
    "started": false
   },
   {
@@ -70,7 +81,7 @@
    "slot": "RB",
    "player_id": "7021",
    "name": "Rico Dowdle",
-   "expected": 7.76,
+   "expected": 6.98,
    "started": false,
    "frozen": false
   },
@@ -94,7 +105,7 @@
    "slot": "FLEX",
    "player_id": "5846",
    "name": "DK Metcalf",
-   "expected": 7.61,
+   "expected": 8.45,
    "started": false,
    "frozen": false
   },

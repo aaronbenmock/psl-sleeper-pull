@@ -6,12 +6,20 @@
  "manager": "jnally8",
  "roster_id": 3,
  "my_total": 75.7,
- "opp_set_total": 70.5,
- "opp_best_total": 94.2,
+ "opp_set_total": 59.9,
+ "opp_best_total": 85.5,
  "verdict": "favored",
- "margin": 5.2,
+ "margin": 15.8,
  "verdict_vs_best": "underdog",
- "opp_injured": [],
+ "opp_injured": [
+  {
+   "name": "Blake Corum",
+   "pos": "RB",
+   "status": null,
+   "expected": 0.0,
+   "body": null
+  }
+ ],
  "opp_byes": [
   "Jordan Love",
   "Jaxon Smith-Njigba"
@@ -25,16 +33,16 @@
    "baseline_only": false
   },
   {
-   "name": "Christian McCaffrey",
+   "name": "Blake Corum",
    "pos": "RB",
-   "expected": 18.72,
+   "expected": 0.0,
    "injury_status": null,
    "baseline_only": false
   },
   {
-   "name": "Chris Rodriguez Jr.",
+   "name": "Aaron Jones Sr.",
    "pos": "RB",
-   "expected": 5.76,
+   "expected": 8.27,
    "injury_status": null,
    "baseline_only": false
   },
@@ -53,13 +61,6 @@
    "baseline_only": false
   },
   {
-   "name": "Trey McBride",
-   "pos": "TE",
-   "expected": 11.13,
-   "injury_status": null,
-   "baseline_only": false
-  },
-  {
    "name": "Jaxon Smith-Njigba",
    "pos": "WR",
    "expected": 0.0,
@@ -67,22 +68,29 @@
    "baseline_only": false
   },
   {
-   "name": "HOU DEF",
+   "name": "Christian McCaffrey",
+   "pos": "RB",
+   "expected": 18.72,
+   "injury_status": null,
+   "baseline_only": false
+  },
+  {
+   "name": "SF DEF",
    "pos": "DEF",
-   "expected": 9.74,
+   "expected": 7.76,
    "injury_status": null,
    "baseline_only": false
   }
  ],
- "median_total": 79.4,
- "median_verdict": "toss-up",
- "median_margin": -3.7,
+ "median_total": 85.4,
+ "median_verdict": "underdog",
+ "median_margin": -9.7,
  "source": {
   "kind": "pre-kickoff snapshot",
   "taken_at_utc": "2026-11-19T00:01:03Z",
   "label": "wed_pm"
  },
  "opp_baseline_only": 0,
- "why": "Your recommended lineup projects 75.7; Be Safe, Get Jaxcinated's set lineup 70.5 (best possible from their roster 94.2). Margin +5.2: favored.",
+ "why": "Your recommended lineup projects 75.7; Be Safe, Get Jaxcinated's set lineup 59.9 (best possible from their roster 85.5). Margin +15.8: favored.",
  "note": "Both sides use the engine blend (0.65 x Sleeper + 0.35 x baseline, injury multipliers), so the totals are comparable. Inside +/-5 points the game is called a toss-up [Guessing]. Your own lineup still follows max expected points; the matchup does not change who you start."
 }

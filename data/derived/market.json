@@ -1,6 +1,149 @@
 {
  "claims": [
   {
+   "run": 29950982,
+   "processed_utc": "2026-12-12T07:02:00Z",
+   "processed": "Sat Dec 12 1:02 AM",
+   "player_id": "11557",
+   "name": "Joe Milton",
+   "pos": "QB",
+   "winner_rid": 6,
+   "winner": "ScampDaddy",
+   "winning_bid": 0,
+   "dropped": [
+    "J.J. McCarthy"
+   ],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29948161,
+   "processed_utc": "2026-12-10T08:01:00Z",
+   "processed": "Thu Dec 10 2:01 AM",
+   "player_id": "12524",
+   "name": "Shedeur Sanders",
+   "pos": "QB",
+   "winner_rid": 3,
+   "winner": "Be Safe, Get Jaxcinated",
+   "winning_bid": 22,
+   "dropped": [
+    "Joe Milton"
+   ],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29948161,
+   "processed_utc": "2026-12-10T08:01:00Z",
+   "processed": "Thu Dec 10 2:01 AM",
+   "player_id": "6806",
+   "name": "J.K. Dobbins",
+   "pos": "RB",
+   "winner_rid": 3,
+   "winner": "Be Safe, Get Jaxcinated",
+   "winning_bid": 10,
+   "dropped": [
+    "Chris Rodriguez Jr."
+   ],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29948161,
+   "processed_utc": "2026-12-10T08:01:00Z",
+   "processed": "Thu Dec 10 2:01 AM",
+   "player_id": "LV",
+   "name": "LV DEF",
+   "pos": "DEF",
+   "winner_rid": 12,
+   "winner": "Baker\u2019s Dozen",
+   "winning_bid": 2,
+   "dropped": [
+    "GB DEF"
+   ],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29948161,
+   "processed_utc": "2026-12-10T08:01:00Z",
+   "processed": "Thu Dec 10 2:01 AM",
+   "player_id": "13670",
+   "name": "Harrison Wallace III",
+   "pos": "WR",
+   "winner_rid": 1,
+   "winner": "tacocats",
+   "winning_bid": 1,
+   "dropped": [
+    "BUF DEF"
+   ],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29948161,
+   "processed_utc": "2026-12-10T08:01:00Z",
+   "processed": "Thu Dec 10 2:01 AM",
+   "player_id": "12499",
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "winner_rid": null,
+   "winner": null,
+   "winning_bid": null,
+   "dropped": [],
+   "losing": [
+    {
+     "roster_id": 1,
+     "team": "tacocats",
+     "bid": 0,
+     "reason": "Unfortunately, your roster will have too many players after this transaction."
+    }
+   ],
+   "n_bidders": 1
+  },
+  {
+   "run": 29948161,
+   "processed_utc": "2026-12-10T08:01:00Z",
+   "processed": "Thu Dec 10 2:01 AM",
+   "player_id": "9229",
+   "name": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "winner_rid": null,
+   "winner": null,
+   "winning_bid": null,
+   "dropped": [],
+   "losing": [
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "bid": 5,
+     "reason": "Unfortunately, your roster will have too many players after this transaction."
+    }
+   ],
+   "n_bidders": 1
+  },
+  {
+   "run": 29948161,
+   "processed_utc": "2026-12-10T08:01:00Z",
+   "processed": "Thu Dec 10 2:01 AM",
+   "player_id": "11579",
+   "name": "Audric Estime",
+   "pos": "RB",
+   "winner_rid": null,
+   "winner": null,
+   "winning_bid": null,
+   "dropped": [],
+   "losing": [
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "bid": 5,
+     "reason": "Unfortunately, your roster will have too many players after this transaction."
+    }
+   ],
+   "n_bidders": 1
+  },
+  {
    "run": 29938082,
    "processed_utc": "2026-12-03T08:02:00Z",
    "processed": "Thu Dec 3 2:02 AM",
@@ -2552,7 +2695,7 @@
  "price_guide": {
   "by_pos": {
    "QB": {
-    "n_wins": 14,
+    "n_wins": 16,
     "median_win": 8.0,
     "max_win": 65,
     "n_contested": 6,
@@ -2560,16 +2703,16 @@
     "max_contested": 65
    },
    "RB": {
-    "n_wins": 22,
-    "median_win": 16.5,
+    "n_wins": 23,
+    "median_win": 15,
     "max_win": 126,
     "n_contested": 14,
     "median_contested": 25.0,
     "max_contested": 126
    },
    "WR": {
-    "n_wins": 23,
-    "median_win": 11,
+    "n_wins": 24,
+    "median_win": 9.5,
     "max_win": 37,
     "n_contested": 11,
     "median_contested": 23,
@@ -2584,8 +2727,8 @@
     "max_contested": 31
    },
    "DEF": {
-    "n_wins": 23,
-    "median_win": 3,
+    "n_wins": 24,
+    "median_win": 3.0,
     "max_win": 31,
     "n_contested": 9,
     "median_contested": 6,
@@ -2771,18 +2914,18 @@
   {
    "roster_id": 1,
    "team": "tacocats",
-   "spent": 177,
-   "spent_in_log": 168,
+   "spent": 178,
+   "spent_in_log": 169,
    "log_matches": false,
-   "remaining": 23,
-   "n_claims": 43,
-   "n_wins": 17,
+   "remaining": 22,
+   "n_claims": 45,
+   "n_wins": 18,
    "biggest_win": {
     "name": "MarShawn Lloyd",
     "bid": 58
    },
-   "usual_bid": 12,
-   "usual_how": "bid $12 3 times",
+   "usual_bid": 1,
+   "usual_how": "bid $1 4 times",
    "repeated": [
     13,
     12,
@@ -2812,6 +2955,28 @@
    ]
   },
   {
+   "roster_id": 3,
+   "team": "Be Safe, Get Jaxcinated",
+   "spent": 152,
+   "spent_in_log": 151,
+   "log_matches": false,
+   "remaining": 48,
+   "n_claims": 22,
+   "n_wins": 8,
+   "biggest_win": {
+    "name": "Joe Milton",
+    "bid": 39
+   },
+   "usual_bid": 5,
+   "usual_how": "bid $5 4 times",
+   "repeated": [
+    22,
+    10,
+    9,
+    5
+   ]
+  },
+  {
    "roster_id": 4,
    "team": "City of Champyinz",
    "spent": 141,
@@ -2828,27 +2993,6 @@
    "usual_how": "bid $12 2 times",
    "repeated": [
     12
-   ]
-  },
-  {
-   "roster_id": 3,
-   "team": "Be Safe, Get Jaxcinated",
-   "spent": 120,
-   "spent_in_log": 119,
-   "log_matches": false,
-   "remaining": 80,
-   "n_claims": 18,
-   "n_wins": 6,
-   "biggest_win": {
-    "name": "Joe Milton",
-    "bid": 39
-   },
-   "usual_bid": 10,
-   "usual_how": "bid $10 2 times",
-   "repeated": [
-    10,
-    9,
-    5
    ]
   },
   {
@@ -2878,8 +3022,8 @@
    "spent_in_log": 92,
    "log_matches": false,
    "remaining": 107,
-   "n_claims": 16,
-   "n_wins": 8,
+   "n_claims": 17,
+   "n_wins": 9,
    "biggest_win": {
     "name": "J.J. McCarthy",
     "bid": 26
@@ -2896,12 +3040,12 @@
   {
    "roster_id": 12,
    "team": "Baker\u2019s Dozen",
-   "spent": 49,
-   "spent_in_log": 49,
+   "spent": 51,
+   "spent_in_log": 51,
    "log_matches": true,
-   "remaining": 151,
-   "n_claims": 7,
-   "n_wins": 3,
+   "remaining": 149,
+   "n_claims": 8,
+   "n_wins": 4,
    "biggest_win": {
     "name": "Tutu Atwell",
     "bid": 37
@@ -3103,24 +3247,11 @@
   }
  ],
  "latest": {
-  "run": 29938082,
-  "processed": "Thu Dec 3 2:02 AM",
-  "processed_utc": "2026-12-03T08:02:00Z",
-  "n_claims_league": 13,
-  "bids": [
-   {
-    "processed": "Thu Dec 3 2:02 AM",
-    "run": 29938082,
-    "name": "Malachi Fields",
-    "pos": "WR",
-    "result": "won",
-    "my_bid": 27,
-    "winning_bid": 27,
-    "winner": "ValKilmersComeback",
-    "n_bidders": 3,
-    "next_best": 11
-   }
-  ]
+  "run": 29950982,
+  "processed": "Sat Dec 12 1:02 AM",
+  "processed_utc": "2026-12-12T07:02:00Z",
+  "n_claims_league": 1,
+  "bids": []
  },
  "latest_mine": {
   "run": 29938082,
@@ -3141,8 +3272,8 @@
   ]
  },
  "budget_total": 200,
- "n_runs": 18,
- "ids_total": 169,
+ "n_runs": 20,
+ "ids_total": 173,
  "ids_unresolved": [],
  "note": "Losing bids come from Sleeper's failed-claim records. A failed claim above the winning bid failed for another reason (roster limit, budget, an earlier claim), so it is not read as an outbid. Failure reasons are only recorded from October 2026 on."
 }

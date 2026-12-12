@@ -82,7 +82,7 @@
    "name": "Denzel Boston",
    "pos": "WR",
    "team": "CLE",
-   "age": 22,
+   "age": 23,
    "years_exp": 0,
    "ros": 8.57,
    "ros_how": "model+season",
@@ -192,6 +192,25 @@
    "why": "Worth about 7.6 a week next year (model+season, aged 5%/yr for 1 yr past 30); a round-9 pick usually returns 8.8 at WR, so keeping him is worth -1.2 a week."
   },
   {
+   "player_id": "11579",
+   "name": "Audric Estime",
+   "pos": "RB",
+   "team": "NO",
+   "age": 23,
+   "years_exp": 2,
+   "ros": 4.48,
+   "ros_how": "model+season",
+   "proj_2027": 4.48,
+   "age_note": "",
+   "cost_round": 14,
+   "cost_pick": "undrafted (round 14 assumed)",
+   "slot_baseline": 6.77,
+   "surplus": -2.29,
+   "kept_2026": false,
+   "rank": 11,
+   "why": "Worth about 4.5 a week next year (model+season); a round-14 pick usually returns 6.8 at RB, so keeping him is worth -2.3 a week."
+  },
+  {
    "player_id": "9753",
    "name": "Zach Charbonnet",
    "pos": "RB",
@@ -207,7 +226,7 @@
    "slot_baseline": 7.69,
    "surplus": -3.05,
    "kept_2026": false,
-   "rank": 11,
+   "rank": 12,
    "why": "Worth about 4.6 a week next year (model+season); a round-11 pick usually returns 7.7 at RB, so keeping him is worth -3.0 a week."
   },
   {
@@ -226,7 +245,7 @@
    "slot_baseline": 10.34,
    "surplus": -3.29,
    "kept_2026": false,
-   "rank": 12,
+   "rank": 13,
    "why": "Worth about 7.0 a week next year (model+season, aged 8%/yr for 2 yr past 27); a round-4 pick usually returns 10.3 at RB, so keeping him is worth -3.3 a week."
   },
   {
@@ -245,7 +264,7 @@
    "slot_baseline": 9.77,
    "surplus": -3.33,
    "kept_2026": false,
-   "rank": 13,
+   "rank": 14,
    "why": "Worth about 6.4 a week next year (model+season, aged 5%/yr for 2 yr past 30); a round-5 pick usually returns 9.8 at WR, so keeping him is worth -3.3 a week."
   },
   {
@@ -264,7 +283,7 @@
    "slot_baseline": 11.61,
    "surplus": -3.57,
    "kept_2026": false,
-   "rank": 14,
+   "rank": 15,
    "why": "Worth about 8.0 a week next year (model+season, aged 5%/yr for 4 yr past 30); a round-3 pick usually returns 11.6 at WR, so keeping him is worth -3.6 a week."
   }
  ],
