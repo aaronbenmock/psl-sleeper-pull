@@ -1152,25 +1152,6 @@
      "pos_max": 0
     },
     {
-     "roster_id": 6,
-     "team": "ScampDaddy",
-     "remaining": 107,
-     "score": 2.5,
-     "why": [
-      "just dropped Ryan Flournoy",
-      "bye next week for Drake London",
-      "has bid on a WR before"
-     ],
-     "usual_bid": 11,
-     "repeated": [
-      26,
-      16,
-      11,
-      6
-     ],
-     "pos_max": 23
-    },
-    {
      "roster_id": 2,
      "team": "Amateur Hour",
      "remaining": 81,
@@ -1185,6 +1166,21 @@
       3
      ],
      "pos_max": 7
+    },
+    {
+     "roster_id": 12,
+     "team": "Baker\u2019s Dozen",
+     "remaining": 149,
+     "score": 1.5,
+     "why": [
+      "bye next week for Matthew Golden",
+      "has bid on a WR before"
+     ],
+     "usual_bid": 1,
+     "repeated": [
+      1
+     ],
+     "pos_max": 37
     }
    ],
    "league_bid": 4,
@@ -1195,8 +1191,8 @@
    "pace": 1.01,
    "comparable": "Thu Dec 10 run's top WR add: Harrison Wallace III went $1 to tacocats with 1 bidder.",
    "comparable_bid": 1,
-   "to_beat": 28,
-   "to_beat_why": "$28: $2 over ScampDaddy, who has bid $26 more than once",
+   "to_beat": 39,
+   "to_beat_why": "$39: $2 over Baker\u2019s Dozen, who has bid as much as $37 on a WR",
    "to_beat_within_value": false,
    "spec_bid": 1,
    "spec_why": "Untested: priced from the display-only vacated-share signal. Alec Pierce out now: about +3.7 a week of vacated usage; if Keenan Allen misses time: about +5.2 a week. Ceiling 9.2 a week vs 4.0 expected. At that ceiling he adds +0.8 a week; bid = min(5% of your $83, 0.8 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
@@ -1262,25 +1258,6 @@
      "pos_max": 0
     },
     {
-     "roster_id": 6,
-     "team": "ScampDaddy",
-     "remaining": 107,
-     "score": 2.5,
-     "why": [
-      "just dropped Ryan Flournoy",
-      "bye next week for Drake London",
-      "has bid on a WR before"
-     ],
-     "usual_bid": 11,
-     "repeated": [
-      26,
-      16,
-      11,
-      6
-     ],
-     "pos_max": 23
-    },
-    {
      "roster_id": 2,
      "team": "Amateur Hour",
      "remaining": 81,
@@ -1295,6 +1272,21 @@
       3
      ],
      "pos_max": 7
+    },
+    {
+     "roster_id": 12,
+     "team": "Baker\u2019s Dozen",
+     "remaining": 149,
+     "score": 1.5,
+     "why": [
+      "bye next week for Matthew Golden",
+      "has bid on a WR before"
+     ],
+     "usual_bid": 1,
+     "repeated": [
+      1
+     ],
+     "pos_max": 37
     }
    ],
    "league_bid": 20,
@@ -1305,8 +1297,8 @@
    "pace": 1.01,
    "comparable": "Thu Dec 10 run's top WR add: Harrison Wallace III went $1 to tacocats with 1 bidder.",
    "comparable_bid": 1,
-   "to_beat": 28,
-   "to_beat_why": "$28: $2 over ScampDaddy, who has bid $26 more than once",
+   "to_beat": 39,
+   "to_beat_why": "$39: $2 over Baker\u2019s Dozen, who has bid as much as $37 on a WR",
    "to_beat_within_value": false,
    "spec_bid": 4,
    "spec_why": "Untested: priced from the display-only vacated-share signal. Kayshon Boutte, Jared Wayne out now: about +3.5 a week of vacated usage; if Nico Collins misses time: about +7.6 a week. Ceiling 14.7 a week vs 7.1 expected. At that ceiling he adds +6.4 a week; bid = min(5% of your $83, 6.4 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
@@ -1701,25 +1693,6 @@
      "pos_max": 0
     },
     {
-     "roster_id": 6,
-     "team": "ScampDaddy",
-     "remaining": 107,
-     "score": 2.5,
-     "why": [
-      "just dropped Ryan Flournoy",
-      "bye next week for Drake London",
-      "has bid on a WR before"
-     ],
-     "usual_bid": 11,
-     "repeated": [
-      26,
-      16,
-      11,
-      6
-     ],
-     "pos_max": 23
-    },
-    {
      "roster_id": 2,
      "team": "Amateur Hour",
      "remaining": 81,
@@ -1734,6 +1707,21 @@
       3
      ],
      "pos_max": 7
+    },
+    {
+     "roster_id": 12,
+     "team": "Baker\u2019s Dozen",
+     "remaining": 149,
+     "score": 1.5,
+     "why": [
+      "bye next week for Matthew Golden",
+      "has bid on a WR before"
+     ],
+     "usual_bid": 1,
+     "repeated": [
+      1
+     ],
+     "pos_max": 37
     }
    ],
    "league_bid": 20,
@@ -1744,8 +1732,8 @@
    "pace": 1.01,
    "comparable": "Thu Dec 10 run's top WR add: Harrison Wallace III went $1 to tacocats with 1 bidder.",
    "comparable_bid": 1,
-   "to_beat": 28,
-   "to_beat_why": "$28: $2 over ScampDaddy, who has bid $26 more than once",
+   "to_beat": 39,
+   "to_beat_why": "$39: $2 over Baker\u2019s Dozen, who has bid as much as $37 on a WR",
    "to_beat_within_value": false,
    "spec_bid": 4,
    "spec_why": "Untested: priced from the display-only vacated-share signal. Wan'Dale Robinson, Chimere Dike out now: about +2.6 a week of vacated usage; if Carnell Tate misses time: about +7.8 a week. Ceiling 13.1 a week vs 5.3 expected. At that ceiling he adds +4.8 a week; bid = min(5% of your $83, 4.8 x 7 wks x $0.60 x 0.25 chance the role lands), also held to the league bid."
