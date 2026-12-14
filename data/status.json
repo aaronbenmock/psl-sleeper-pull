@@ -4,8 +4,8 @@
    "task": "build",
    "ok": true,
    "summary": "index.html + reports/2026/week11.html; lineup changes 3, claims 8, signals 16, accuracy weeks 10",
-   "started_utc": "2026-12-14T10:35:41Z",
-   "finished_utc": "2026-12-14T10:35:42Z",
+   "started_utc": "2026-12-14T12:06:51Z",
+   "finished_utc": "2026-12-14T12:06:52Z",
    "error": null
   },
   "pull": {
@@ -21,9 +21,9 @@
   "injuries": {
    "task": "injuries",
    "ok": true,
-   "summary": "180 rostered players tracked, 156 changes since 2026-12-04, 4 of mine carry an injury tag, 27 transactions refreshed, players cache pulled",
-   "started_utc": "2026-12-12T12:14:28Z",
-   "finished_utc": "2026-12-12T12:14:30Z",
+   "summary": "181 rostered players tracked, 131 changes since 2026-12-12, 3 of mine carry an injury tag, 29 transactions refreshed, players cache pulled",
+   "started_utc": "2026-12-14T12:06:50Z",
+   "finished_utc": "2026-12-14T12:06:51Z",
    "error": null
   },
   "snapshot": {
@@ -54,22 +54,6 @@
   }
  },
  "runs": [
-  {
-   "task": "auto-skip",
-   "ok": true,
-   "summary": "skipped at 2026-11-25T17:50:07-06:00",
-   "started_utc": "2026-11-25T23:50:07Z",
-   "finished_utc": "2026-11-25T23:50:07Z",
-   "error": null
-  },
-  {
-   "task": "build",
-   "ok": true,
-   "summary": "index.html + reports/2026/week11.html; lineup changes 2, claims 8, signals 16, accuracy weeks 10",
-   "started_utc": "2026-11-25T23:50:07Z",
-   "finished_utc": "2026-11-25T23:50:09Z",
-   "error": null
-  },
   {
    "task": "auto-skip",
    "ok": true,
@@ -1671,14 +1655,30 @@
    "started_utc": "2026-12-14T10:35:41Z",
    "finished_utc": "2026-12-14T10:35:42Z",
    "error": null
+  },
+  {
+   "task": "injuries",
+   "ok": true,
+   "summary": "181 rostered players tracked, 131 changes since 2026-12-12, 3 of mine carry an injury tag, 29 transactions refreshed, players cache pulled",
+   "started_utc": "2026-12-14T12:06:50Z",
+   "finished_utc": "2026-12-14T12:06:51Z",
+   "error": null
+  },
+  {
+   "task": "build",
+   "ok": true,
+   "summary": "index.html + reports/2026/week11.html; lineup changes 3, claims 8, signals 16, accuracy weeks 10",
+   "started_utc": "2026-12-14T12:06:51Z",
+   "finished_utc": "2026-12-14T12:06:52Z",
+   "error": null
   }
  ],
  "last_run": {
   "task": "build",
   "ok": true,
   "summary": "index.html + reports/2026/week11.html; lineup changes 3, claims 8, signals 16, accuracy weeks 10",
-  "started_utc": "2026-12-14T10:35:41Z",
-  "finished_utc": "2026-12-14T10:35:42Z",
+  "started_utc": "2026-12-14T12:06:51Z",
+  "finished_utc": "2026-12-14T12:06:52Z",
   "error": null
  }
 }

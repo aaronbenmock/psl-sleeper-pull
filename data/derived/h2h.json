@@ -5,11 +5,11 @@
  "opponent": "Be Safe, Get Jaxcinated",
  "manager": "jnally8",
  "roster_id": 3,
- "my_total": 75.7,
+ "my_total": 77.4,
  "opp_set_total": 59.9,
  "opp_best_total": 85.5,
  "verdict": "favored",
- "margin": 15.8,
+ "margin": 17.5,
  "verdict_vs_best": "underdog",
  "opp_injured": [
   {
@@ -82,15 +82,15 @@
    "baseline_only": false
   }
  ],
- "median_total": 85.4,
- "median_verdict": "underdog",
- "median_margin": -9.7,
+ "median_total": 78.9,
+ "median_verdict": "toss-up",
+ "median_margin": -1.5,
  "source": {
   "kind": "pre-kickoff snapshot",
   "taken_at_utc": "2026-11-19T00:01:03Z",
   "label": "wed_pm"
  },
  "opp_baseline_only": 0,
- "why": "Your recommended lineup projects 75.7; Be Safe, Get Jaxcinated's set lineup 59.9 (best possible from their roster 85.5). Margin +15.8: favored.",
+ "why": "Your recommended lineup projects 77.4; Be Safe, Get Jaxcinated's set lineup 59.9 (best possible from their roster 85.5). Margin +17.5: favored.",
  "note": "Both sides use the engine blend (0.65 x Sleeper + 0.35 x baseline, injury multipliers), so the totals are comparable. Inside +/-5 points the game is called a toss-up [Guessing]. Your own lineup still follows max expected points; the matchup does not change who you start."
 }

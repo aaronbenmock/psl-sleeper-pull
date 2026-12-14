@@ -2,7 +2,7 @@
  "week": 11,
  "first_recorded_utc": "2026-11-19T00:01:05Z",
  "source": "live build",
- "updated_utc": "2026-12-14T10:35:41Z",
+ "updated_utc": "2026-12-14T12:06:51Z",
  "start_sit": [
   {
    "type": "start_sit",
@@ -22,7 +22,7 @@
    "name": "Deebo Samuel Sr.",
    "alt_id": "12474",
    "alt_name": "Woody Marks",
-   "expected": 8.46,
+   "expected": 9.39,
    "alt_expected": 0.0,
    "started": false
   },
@@ -33,7 +33,7 @@
    "name": "Jakobi Meyers",
    "alt_id": "11579",
    "alt_name": "Audric Estime",
-   "expected": 6.79,
+   "expected": 7.55,
    "alt_expected": 4.33,
    "started": false
   },
@@ -44,19 +44,8 @@
    "name": "Jakobi Meyers",
    "alt_id": "5045",
    "alt_name": "Courtland Sutton",
-   "expected": 6.79,
+   "expected": 7.55,
    "alt_expected": 6.78,
-   "started": false
-  },
-  {
-   "type": "start_sit",
-   "kind": "close_call",
-   "player_id": "5947",
-   "name": "Jakobi Meyers",
-   "alt_id": "13285",
-   "alt_name": "Malachi Fields",
-   "expected": 6.79,
-   "alt_expected": 5.42,
    "started": false
   }
  ],
@@ -87,17 +76,17 @@
   },
   {
    "slot": "WR",
-   "player_id": "11635",
-   "name": "Ladd McConkey",
-   "expected": 9.02,
+   "player_id": "5872",
+   "name": "Deebo Samuel Sr.",
+   "expected": 9.39,
    "started": false,
    "frozen": false
   },
   {
    "slot": "WR",
-   "player_id": "5872",
-   "name": "Deebo Samuel Sr.",
-   "expected": 8.46,
+   "player_id": "11635",
+   "name": "Ladd McConkey",
+   "expected": 9.02,
    "started": false,
    "frozen": false
   },
@@ -113,7 +102,7 @@
    "slot": "FLEX",
    "player_id": "5947",
    "name": "Jakobi Meyers",
-   "expected": 6.79,
+   "expected": 7.55,
    "started": false,
    "frozen": false
   },
