@@ -21,7 +21,7 @@
    "manager": "juicyjuicy100",
    "is_mine": false,
    "wins": 20,
-   "losses": 6,
+   "losses": 8,
    "ties": 0,
    "h2h": "7-3",
    "median": "8-2",
@@ -72,7 +72,7 @@
    "byes_next": [
     "Matthew Golden"
    ],
-   "proj_next": 83.77,
+   "proj_next": 107.95,
    "future_opps": [
     2,
     11,
@@ -86,7 +86,7 @@
    "faab_used": 51,
    "starters_now": [
     {
-     "name": "Matthew Stafford",
+     "name": "Dak Prescott",
      "pos": "QB"
     },
     {
@@ -121,7 +121,7 @@
    "trend": 1.4,
    "trend_label": "flat",
    "sos_remaining": 98.5,
-   "power": 106.2,
+   "power": 115.9,
    "power_rank": 1,
    "pf_rank": 2
   },
@@ -131,7 +131,7 @@
    "manager": "aCaps",
    "is_mine": false,
    "wins": 17,
-   "losses": 9,
+   "losses": 11,
    "ties": 0,
    "h2h": "6-4",
    "median": "7-3",
@@ -178,7 +178,14 @@
     0.0
    ],
    "efficiency": 0.91,
-   "injured_starters": [],
+   "injured_starters": [
+    {
+     "name": "Mike Evans",
+     "pos": "WR",
+     "status": "Questionable",
+     "body": "Achilles"
+    }
+   ],
    "byes_next": [
     "Rhamondre Stevenson",
     "Josh Jacobs"
@@ -241,7 +248,7 @@
    "team": "ScampDaddy",
    "manager": "marlos9",
    "is_mine": false,
-   "wins": 15,
+   "wins": 17,
    "losses": 11,
    "ties": 0,
    "h2h": "7-3",
@@ -351,7 +358,7 @@
    "team": "RafiBomb",
    "manager": "TheRafiBombb",
    "is_mine": false,
-   "wins": 20,
+   "wins": 22,
    "losses": 6,
    "ties": 0,
    "h2h": "7-3",
@@ -461,8 +468,8 @@
    "team": "Derrelick my Balls",
    "manager": "dlamas",
    "is_mine": false,
-   "wins": 11,
-   "losses": 15,
+   "wins": 12,
+   "losses": 16,
    "ties": 0,
    "h2h": "5-5",
    "median": "5-5",
@@ -571,7 +578,7 @@
    "team": "Be Safe, Get Jaxcinated",
    "manager": "jnally8",
    "is_mine": false,
-   "wins": 18,
+   "wins": 20,
    "losses": 8,
    "ties": 0,
    "h2h": "5-5",
@@ -682,8 +689,8 @@
    "team": "tacocats",
    "manager": "ben_g",
    "is_mine": false,
-   "wins": 15,
-   "losses": 11,
+   "wins": 16,
+   "losses": 12,
    "ties": 0,
    "h2h": "4-6",
    "median": "7-3",
@@ -800,7 +807,7 @@
    "manager": "espad",
    "is_mine": false,
    "wins": 8,
-   "losses": 18,
+   "losses": 20,
    "ties": 0,
    "h2h": "3-7",
    "median": "3-7",
@@ -847,7 +854,14 @@
     1.1
    ],
    "efficiency": 0.85,
-   "injured_starters": [],
+   "injured_starters": [
+    {
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "status": "Questionable",
+     "body": "Concussion"
+    }
+   ],
    "byes_next": [
     "KC Concepcion Jr."
    ],
@@ -909,7 +923,7 @@
    "team": "Girthenheimer",
    "manager": "Breadsticks310",
    "is_mine": false,
-   "wins": 6,
+   "wins": 8,
    "losses": 20,
    "ties": 0,
    "h2h": "2-8",
@@ -1019,8 +1033,8 @@
    "team": "ValKilmersComeback",
    "manager": "Mockstar",
    "is_mine": true,
-   "wins": 10,
-   "losses": 16,
+   "wins": 11,
+   "losses": 17,
    "ties": 0,
    "h2h": "6-4",
    "median": "3-7",
@@ -1072,7 +1086,7 @@
     "Zach Charbonnet",
     "SEA DEF"
    ],
-   "proj_next": 57.77,
+   "proj_next": 56.86,
    "future_opps": [
     3,
     1,
@@ -1102,7 +1116,7 @@
      "pos": "WR"
     },
     {
-     "name": "DK Metcalf",
+     "name": "Jakobi Meyers",
      "pos": "WR"
     },
     {
@@ -1121,7 +1135,7 @@
    "trend": -3.9,
    "trend_label": "flat",
    "sos_remaining": 105.16,
-   "power": 82.9,
+   "power": 82.5,
    "power_rank": 10,
    "pf_rank": 8
   },
@@ -1131,7 +1145,7 @@
    "manager": "cjgordon819",
    "is_mine": false,
    "wins": 9,
-   "losses": 17,
+   "losses": 19,
    "ties": 0,
    "h2h": "4-6",
    "median": "2-8",
@@ -1238,8 +1252,8 @@
    "team": "City of Champyinz",
    "manager": "danglish9",
    "is_mine": false,
-   "wins": 7,
-   "losses": 19,
+   "wins": 8,
+   "losses": 20,
    "ties": 0,
    "h2h": "4-6",
    "median": "1-9",
@@ -1364,22 +1378,10 @@
    "text": "Cheeky Nando\u2019s has 2 current starters on bye in week 11: Rhamondre Stevenson, Josh Jacobs."
   },
   {
-   "team": "ValKilmersComeback",
-   "kind": "unlucky",
-   "severity": "low",
-   "text": "ValKilmersComeback (you) is 10-16 but would be about 11.1-14.9 against the whole league (all-play 47-63). Better than the record."
-  },
-  {
    "team": "Amateur Hour",
    "kind": "lucky",
    "severity": "low",
-   "text": "Amateur Hour is 9-17 but would be about 6.9-19.1 against the whole league each week (all-play 29-81). Record flatters the roster."
-  },
-  {
-   "team": "Baker\u2019s Dozen",
-   "kind": "lucky",
-   "severity": "low",
-   "text": "Baker\u2019s Dozen is 20-6 but would be about 18.0-8.0 against the whole league each week (all-play 76-34). Record flatters the roster."
+   "text": "Amateur Hour is 9-19 but would be about 7.4-20.6 against the whole league each week (all-play 29-81). Record flatters the roster."
   },
   {
    "team": "Baker\u2019s Dozen",
@@ -1394,10 +1396,16 @@
    "text": "Be Safe, Get Jaxcinated scored 142.22 last week, 19 above its average of 122.77."
   },
   {
-   "team": "Be Safe, Get Jaxcinated",
+   "team": "Cheeky Nando\u2019s",
+   "kind": "injured_starter",
+   "severity": "low",
+   "text": "Cheeky Nando\u2019s (#3 scorer) has Mike Evans listed Questionable."
+  },
+  {
+   "team": "Cheeky Nando\u2019s",
    "kind": "unlucky",
    "severity": "low",
-   "text": "Be Safe, Get Jaxcinated is 18-8 but would be about 19.4-6.6 against the whole league (all-play 82-28). Better than the record."
+   "text": "Cheeky Nando\u2019s is 17-11 but would be about 18.3-9.7 against the whole league (all-play 72-38). Better than the record."
   },
   {
    "team": "City of Champyinz",
@@ -1406,22 +1414,28 @@
    "text": "City of Champyinz scored 104.98 last week, 21 above its average of 83.69."
   },
   {
+   "team": "City of Champyinz",
+   "kind": "lucky",
+   "severity": "low",
+   "text": "City of Champyinz is 8-20 but would be about 6.9-21.1 against the whole league each week (all-play 27-83). Record flatters the roster."
+  },
+  {
    "team": "Derrelick my Balls",
    "kind": "unlucky",
    "severity": "low",
-   "text": "Derrelick my Balls is 11-15 but would be about 13.0-13.0 against the whole league (all-play 55-55). Better than the record."
+   "text": "Derrelick my Balls is 12-16 but would be about 14.0-14.0 against the whole league (all-play 55-55). Better than the record."
   },
   {
-   "team": "Girthenheimer",
+   "team": "Eazy E Squad",
    "kind": "unlucky",
    "severity": "low",
-   "text": "Girthenheimer is 6-20 but would be about 8.3-17.7 against the whole league (all-play 35-75). Better than the record."
+   "text": "Eazy E Squad is 8-20 but would be about 9.7-18.3 against the whole league (all-play 38-72). Better than the record."
   },
   {
    "team": "RafiBomb",
    "kind": "lucky",
    "severity": "low",
-   "text": "RafiBomb is 20-6 but would be about 17.0-9.0 against the whole league each week (all-play 72-38). Record flatters the roster."
+   "text": "RafiBomb is 22-6 but would be about 18.3-9.7 against the whole league each week (all-play 72-38). Record flatters the roster."
   },
   {
    "team": "RafiBomb",

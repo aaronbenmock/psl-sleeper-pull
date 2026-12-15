@@ -2,7 +2,7 @@
  "week": 11,
  "first_recorded_utc": "2026-11-19T00:01:05Z",
  "source": "live build",
- "updated_utc": "2026-12-15T09:01:57Z",
+ "updated_utc": "2026-12-15T12:06:12Z",
  "start_sit": [
   {
    "type": "start_sit",
@@ -11,7 +11,7 @@
    "name": "Rico Dowdle",
    "alt_id": "9753",
    "alt_name": "Zach Charbonnet",
-   "expected": 6.98,
+   "expected": 7.76,
    "alt_expected": 0.0,
    "started": false
   },
@@ -22,18 +22,18 @@
    "name": "Deebo Samuel Sr.",
    "alt_id": "12474",
    "alt_name": "Woody Marks",
-   "expected": 9.39,
+   "expected": 8.46,
    "alt_expected": 0.0,
    "started": false
   },
   {
    "type": "start_sit",
    "kind": "change",
-   "player_id": "5947",
-   "name": "Jakobi Meyers",
+   "player_id": "5846",
+   "name": "DK Metcalf",
    "alt_id": "11579",
    "alt_name": "Audric Estime",
-   "expected": 7.55,
+   "expected": 8.45,
    "alt_expected": 4.33,
    "started": false
   },
@@ -70,15 +70,7 @@
    "slot": "RB",
    "player_id": "7021",
    "name": "Rico Dowdle",
-   "expected": 6.98,
-   "started": false,
-   "frozen": false
-  },
-  {
-   "slot": "WR",
-   "player_id": "5872",
-   "name": "Deebo Samuel Sr.",
-   "expected": 9.39,
+   "expected": 7.76,
    "started": false,
    "frozen": false
   },
@@ -87,6 +79,14 @@
    "player_id": "11635",
    "name": "Ladd McConkey",
    "expected": 9.02,
+   "started": false,
+   "frozen": false
+  },
+  {
+   "slot": "WR",
+   "player_id": "5872",
+   "name": "Deebo Samuel Sr.",
+   "expected": 8.46,
    "started": false,
    "frozen": false
   },
