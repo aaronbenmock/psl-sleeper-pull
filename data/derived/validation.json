@@ -39,7 +39,7 @@
   "id": "ages",
   "status": "info",
   "title": "Input ages at build time",
-  "finding": "weekly pull 736.2h, injury table 99.3h, players cache 100.1h, newest snapshot 0.0h (week 15)"
+  "finding": "weekly pull 739.2h, injury table 102.3h, players cache 103.1h, newest snapshot 3.0h (week 15)"
  },
  {
   "id": "names_cache",
