@@ -1,0 +1,3582 @@
+{
+ "meta": {
+  "script_version": "1.2",
+  "engine_version": "2.2",
+  "pulled_at_utc": "2026-12-23T17:44:22+00:00",
+  "league": "Pretend Sportsball League '26",
+  "league_id": "1318619274968829952",
+  "season": "2026",
+  "nfl_state": {
+   "week": 16,
+   "leg": 16,
+   "season": "2026",
+   "season_type": "regular",
+   "league_season": "2026",
+   "previous_season": "2025",
+   "season_start_date": "2026-09-09",
+   "display_week": 16,
+   "league_create_season": "2027",
+   "season_has_scores": true
+  },
+  "completed_week": 15,
+  "upcoming_week": 16,
+  "week_detection": "projection game dates",
+  "players_cache": {
+   "pulled_at_utc": "2026-12-23T17:44:13Z",
+   "raw_count": 12229,
+   "slim_count": 886,
+   "reused": false
+  },
+  "record_check": {
+   "completed_weeks": 15,
+   "league_average_match_setting": 1,
+   "sum_of_wins": 168,
+   "sum_of_losses": 168,
+   "expected_wins_h2h_only": 90,
+   "expected_wins_with_median_game": 180,
+   "verdict": "median game ON: each team plays its opponent and the league median every week"
+  },
+  "notes": [
+   "projected = Sleeper projected stat line x league scoring_settings",
+   "Sleeper DEF projections omit 3-and-outs and 4th-down stops; weekNN_scored.json isolates those points",
+   "waiver list = unrostered players on an NFL team; FAAB so all are claimable before Thu 2AM"
+  ]
+ },
+ "completed_week": {
+  "week": 15,
+  "my_team": "ValKilmersComeback",
+  "my_actual": 97.14,
+  "my_projected": 88.48,
+  "opponent": "Be Safe, Get Jaxcinated",
+  "opponent_actual": 146.7,
+  "opponent_projected": 131.14,
+  "result": "L",
+  "starters": [
+   {
+    "player_id": "4984",
+    "name": "Josh Allen",
+    "pos": "QB",
+    "team": "BUF",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "slot": "QB",
+    "projected": 24.91,
+    "actual": 40.54,
+    "diff": 15.63
+   },
+   {
+    "player_id": "9753",
+    "name": "Zach Charbonnet",
+    "pos": "RB",
+    "team": "SEA",
+    "injury_status": "Questionable",
+    "injury_body_part": "Concussion",
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "slot": "RB",
+    "projected": 13.47,
+    "actual": 7.2,
+    "diff": -6.27
+   },
+   {
+    "player_id": "12534",
+    "name": "Kyle Monangai",
+    "pos": "RB",
+    "team": "CHI",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "RB",
+    "projected": 7.71,
+    "actual": 12.4,
+    "diff": 4.69
+   },
+   {
+    "player_id": "11635",
+    "name": "Ladd McConkey",
+    "pos": "WR",
+    "team": "LAC",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "slot": "WR",
+    "projected": 11.89,
+    "actual": 2.8,
+    "diff": -9.09
+   },
+   {
+    "player_id": "5947",
+    "name": "Jakobi Meyers",
+    "pos": "WR",
+    "team": "JAX",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "WR",
+    "projected": 7.15,
+    "actual": 0.0,
+    "diff": -7.15
+   },
+   {
+    "player_id": "12474",
+    "name": "Woody Marks",
+    "pos": "RB",
+    "team": "HOU",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "slot": "FLEX",
+    "projected": 8.14,
+    "actual": 3.1,
+    "diff": -5.04
+   },
+   {
+    "player_id": "11579",
+    "name": "Audric Estime",
+    "pos": "RB",
+    "team": "NO",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "FLEX",
+    "projected": 5.33,
+    "actual": 21.3,
+    "diff": 15.97
+   },
+   {
+    "player_id": "SEA",
+    "name": "SEA DEF",
+    "pos": "DEF",
+    "team": "SEA",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "slot": "DEF",
+    "projected": 9.88,
+    "actual": 9.8,
+    "diff": -0.08
+   }
+  ],
+  "bench": [
+   {
+    "player_id": "13285",
+    "name": "Malachi Fields",
+    "pos": "WR",
+    "team": "NYG",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "BN",
+    "projected": 5.97,
+    "actual": 1.0,
+    "diff": -4.97
+   },
+   {
+    "player_id": "13346",
+    "name": "Denzel Boston",
+    "pos": "WR",
+    "team": "CLE",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "BN",
+    "projected": 8.7,
+    "actual": 2.1,
+    "diff": -6.6
+   },
+   {
+    "player_id": "2133",
+    "name": "Davante Adams",
+    "pos": "WR",
+    "team": "LAR",
+    "injury_status": "IR",
+    "injury_body_part": "Hamstring",
+    "depth_chart_order": 6,
+    "bye_or_status": "Inactive",
+    "slot": "BN",
+    "projected": 0.0,
+    "actual": 0.0,
+    "diff": 0.0
+   },
+   {
+    "player_id": "5045",
+    "name": "Courtland Sutton",
+    "pos": "WR",
+    "team": "DEN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "slot": "BN",
+    "projected": 4.49,
+    "actual": 3.1,
+    "diff": -1.39
+   },
+   {
+    "player_id": "5846",
+    "name": "DK Metcalf",
+    "pos": "WR",
+    "team": "PIT",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "slot": "BN",
+    "projected": 8.97,
+    "actual": 9.7,
+    "diff": 0.73
+   },
+   {
+    "player_id": "5872",
+    "name": "Deebo Samuel Sr.",
+    "pos": "WR",
+    "team": "SF",
+    "injury_status": "Questionable",
+    "injury_body_part": "Shoulder",
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "BN",
+    "projected": 8.86,
+    "actual": 7.5,
+    "diff": -1.36
+   },
+   {
+    "player_id": "7021",
+    "name": "Rico Dowdle",
+    "pos": "RB",
+    "team": "PIT",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "BN",
+    "projected": 8.15,
+    "actual": 5.3,
+    "diff": -2.85
+   }
+  ],
+  "league_scoreboard": [
+   {
+    "roster_id": 3,
+    "team": "Be Safe, Get Jaxcinated",
+    "matchup_id": null,
+    "actual": 146.7,
+    "projected_starters_total": 131.14
+   },
+   {
+    "roster_id": 2,
+    "team": "Amateur Hour",
+    "matchup_id": 5,
+    "actual": 141.86,
+    "projected_starters_total": 101.41
+   },
+   {
+    "roster_id": 1,
+    "team": "tacocats",
+    "matchup_id": 2,
+    "actual": 133.38,
+    "projected_starters_total": 111.73
+   },
+   {
+    "roster_id": 12,
+    "team": "Baker\u2019s Dozen",
+    "matchup_id": 2,
+    "actual": 132.54,
+    "projected_starters_total": 123.29
+   },
+   {
+    "roster_id": 11,
+    "team": "RafiBomb",
+    "matchup_id": null,
+    "actual": 129.0,
+    "projected_starters_total": 114.72
+   },
+   {
+    "roster_id": 7,
+    "team": "Cheeky Nando\u2019s",
+    "matchup_id": 1,
+    "actual": 128.28,
+    "projected_starters_total": 115.94
+   },
+   {
+    "roster_id": 8,
+    "team": "ValKilmersComeback",
+    "matchup_id": null,
+    "actual": 97.14,
+    "projected_starters_total": 88.48
+   },
+   {
+    "roster_id": 9,
+    "team": "Girthenheimer",
+    "matchup_id": 4,
+    "actual": 96.44,
+    "projected_starters_total": 91.49
+   },
+   {
+    "roster_id": 6,
+    "team": "ScampDaddy",
+    "matchup_id": 1,
+    "actual": 93.4,
+    "projected_starters_total": 107.0
+   },
+   {
+    "roster_id": 4,
+    "team": "City of Champyinz",
+    "matchup_id": 5,
+    "actual": 69.13,
+    "projected_starters_total": 77.07
+   },
+   {
+    "roster_id": 10,
+    "team": "Derrelick my Balls",
+    "matchup_id": null,
+    "actual": 61.11,
+    "projected_starters_total": 106.86
+   },
+   {
+    "roster_id": 5,
+    "team": "Eazy E Squad",
+    "matchup_id": 4,
+    "actual": 56.0,
+    "projected_starters_total": 79.76
+   }
+  ]
+ },
+ "upcoming_week": {
+  "week": 16,
+  "record": {
+   "wins": 11,
+   "losses": 17,
+   "ties": 0
+  },
+  "waiver_budget_used": 166,
+  "waiver_budget_total": 200,
+  "starters": [
+   {
+    "player_id": "4984",
+    "name": "Josh Allen",
+    "pos": "QB",
+    "team": "BUF",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "slot": "QB",
+    "projected": 25.41,
+    "opponent": "DEN",
+    "on_bye": false
+   },
+   {
+    "player_id": "9753",
+    "name": "Zach Charbonnet",
+    "pos": "RB",
+    "team": "SEA",
+    "injury_status": "Questionable",
+    "injury_body_part": "Concussion",
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "slot": "RB",
+    "projected": 10.7,
+    "opponent": "LAR",
+    "on_bye": false
+   },
+   {
+    "player_id": "12534",
+    "name": "Kyle Monangai",
+    "pos": "RB",
+    "team": "CHI",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "RB",
+    "projected": 7.67,
+    "opponent": "GB",
+    "on_bye": false
+   },
+   {
+    "player_id": "11635",
+    "name": "Ladd McConkey",
+    "pos": "WR",
+    "team": "LAC",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "slot": "WR",
+    "projected": 12.33,
+    "opponent": "MIA",
+    "on_bye": false
+   },
+   {
+    "player_id": "5947",
+    "name": "Jakobi Meyers",
+    "pos": "WR",
+    "team": "JAX",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "WR",
+    "projected": 7.69,
+    "opponent": "DAL",
+    "on_bye": false
+   },
+   {
+    "player_id": "7021",
+    "name": "Rico Dowdle",
+    "pos": "RB",
+    "team": "PIT",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "FLEX",
+    "projected": 9.97,
+    "opponent": "CAR",
+    "on_bye": false
+   },
+   {
+    "player_id": "11579",
+    "name": "Audric Estime",
+    "pos": "RB",
+    "team": "NO",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "FLEX",
+    "projected": 7.08,
+    "opponent": "ARI",
+    "on_bye": false
+   },
+   {
+    "player_id": "SEA",
+    "name": "SEA DEF",
+    "pos": "DEF",
+    "team": "SEA",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "slot": "DEF",
+    "projected": 8.3,
+    "opponent": "LAR",
+    "on_bye": false
+   }
+  ],
+  "bench": [
+   {
+    "player_id": "12474",
+    "name": "Woody Marks",
+    "pos": "RB",
+    "team": "HOU",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "slot": "BN",
+    "projected": 8.29,
+    "opponent": "PHI",
+    "on_bye": false
+   },
+   {
+    "player_id": "13285",
+    "name": "Malachi Fields",
+    "pos": "WR",
+    "team": "NYG",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "BN",
+    "projected": 7.06,
+    "opponent": "DET",
+    "on_bye": false
+   },
+   {
+    "player_id": "13346",
+    "name": "Denzel Boston",
+    "pos": "WR",
+    "team": "CLE",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "BN",
+    "projected": 9.31,
+    "opponent": "BAL",
+    "on_bye": false
+   },
+   {
+    "player_id": "5045",
+    "name": "Courtland Sutton",
+    "pos": "WR",
+    "team": "DEN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "slot": "BN",
+    "projected": 3.38,
+    "opponent": "BUF",
+    "on_bye": false
+   },
+   {
+    "player_id": "5846",
+    "name": "DK Metcalf",
+    "pos": "WR",
+    "team": "PIT",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "slot": "BN",
+    "projected": 7.28,
+    "opponent": "CAR",
+    "on_bye": false
+   },
+   {
+    "player_id": "5872",
+    "name": "Deebo Samuel Sr.",
+    "pos": "WR",
+    "team": "SF",
+    "injury_status": "Questionable",
+    "injury_body_part": "Shoulder",
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "slot": "BN",
+    "projected": 6.39,
+    "opponent": "KC",
+    "on_bye": false
+   }
+  ],
+  "ir": [
+   {
+    "player_id": "2133",
+    "name": "Davante Adams",
+    "pos": "WR",
+    "team": "LAR",
+    "injury_status": "IR",
+    "injury_body_part": "Hamstring",
+    "depth_chart_order": 6,
+    "bye_or_status": "Inactive",
+    "slot": "IR",
+    "projected": 11.91,
+    "opponent": "SEA",
+    "on_bye": false
+   }
+  ]
+ },
+ "waivers_by_position": {
+  "QB": [
+   {
+    "player_id": "11562",
+    "name": "Spencer Rattler",
+    "pos": "QB",
+    "team": "NO",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 20.24,
+    "opponent_next_week": "ARI",
+    "actual_week_15": 16.34,
+    "projected_week_15": 14.76,
+    "trending_adds_72h": 236592
+   },
+   {
+    "player_id": "6797",
+    "name": "Justin Herbert",
+    "pos": "QB",
+    "team": "LAC",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 20.23,
+    "opponent_next_week": "MIA",
+    "actual_week_15": 26.44,
+    "projected_week_15": 16.22,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "11565",
+    "name": "J.J. McCarthy",
+    "pos": "QB",
+    "team": "NYG",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 18.57,
+    "opponent_next_week": "DET",
+    "actual_week_15": 10.52,
+    "projected_week_15": 15.3,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "8161",
+    "name": "Malik Willis",
+    "pos": "QB",
+    "team": "MIA",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 18.03,
+    "opponent_next_week": "LAC",
+    "actual_week_15": 14.2,
+    "projected_week_15": 14.43,
+    "trending_adds_72h": 41888
+   },
+   {
+    "player_id": "1373",
+    "name": "Geno Smith",
+    "pos": "QB",
+    "team": "NYJ",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 17.98,
+    "opponent_next_week": "NE",
+    "actual_week_15": 16.34,
+    "projected_week_15": 21.19,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "11563",
+    "name": "Bo Nix",
+    "pos": "QB",
+    "team": "DEN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 17.73,
+    "opponent_next_week": "BUF",
+    "actual_week_15": 28.04,
+    "projected_week_15": 18.63,
+    "trending_adds_72h": 21918
+   },
+   {
+    "player_id": "11292",
+    "name": "Tommy DeVito",
+    "pos": "QB",
+    "team": "NE",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 17.34,
+    "opponent_next_week": "NYJ",
+    "actual_week_15": 21.4,
+    "projected_week_15": 9.8,
+    "trending_adds_72h": 19107
+   },
+   {
+    "player_id": "4943",
+    "name": "Sam Darnold",
+    "pos": "QB",
+    "team": "SEA",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 16.09,
+    "opponent_next_week": "LAR",
+    "actual_week_15": 20.74,
+    "projected_week_15": 19.15,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "13272",
+    "name": "Carson Beck",
+    "pos": "QB",
+    "team": "ARI",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 14.88,
+    "opponent_next_week": "NO",
+    "actual_week_15": 17.54,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "3257",
+    "name": "Jacoby Brissett",
+    "pos": "QB",
+    "team": "BAL",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 14.61,
+    "opponent_next_week": "CLE",
+    "actual_week_15": 4.34,
+    "projected_week_15": 13.43,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "12511",
+    "name": "Will Howard",
+    "pos": "QB",
+    "team": "PIT",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 13.53,
+    "opponent_next_week": "CAR",
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 348255
+   },
+   {
+    "player_id": "5870",
+    "name": "Daniel Jones",
+    "pos": "QB",
+    "team": "ATL",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": null,
+    "bye_or_status": "Active",
+    "proj_next_week": 11.59,
+    "opponent_next_week": "TB",
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 46290
+   },
+   {
+    "player_id": "9230",
+    "name": "Tanner McKee",
+    "pos": "QB",
+    "team": "PHI",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 11.08,
+    "opponent_next_week": "HOU",
+    "actual_week_15": -0.24,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 249336
+   },
+   {
+    "player_id": "2306",
+    "name": "Jameis Winston",
+    "pos": "QB",
+    "team": "NYG",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 0.59,
+    "opponent_next_week": "DET",
+    "actual_week_15": 0.2,
+    "projected_week_15": 0.74,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "6011",
+    "name": "Gardner Minshew II",
+    "pos": "QB",
+    "team": "ARI",
+    "injury_status": "IR",
+    "injury_body_part": "Elbow",
+    "depth_chart_order": 3,
+    "bye_or_status": "Inactive",
+    "proj_next_week": 0.0,
+    "opponent_next_week": null,
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "8162",
+    "name": "Sam Howell",
+    "pos": "QB",
+    "team": "DAL",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 0.0,
+    "opponent_next_week": null,
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "6136",
+    "name": "Jarrett Stidham",
+    "pos": "QB",
+    "team": "DEN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 0.0,
+    "opponent_next_week": null,
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "10983",
+    "name": "Sean Clifford",
+    "pos": "QB",
+    "team": "CIN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": null,
+    "bye_or_status": "Active",
+    "proj_next_week": 0.0,
+    "opponent_next_week": null,
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "10866",
+    "name": "Aidan O'Connell",
+    "pos": "QB",
+    "team": "LV",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 0.0,
+    "opponent_next_week": null,
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "13557",
+    "name": "Athan Kaliakmanis",
+    "pos": "QB",
+    "team": "WAS",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 4,
+    "bye_or_status": "Active",
+    "proj_next_week": 0.0,
+    "opponent_next_week": null,
+    "actual_week_15": null,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "3976",
+    "name": "Mitchell Trubisky",
+    "pos": "QB",
+    "team": "TEN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 0.0,
+    "opponent_next_week": null,
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "19",
+    "name": "Joe Flacco",
+    "pos": "QB",
+    "team": "CIN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 0.0,
+    "opponent_next_week": null,
+    "actual_week_15": -0.52,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "12500",
+    "name": "Quinn Ewers",
+    "pos": "QB",
+    "team": "JAX",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 0.0,
+    "opponent_next_week": null,
+    "actual_week_15": -0.1,
+    "projected_week_15": 12.3,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "10217",
+    "name": "Clayton Tune",
+    "pos": "QB",
+    "team": "BUF",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": null,
+    "bye_or_status": "Active",
+    "proj_next_week": 0.0,
+    "opponent_next_week": null,
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "11851",
+    "name": "Carter Bradley",
+    "pos": "QB",
+    "team": "JAX",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": null,
+    "bye_or_status": "Active",
+    "proj_next_week": 0.0,
+    "opponent_next_week": null,
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   }
+  ],
+  "RB": [
+   {
+    "player_id": "11588",
+    "name": "Jawhar Jordan",
+    "pos": "RB",
+    "team": "HOU",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": null,
+    "bye_or_status": "Active",
+    "proj_next_week": 8.99,
+    "opponent_next_week": "PHI",
+    "actual_week_15": 1.5,
+    "projected_week_15": 8.54,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "11655",
+    "name": "Tyrone Tracy Jr.",
+    "pos": "RB",
+    "team": "NYG",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 7.81,
+    "opponent_next_week": "DET",
+    "actual_week_15": 12.6,
+    "projected_week_15": 7.81,
+    "trending_adds_72h": 36566
+   },
+   {
+    "player_id": "13424",
+    "name": "Seth McGowan",
+    "pos": "RB",
+    "team": "IND",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 6.07,
+    "opponent_next_week": "CIN",
+    "actual_week_15": 12.5,
+    "projected_week_15": 5.25,
+    "trending_adds_72h": 82104
+   },
+   {
+    "player_id": "9225",
+    "name": "Tank Bigsby",
+    "pos": "RB",
+    "team": "PHI",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.48,
+    "opponent_next_week": "HOU",
+    "actual_week_15": 3.15,
+    "projected_week_15": 1.26,
+    "trending_adds_72h": 320376
+   },
+   {
+    "player_id": "8154",
+    "name": "Brian Robinson Jr.",
+    "pos": "RB",
+    "team": "ATL",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 4.98,
+    "opponent_next_week": "TB",
+    "actual_week_15": 5.8,
+    "projected_week_15": 3.67,
+    "trending_adds_72h": 1015830
+   },
+   {
+    "player_id": "11370",
+    "name": "Chris Brooks",
+    "pos": "RB",
+    "team": "GB",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 3.75,
+    "opponent_next_week": "CHI",
+    "actual_week_15": 12.9,
+    "projected_week_15": 4.03,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "11643",
+    "name": "Jaylen Wright",
+    "pos": "RB",
+    "team": "MIA",
+    "injury_status": "Questionable",
+    "injury_body_part": "Shoulder",
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 3.73,
+    "opponent_next_week": "LAC",
+    "actual_week_15": 3.6,
+    "projected_week_15": 5.08,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "6039",
+    "name": "Ty Johnson",
+    "pos": "RB",
+    "team": "BUF",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 3.61,
+    "opponent_next_week": "DEN",
+    "actual_week_15": 3.4,
+    "projected_week_15": 4.04,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "13405",
+    "name": "Kaytron Allen",
+    "pos": "RB",
+    "team": "MIA",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 3.53,
+    "opponent_next_week": "LAC",
+    "actual_week_15": 0.7,
+    "projected_week_15": 5.64,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "8136",
+    "name": "Rachaad White",
+    "pos": "RB",
+    "team": "WAS",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 3.48,
+    "opponent_next_week": "MIN",
+    "actual_week_15": 8.5,
+    "projected_week_15": 3.09,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "11647",
+    "name": "Kimani Vidal",
+    "pos": "RB",
+    "team": "LAC",
+    "injury_status": "Doubtful",
+    "injury_body_part": "Knee - MCL",
+    "depth_chart_order": 7,
+    "bye_or_status": "Active",
+    "proj_next_week": 3.03,
+    "opponent_next_week": "MIA",
+    "actual_week_15": null,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "12529",
+    "name": "TreVeyon Henderson",
+    "pos": "RB",
+    "team": "NE",
+    "injury_status": "IR",
+    "injury_body_part": "Illness",
+    "depth_chart_order": 5,
+    "bye_or_status": "Inactive",
+    "proj_next_week": 2.98,
+    "opponent_next_week": "NYJ",
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "9511",
+    "name": "Keaton Mitchell",
+    "pos": "RB",
+    "team": "LAC",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 2.91,
+    "opponent_next_week": "MIA",
+    "actual_week_15": 4.1,
+    "projected_week_15": 3.76,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "10219",
+    "name": "Chris Rodriguez Jr.",
+    "pos": "RB",
+    "team": "JAX",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 2.54,
+    "opponent_next_week": "DAL",
+    "actual_week_15": 1.5,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "8122",
+    "name": "Zonovan Knight",
+    "pos": "RB",
+    "team": "ARI",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 2.42,
+    "opponent_next_week": "NO",
+    "actual_week_15": 2.9,
+    "projected_week_15": 6.63,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "11577",
+    "name": "Will Shipley",
+    "pos": "RB",
+    "team": "PHI",
+    "injury_status": "Questionable",
+    "injury_body_part": "Oblique",
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 2.31,
+    "opponent_next_week": "HOU",
+    "actual_week_15": 6.8,
+    "projected_week_15": 2.19,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "12491",
+    "name": "Corey Kiner",
+    "pos": "RB",
+    "team": "NE",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 1.87,
+    "opponent_next_week": "NYJ",
+    "actual_week_15": 3.45,
+    "projected_week_15": 2.55,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "7608",
+    "name": "Khalil Herbert",
+    "pos": "RB",
+    "team": "ATL",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 1.69,
+    "opponent_next_week": "TB",
+    "actual_week_15": 4.15,
+    "projected_week_15": 0.33,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "8194",
+    "name": "Jashaun Corbin",
+    "pos": "RB",
+    "team": "DAL",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": null,
+    "bye_or_status": "Active",
+    "proj_next_week": 1.69,
+    "opponent_next_week": "JAX",
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "12544",
+    "name": "LeQuint Allen Jr.",
+    "pos": "RB",
+    "team": "JAX",
+    "injury_status": "Questionable",
+    "injury_body_part": "Shoulder",
+    "depth_chart_order": 5,
+    "bye_or_status": "Active",
+    "proj_next_week": 1.56,
+    "opponent_next_week": "DAL",
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.94,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "8208",
+    "name": "Tyler Badie",
+    "pos": "RB",
+    "team": "DEN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 1.47,
+    "opponent_next_week": "BUF",
+    "actual_week_15": 3.3,
+    "projected_week_15": 2.41,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "11199",
+    "name": "Emari Demercado",
+    "pos": "RB",
+    "team": "HOU",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 1.25,
+    "opponent_next_week": "PHI",
+    "actual_week_15": 0.0,
+    "projected_week_15": 1.28,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "6931",
+    "name": "DeeJay Dallas",
+    "pos": "RB",
+    "team": "MIN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 1.22,
+    "opponent_next_week": "WAS",
+    "actual_week_15": 0.0,
+    "projected_week_15": 1.23,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "2359",
+    "name": "Ameer Abdullah",
+    "pos": "RB",
+    "team": "JAX",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 4,
+    "bye_or_status": "Active",
+    "proj_next_week": 1.17,
+    "opponent_next_week": "DAL",
+    "actual_week_15": 0.0,
+    "projected_week_15": 0.52,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "6130",
+    "name": "Devin Singletary",
+    "pos": "RB",
+    "team": "NYG",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 1.14,
+    "opponent_next_week": "DET",
+    "actual_week_15": 1.2,
+    "projected_week_15": 1.15,
+    "trending_adds_72h": 0
+   }
+  ],
+  "WR": [
+   {
+    "player_id": "12499",
+    "name": "Elic Ayomanor",
+    "pos": "WR",
+    "team": "TEN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 8.8,
+    "opponent_next_week": "LV",
+    "actual_week_15": 16.0,
+    "projected_week_15": 7.21,
+    "trending_adds_72h": 740376
+   },
+   {
+    "player_id": "9754",
+    "name": "Quentin Johnston",
+    "pos": "WR",
+    "team": "LAC",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 7.46,
+    "opponent_next_week": "MIA",
+    "actual_week_15": 9.2,
+    "projected_week_15": 7.51,
+    "trending_adds_72h": 206458
+   },
+   {
+    "player_id": "13297",
+    "name": "Reggie Virgil",
+    "pos": "WR",
+    "team": "ARI",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 7.39,
+    "opponent_next_week": "NO",
+    "actual_week_15": 16.4,
+    "projected_week_15": 4.14,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "13301",
+    "name": "Antonio Williams",
+    "pos": "WR",
+    "team": "WAS",
+    "injury_status": "Questionable",
+    "injury_body_part": "Knee",
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 7.38,
+    "opponent_next_week": "MIN",
+    "actual_week_15": 12.6,
+    "projected_week_15": 6.66,
+    "trending_adds_72h": 31246
+   },
+   {
+    "player_id": "12520",
+    "name": "Xavier Restrepo",
+    "pos": "WR",
+    "team": "TEN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 6.98,
+    "opponent_next_week": "LV",
+    "actual_week_15": 10.6,
+    "projected_week_15": 5.84,
+    "trending_adds_72h": 164390
+   },
+   {
+    "player_id": "11783",
+    "name": "Ryan Flournoy",
+    "pos": "WR",
+    "team": "DAL",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 6.71,
+    "opponent_next_week": "JAX",
+    "actual_week_15": 5.7,
+    "projected_week_15": 5.6,
+    "trending_adds_72h": 14776
+   },
+   {
+    "player_id": "9501",
+    "name": "DeMario Douglas",
+    "pos": "WR",
+    "team": "NE",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 6.71,
+    "opponent_next_week": "NYJ",
+    "actual_week_15": 3.5,
+    "projected_week_15": 4.8,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "4177",
+    "name": "Mack Hollins",
+    "pos": "WR",
+    "team": "NE",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 6.59,
+    "opponent_next_week": "NYJ",
+    "actual_week_15": 5.7,
+    "projected_week_15": 5.07,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "8119",
+    "name": "Jahan Dotson",
+    "pos": "WR",
+    "team": "ATL",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 6.33,
+    "opponent_next_week": "TB",
+    "actual_week_15": 16.0,
+    "projected_week_15": 7.06,
+    "trending_adds_72h": 55743
+   },
+   {
+    "player_id": "11762",
+    "name": "Anthony Gould",
+    "pos": "WR",
+    "team": "IND",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 6.32,
+    "opponent_next_week": "CIN",
+    "actual_week_15": 6.65,
+    "projected_week_15": 6.55,
+    "trending_adds_72h": 16982
+   },
+   {
+    "player_id": "4981",
+    "name": "Calvin Ridley",
+    "pos": "WR",
+    "team": "TEN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 4,
+    "bye_or_status": "Active",
+    "proj_next_week": 6.16,
+    "opponent_next_week": "LV",
+    "actual_week_15": 1.7,
+    "projected_week_15": 4.13,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "3155",
+    "name": "Laquon Treadwell",
+    "pos": "WR",
+    "team": "IND",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.96,
+    "opponent_next_week": "CIN",
+    "actual_week_15": 1.7,
+    "projected_week_15": 6.21,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "12509",
+    "name": "Tre' Harris",
+    "pos": "WR",
+    "team": "LAC",
+    "injury_status": "Questionable",
+    "injury_body_part": "Back",
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.92,
+    "opponent_next_week": "MIA",
+    "actual_week_15": null,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "13311",
+    "name": "Chris Bell",
+    "pos": "WR",
+    "team": "MIA",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.68,
+    "opponent_next_week": "LAC",
+    "actual_week_15": 3.4,
+    "projected_week_15": 4.92,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "13293",
+    "name": "Ja'Kobi Lane",
+    "pos": "WR",
+    "team": "BAL",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.45,
+    "opponent_next_week": "CLE",
+    "actual_week_15": 8.3,
+    "projected_week_15": 4.24,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "13338",
+    "name": "Kevin Coleman Jr.",
+    "pos": "WR",
+    "team": "MIA",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.09,
+    "opponent_next_week": "LAC",
+    "actual_week_15": 12.65,
+    "projected_week_15": 4.1,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "4039",
+    "name": "Cooper Kupp",
+    "pos": "WR",
+    "team": "SEA",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.06,
+    "opponent_next_week": "LAR",
+    "actual_week_15": 13.6,
+    "projected_week_15": 5.38,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "12482",
+    "name": "Savion Williams",
+    "pos": "WR",
+    "team": "GB",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.05,
+    "opponent_next_week": "CHI",
+    "actual_week_15": 8.7,
+    "projected_week_15": 5.6,
+    "trending_adds_72h": 60823
+   },
+   {
+    "player_id": "10218",
+    "name": "Xavier Hutchinson",
+    "pos": "WR",
+    "team": "HOU",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 4.77,
+    "opponent_next_week": "PHI",
+    "actual_week_15": 5.7,
+    "projected_week_15": 5.31,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "8676",
+    "name": "Rashid Shaheed",
+    "pos": "WR",
+    "team": "SEA",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 4.73,
+    "opponent_next_week": "LAR",
+    "actual_week_15": 4.45,
+    "projected_week_15": 5.25,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "11624",
+    "name": "Xavier Worthy",
+    "pos": "WR",
+    "team": "KC",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 4.58,
+    "opponent_next_week": "SF",
+    "actual_week_15": 1.7,
+    "projected_week_15": 3.36,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "13320",
+    "name": "Zachariah Branch",
+    "pos": "WR",
+    "team": "ATL",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 4.49,
+    "opponent_next_week": "TB",
+    "actual_week_15": 17.8,
+    "projected_week_15": 3.81,
+    "trending_adds_72h": 60512
+   },
+   {
+    "player_id": "12634",
+    "name": "Jordan Watkins",
+    "pos": "WR",
+    "team": "SF",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 4,
+    "bye_or_status": "Active",
+    "proj_next_week": 4.33,
+    "opponent_next_week": "KC",
+    "actual_week_15": 1.1,
+    "projected_week_15": 2.52,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "10226",
+    "name": "Andrei Iosivas",
+    "pos": "WR",
+    "team": "CIN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 3,
+    "bye_or_status": "Active",
+    "proj_next_week": 4.27,
+    "opponent_next_week": "IND",
+    "actual_week_15": 1.7,
+    "projected_week_15": 3.93,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "9494",
+    "name": "Marvin Mims Jr.",
+    "pos": "WR",
+    "team": "DEN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 5,
+    "bye_or_status": "Active",
+    "proj_next_week": 4.07,
+    "opponent_next_week": "BUF",
+    "actual_week_15": 4.7,
+    "projected_week_15": 4.31,
+    "trending_adds_72h": 0
+   }
+  ],
+  "TE": [
+   {
+    "player_id": "12518",
+    "name": "Tyler Warren",
+    "pos": "TE",
+    "team": "IND",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 9.26,
+    "opponent_next_week": "CIN",
+    "actual_week_15": 8.5,
+    "projected_week_15": 8.92,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "9480",
+    "name": "Brenton Strange",
+    "pos": "TE",
+    "team": "JAX",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 8.45,
+    "opponent_next_week": "DAL",
+    "actual_week_15": 3.0,
+    "projected_week_15": 6.57,
+    "trending_adds_72h": 113598
+   },
+   {
+    "player_id": "7694",
+    "name": "Tommy Tremble",
+    "pos": "TE",
+    "team": "CAR",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 7.24,
+    "opponent_next_week": "PIT",
+    "actual_week_15": 14.0,
+    "projected_week_15": 8.52,
+    "trending_adds_72h": 552328
+   },
+   {
+    "player_id": "7553",
+    "name": "Kyle Pitts Sr.",
+    "pos": "TE",
+    "team": "ATL",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 7.08,
+    "opponent_next_week": "TB",
+    "actual_week_15": 14.7,
+    "projected_week_15": 7.1,
+    "trending_adds_72h": 149233
+   },
+   {
+    "player_id": "4993",
+    "name": "Mike Gesicki",
+    "pos": "TE",
+    "team": "CIN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 6.82,
+    "opponent_next_week": "IND",
+    "actual_week_15": 0.0,
+    "projected_week_15": 7.19,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "3214",
+    "name": "Hunter Henry",
+    "pos": "TE",
+    "team": "NE",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 6.79,
+    "opponent_next_week": "NYJ",
+    "actual_week_15": 12.5,
+    "projected_week_15": 4.55,
+    "trending_adds_72h": 48933
+   },
+   {
+    "player_id": "7002",
+    "name": "Juwan Johnson",
+    "pos": "TE",
+    "team": "NO",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 6.65,
+    "opponent_next_week": "ARI",
+    "actual_week_15": 8.5,
+    "projected_week_15": 5.94,
+    "trending_adds_72h": 85304
+   },
+   {
+    "player_id": "10236",
+    "name": "Dalton Kincaid",
+    "pos": "TE",
+    "team": "BUF",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 6.46,
+    "opponent_next_week": "DEN",
+    "actual_week_15": 1.1,
+    "projected_week_15": 7.8,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "7600",
+    "name": "Pat Freiermuth",
+    "pos": "TE",
+    "team": "PIT",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 6.44,
+    "opponent_next_week": "CAR",
+    "actual_week_15": 6.9,
+    "projected_week_15": 7.79,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "12502",
+    "name": "Gunnar Helm",
+    "pos": "TE",
+    "team": "TEN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.83,
+    "opponent_next_week": "LV",
+    "actual_week_15": 13.6,
+    "projected_week_15": 5.19,
+    "trending_adds_72h": 704333
+   },
+   {
+    "player_id": "8172",
+    "name": "Greg Dulcich",
+    "pos": "TE",
+    "team": "MIA",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.81,
+    "opponent_next_week": "LAC",
+    "actual_week_15": 3.7,
+    "projected_week_15": 5.14,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "11603",
+    "name": "AJ Barner",
+    "pos": "TE",
+    "team": "SEA",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.57,
+    "opponent_next_week": "LAR",
+    "actual_week_15": 6.5,
+    "projected_week_15": 6.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "9482",
+    "name": "Michael Mayer",
+    "pos": "TE",
+    "team": "LV",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.53,
+    "opponent_next_week": "TEN",
+    "actual_week_15": 2.8,
+    "projected_week_15": 5.12,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "5022",
+    "name": "Dallas Goedert",
+    "pos": "TE",
+    "team": "PHI",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.52,
+    "opponent_next_week": "HOU",
+    "actual_week_15": null,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "5001",
+    "name": "Dalton Schultz",
+    "pos": "TE",
+    "team": "HOU",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.51,
+    "opponent_next_week": "PHI",
+    "actual_week_15": 6.1,
+    "projected_week_15": 5.82,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "12498",
+    "name": "Mason Taylor",
+    "pos": "TE",
+    "team": "NYJ",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.5,
+    "opponent_next_week": "NE",
+    "actual_week_15": 12.2,
+    "projected_week_15": 5.71,
+    "trending_adds_72h": 13690
+   },
+   {
+    "player_id": "4144",
+    "name": "Jonnu Smith",
+    "pos": "TE",
+    "team": "GB",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.49,
+    "opponent_next_week": "CHI",
+    "actual_week_15": 2.3,
+    "projected_week_15": 5.21,
+    "trending_adds_72h": 14392
+   },
+   {
+    "player_id": "8210",
+    "name": "Chig Okonkwo",
+    "pos": "TE",
+    "team": "WAS",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.49,
+    "opponent_next_week": "MIN",
+    "actual_week_15": 1.4,
+    "projected_week_15": 7.17,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "4033",
+    "name": "David Njoku",
+    "pos": "TE",
+    "team": "LAC",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.47,
+    "opponent_next_week": "MIA",
+    "actual_week_15": 8.8,
+    "projected_week_15": 5.2,
+    "trending_adds_72h": 16504
+   },
+   {
+    "player_id": "5012",
+    "name": "Mark Andrews",
+    "pos": "TE",
+    "team": "BAL",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.32,
+    "opponent_next_week": "CLE",
+    "actual_week_15": 3.8,
+    "projected_week_15": 4.77,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "8111",
+    "name": "Cade Otton",
+    "pos": "TE",
+    "team": "TB",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.27,
+    "opponent_next_week": "ATL",
+    "actual_week_15": 4.2,
+    "projected_week_15": 6.81,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "11593",
+    "name": "Brevyn Spann-Ford",
+    "pos": "TE",
+    "team": "DAL",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.1,
+    "opponent_next_week": "JAX",
+    "actual_week_15": 3.0,
+    "projected_week_15": 3.36,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "13421",
+    "name": "Eli Raridon",
+    "pos": "TE",
+    "team": "NE",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 5.05,
+    "opponent_next_week": "NYJ",
+    "actual_week_15": 16.0,
+    "projected_week_15": 3.28,
+    "trending_adds_72h": 113561
+   },
+   {
+    "player_id": "2505",
+    "name": "Darren Waller",
+    "pos": "TE",
+    "team": "CAR",
+    "injury_status": "Questionable",
+    "injury_body_part": "Knee",
+    "depth_chart_order": 2,
+    "bye_or_status": "Active",
+    "proj_next_week": 4.81,
+    "opponent_next_week": "PIT",
+    "actual_week_15": null,
+    "projected_week_15": 0.0,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "6865",
+    "name": "Colby Parkinson",
+    "pos": "TE",
+    "team": "LAR",
+    "injury_status": null,
+    "injury_body_part": null,
+    "depth_chart_order": 1,
+    "bye_or_status": "Active",
+    "proj_next_week": 4.48,
+    "opponent_next_week": "SEA",
+    "actual_week_15": 11.1,
+    "projected_week_15": 5.67,
+    "trending_adds_72h": 57900
+   }
+  ],
+  "DEF": [
+   {
+    "player_id": "NO",
+    "name": "NO DEF",
+    "pos": "DEF",
+    "team": "NO",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 8.99,
+    "opponent_next_week": "ARI",
+    "actual_week_15": 16.5,
+    "projected_week_15": 5.82,
+    "trending_adds_72h": 1280090
+   },
+   {
+    "player_id": "CIN",
+    "name": "CIN DEF",
+    "pos": "DEF",
+    "team": "CIN",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 8.15,
+    "opponent_next_week": "IND",
+    "actual_week_15": -1.5,
+    "projected_week_15": 6.68,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "LAC",
+    "name": "LAC DEF",
+    "pos": "DEF",
+    "team": "LAC",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 7.87,
+    "opponent_next_week": "MIA",
+    "actual_week_15": 15.9,
+    "projected_week_15": 4.01,
+    "trending_adds_72h": 69454
+   },
+   {
+    "player_id": "CAR",
+    "name": "CAR DEF",
+    "pos": "DEF",
+    "team": "CAR",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 7.65,
+    "opponent_next_week": "PIT",
+    "actual_week_15": 3.5,
+    "projected_week_15": 5.12,
+    "trending_adds_72h": 39609
+   },
+   {
+    "player_id": "LV",
+    "name": "LV DEF",
+    "pos": "DEF",
+    "team": "LV",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 7.58,
+    "opponent_next_week": "TEN",
+    "actual_week_15": 4.4,
+    "projected_week_15": 6.62,
+    "trending_adds_72h": 15258
+   },
+   {
+    "player_id": "NE",
+    "name": "NE DEF",
+    "pos": "DEF",
+    "team": "NE",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 7.52,
+    "opponent_next_week": "NYJ",
+    "actual_week_15": 4.0,
+    "projected_week_15": 4.65,
+    "trending_adds_72h": 92316
+   },
+   {
+    "player_id": "BUF",
+    "name": "BUF DEF",
+    "pos": "DEF",
+    "team": "BUF",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 7.23,
+    "opponent_next_week": "DEN",
+    "actual_week_15": 6.2,
+    "projected_week_15": 6.11,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "MIA",
+    "name": "MIA DEF",
+    "pos": "DEF",
+    "team": "MIA",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 7.05,
+    "opponent_next_week": "LAC",
+    "actual_week_15": 4.2,
+    "projected_week_15": 3.64,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "ATL",
+    "name": "ATL DEF",
+    "pos": "DEF",
+    "team": "ATL",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 6.83,
+    "opponent_next_week": "TB",
+    "actual_week_15": 10.5,
+    "projected_week_15": 6.39,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "JAX",
+    "name": "JAX DEF",
+    "pos": "DEF",
+    "team": "JAX",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 6.77,
+    "opponent_next_week": "DAL",
+    "actual_week_15": 14.5,
+    "projected_week_15": 6.5,
+    "trending_adds_72h": 40614
+   },
+   {
+    "player_id": "TEN",
+    "name": "TEN DEF",
+    "pos": "DEF",
+    "team": "TEN",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 6.67,
+    "opponent_next_week": "LV",
+    "actual_week_15": 11.6,
+    "projected_week_15": 8.17,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "GB",
+    "name": "GB DEF",
+    "pos": "DEF",
+    "team": "GB",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 6.3,
+    "opponent_next_week": "CHI",
+    "actual_week_15": 7.8,
+    "projected_week_15": 11.04,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "ARI",
+    "name": "ARI DEF",
+    "pos": "DEF",
+    "team": "ARI",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 6.14,
+    "opponent_next_week": "NO",
+    "actual_week_15": 11.5,
+    "projected_week_15": 6.92,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "PHI",
+    "name": "PHI DEF",
+    "pos": "DEF",
+    "team": "PHI",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 5.15,
+    "opponent_next_week": "HOU",
+    "actual_week_15": 2.5,
+    "projected_week_15": 5.13,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "DAL",
+    "name": "DAL DEF",
+    "pos": "DEF",
+    "team": "DAL",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 4.79,
+    "opponent_next_week": "JAX",
+    "actual_week_15": -1.5,
+    "projected_week_15": 3.71,
+    "trending_adds_72h": 0
+   },
+   {
+    "player_id": "IND",
+    "name": "IND DEF",
+    "pos": "DEF",
+    "team": "IND",
+    "injury_status": null,
+    "depth_chart_order": null,
+    "proj_next_week": 4.04,
+    "opponent_next_week": "CIN",
+    "actual_week_15": 6.5,
+    "projected_week_15": 6.5,
+    "trending_adds_72h": 0
+   }
+  ]
+ },
+ "waivers_trending": [
+  {
+   "player_id": "NO",
+   "name": "NO DEF",
+   "pos": "DEF",
+   "team": "NO",
+   "injury_status": null,
+   "depth_chart_order": null,
+   "proj_next_week": 8.99,
+   "opponent_next_week": "ARI",
+   "actual_week_15": 16.5,
+   "projected_week_15": 5.82,
+   "trending_adds_72h": 1280090
+  },
+  {
+   "player_id": "8154",
+   "name": "Brian Robinson Jr.",
+   "pos": "RB",
+   "team": "ATL",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 2,
+   "bye_or_status": "Active",
+   "proj_next_week": 4.98,
+   "opponent_next_week": "TB",
+   "actual_week_15": 5.8,
+   "projected_week_15": 3.67,
+   "trending_adds_72h": 1015830
+  },
+  {
+   "player_id": "12499",
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "team": "TEN",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 2,
+   "bye_or_status": "Active",
+   "proj_next_week": 8.8,
+   "opponent_next_week": "LV",
+   "actual_week_15": 16.0,
+   "projected_week_15": 7.21,
+   "trending_adds_72h": 740376
+  },
+  {
+   "player_id": "12502",
+   "name": "Gunnar Helm",
+   "pos": "TE",
+   "team": "TEN",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 5.83,
+   "opponent_next_week": "LV",
+   "actual_week_15": 13.6,
+   "projected_week_15": 5.19,
+   "trending_adds_72h": 704333
+  },
+  {
+   "player_id": "7694",
+   "name": "Tommy Tremble",
+   "pos": "TE",
+   "team": "CAR",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 7.24,
+   "opponent_next_week": "PIT",
+   "actual_week_15": 14.0,
+   "projected_week_15": 8.52,
+   "trending_adds_72h": 552328
+  },
+  {
+   "player_id": "12511",
+   "name": "Will Howard",
+   "pos": "QB",
+   "team": "PIT",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 13.53,
+   "opponent_next_week": "CAR",
+   "actual_week_15": 0.0,
+   "projected_week_15": 0.0,
+   "trending_adds_72h": 348255
+  },
+  {
+   "player_id": "9225",
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "team": "PHI",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 2,
+   "bye_or_status": "Active",
+   "proj_next_week": 5.48,
+   "opponent_next_week": "HOU",
+   "actual_week_15": 3.15,
+   "projected_week_15": 1.26,
+   "trending_adds_72h": 320376
+  },
+  {
+   "player_id": "9230",
+   "name": "Tanner McKee",
+   "pos": "QB",
+   "team": "PHI",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 11.08,
+   "opponent_next_week": "HOU",
+   "actual_week_15": -0.24,
+   "projected_week_15": 0.0,
+   "trending_adds_72h": 249336
+  },
+  {
+   "player_id": "11562",
+   "name": "Spencer Rattler",
+   "pos": "QB",
+   "team": "NO",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 20.24,
+   "opponent_next_week": "ARI",
+   "actual_week_15": 16.34,
+   "projected_week_15": 14.76,
+   "trending_adds_72h": 236592
+  },
+  {
+   "player_id": "9754",
+   "name": "Quentin Johnston",
+   "pos": "WR",
+   "team": "LAC",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 2,
+   "bye_or_status": "Active",
+   "proj_next_week": 7.46,
+   "opponent_next_week": "MIA",
+   "actual_week_15": 9.2,
+   "projected_week_15": 7.51,
+   "trending_adds_72h": 206458
+  },
+  {
+   "player_id": "12520",
+   "name": "Xavier Restrepo",
+   "pos": "WR",
+   "team": "TEN",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 3,
+   "bye_or_status": "Active",
+   "proj_next_week": 6.98,
+   "opponent_next_week": "LV",
+   "actual_week_15": 10.6,
+   "projected_week_15": 5.84,
+   "trending_adds_72h": 164390
+  },
+  {
+   "player_id": "7553",
+   "name": "Kyle Pitts Sr.",
+   "pos": "TE",
+   "team": "ATL",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 7.08,
+   "opponent_next_week": "TB",
+   "actual_week_15": 14.7,
+   "projected_week_15": 7.1,
+   "trending_adds_72h": 149233
+  },
+  {
+   "player_id": "12535",
+   "name": "Isaac TeSlaa",
+   "pos": "WR",
+   "team": "DET",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 3,
+   "bye_or_status": "Active",
+   "proj_next_week": 3.71,
+   "opponent_next_week": "NYG",
+   "actual_week_15": 1.3,
+   "projected_week_15": 2.68,
+   "trending_adds_72h": 129616
+  },
+  {
+   "player_id": "9480",
+   "name": "Brenton Strange",
+   "pos": "TE",
+   "team": "JAX",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 8.45,
+   "opponent_next_week": "DAL",
+   "actual_week_15": 3.0,
+   "projected_week_15": 6.57,
+   "trending_adds_72h": 113598
+  },
+  {
+   "player_id": "13421",
+   "name": "Eli Raridon",
+   "pos": "TE",
+   "team": "NE",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 2,
+   "bye_or_status": "Active",
+   "proj_next_week": 5.05,
+   "opponent_next_week": "NYJ",
+   "actual_week_15": 16.0,
+   "projected_week_15": 3.28,
+   "trending_adds_72h": 113561
+  },
+  {
+   "player_id": "NE",
+   "name": "NE DEF",
+   "pos": "DEF",
+   "team": "NE",
+   "injury_status": null,
+   "depth_chart_order": null,
+   "proj_next_week": 7.52,
+   "opponent_next_week": "NYJ",
+   "actual_week_15": 4.0,
+   "projected_week_15": 4.65,
+   "trending_adds_72h": 92316
+  },
+  {
+   "player_id": "7002",
+   "name": "Juwan Johnson",
+   "pos": "TE",
+   "team": "NO",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 6.65,
+   "opponent_next_week": "ARI",
+   "actual_week_15": 8.5,
+   "projected_week_15": 5.94,
+   "trending_adds_72h": 85304
+  },
+  {
+   "player_id": "13424",
+   "name": "Seth McGowan",
+   "pos": "RB",
+   "team": "IND",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 2,
+   "bye_or_status": "Active",
+   "proj_next_week": 6.07,
+   "opponent_next_week": "CIN",
+   "actual_week_15": 12.5,
+   "projected_week_15": 5.25,
+   "trending_adds_72h": 82104
+  },
+  {
+   "player_id": "LAC",
+   "name": "LAC DEF",
+   "pos": "DEF",
+   "team": "LAC",
+   "injury_status": null,
+   "depth_chart_order": null,
+   "proj_next_week": 7.87,
+   "opponent_next_week": "MIA",
+   "actual_week_15": 15.9,
+   "projected_week_15": 4.01,
+   "trending_adds_72h": 69454
+  },
+  {
+   "player_id": "12482",
+   "name": "Savion Williams",
+   "pos": "WR",
+   "team": "GB",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 3,
+   "bye_or_status": "Active",
+   "proj_next_week": 5.05,
+   "opponent_next_week": "CHI",
+   "actual_week_15": 8.7,
+   "projected_week_15": 5.6,
+   "trending_adds_72h": 60823
+  },
+  {
+   "player_id": "13320",
+   "name": "Zachariah Branch",
+   "pos": "WR",
+   "team": "ATL",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 3,
+   "bye_or_status": "Active",
+   "proj_next_week": 4.49,
+   "opponent_next_week": "TB",
+   "actual_week_15": 17.8,
+   "projected_week_15": 3.81,
+   "trending_adds_72h": 60512
+  },
+  {
+   "player_id": "6865",
+   "name": "Colby Parkinson",
+   "pos": "TE",
+   "team": "LAR",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 4.48,
+   "opponent_next_week": "SEA",
+   "actual_week_15": 11.1,
+   "projected_week_15": 5.67,
+   "trending_adds_72h": 57900
+  },
+  {
+   "player_id": "8119",
+   "name": "Jahan Dotson",
+   "pos": "WR",
+   "team": "ATL",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 2,
+   "bye_or_status": "Active",
+   "proj_next_week": 6.33,
+   "opponent_next_week": "TB",
+   "actual_week_15": 16.0,
+   "projected_week_15": 7.06,
+   "trending_adds_72h": 55743
+  },
+  {
+   "player_id": "3214",
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "team": "NE",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 6.79,
+   "opponent_next_week": "NYJ",
+   "actual_week_15": 12.5,
+   "projected_week_15": 4.55,
+   "trending_adds_72h": 48933
+  },
+  {
+   "player_id": "5870",
+   "name": "Daniel Jones",
+   "pos": "QB",
+   "team": "ATL",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": null,
+   "bye_or_status": "Active",
+   "proj_next_week": 11.59,
+   "opponent_next_week": "TB",
+   "actual_week_15": 0.0,
+   "projected_week_15": 0.0,
+   "trending_adds_72h": 46290
+  },
+  {
+   "player_id": "8161",
+   "name": "Malik Willis",
+   "pos": "QB",
+   "team": "MIA",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 18.03,
+   "opponent_next_week": "LAC",
+   "actual_week_15": 14.2,
+   "projected_week_15": 14.43,
+   "trending_adds_72h": 41888
+  },
+  {
+   "player_id": "JAX",
+   "name": "JAX DEF",
+   "pos": "DEF",
+   "team": "JAX",
+   "injury_status": null,
+   "depth_chart_order": null,
+   "proj_next_week": 6.77,
+   "opponent_next_week": "DAL",
+   "actual_week_15": 14.5,
+   "projected_week_15": 6.5,
+   "trending_adds_72h": 40614
+  },
+  {
+   "player_id": "CAR",
+   "name": "CAR DEF",
+   "pos": "DEF",
+   "team": "CAR",
+   "injury_status": null,
+   "depth_chart_order": null,
+   "proj_next_week": 7.65,
+   "opponent_next_week": "PIT",
+   "actual_week_15": 3.5,
+   "projected_week_15": 5.12,
+   "trending_adds_72h": 39609
+  },
+  {
+   "player_id": "11655",
+   "name": "Tyrone Tracy Jr.",
+   "pos": "RB",
+   "team": "NYG",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 2,
+   "bye_or_status": "Active",
+   "proj_next_week": 7.81,
+   "opponent_next_week": "DET",
+   "actual_week_15": 12.6,
+   "projected_week_15": 7.81,
+   "trending_adds_72h": 36566
+  },
+  {
+   "player_id": "13301",
+   "name": "Antonio Williams",
+   "pos": "WR",
+   "team": "WAS",
+   "injury_status": "Questionable",
+   "injury_body_part": "Knee",
+   "depth_chart_order": 2,
+   "bye_or_status": "Active",
+   "proj_next_week": 7.38,
+   "opponent_next_week": "MIN",
+   "actual_week_15": 12.6,
+   "projected_week_15": 6.66,
+   "trending_adds_72h": 31246
+  },
+  {
+   "player_id": "11563",
+   "name": "Bo Nix",
+   "pos": "QB",
+   "team": "DEN",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 17.73,
+   "opponent_next_week": "BUF",
+   "actual_week_15": 28.04,
+   "projected_week_15": 18.63,
+   "trending_adds_72h": 21918
+  },
+  {
+   "player_id": "11292",
+   "name": "Tommy DeVito",
+   "pos": "QB",
+   "team": "NE",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 17.34,
+   "opponent_next_week": "NYJ",
+   "actual_week_15": 21.4,
+   "projected_week_15": 9.8,
+   "trending_adds_72h": 19107
+  },
+  {
+   "player_id": "13302",
+   "name": "Adam Randall",
+   "pos": "RB",
+   "team": "BAL",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 4,
+   "bye_or_status": "Active",
+   "proj_next_week": 0.2,
+   "opponent_next_week": "CLE",
+   "actual_week_15": null,
+   "projected_week_15": 0.0,
+   "trending_adds_72h": 17374
+  },
+  {
+   "player_id": "11762",
+   "name": "Anthony Gould",
+   "pos": "WR",
+   "team": "IND",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 2,
+   "bye_or_status": "Active",
+   "proj_next_week": 6.32,
+   "opponent_next_week": "CIN",
+   "actual_week_15": 6.65,
+   "projected_week_15": 6.55,
+   "trending_adds_72h": 16982
+  },
+  {
+   "player_id": "4033",
+   "name": "David Njoku",
+   "pos": "TE",
+   "team": "LAC",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 5.47,
+   "opponent_next_week": "MIA",
+   "actual_week_15": 8.8,
+   "projected_week_15": 5.2,
+   "trending_adds_72h": 16504
+  },
+  {
+   "player_id": "LV",
+   "name": "LV DEF",
+   "pos": "DEF",
+   "team": "LV",
+   "injury_status": null,
+   "depth_chart_order": null,
+   "proj_next_week": 7.58,
+   "opponent_next_week": "TEN",
+   "actual_week_15": 4.4,
+   "projected_week_15": 6.62,
+   "trending_adds_72h": 15258
+  },
+  {
+   "player_id": "11783",
+   "name": "Ryan Flournoy",
+   "pos": "WR",
+   "team": "DAL",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 3,
+   "bye_or_status": "Active",
+   "proj_next_week": 6.71,
+   "opponent_next_week": "JAX",
+   "actual_week_15": 5.7,
+   "projected_week_15": 5.6,
+   "trending_adds_72h": 14776
+  },
+  {
+   "player_id": "4144",
+   "name": "Jonnu Smith",
+   "pos": "TE",
+   "team": "GB",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 5.49,
+   "opponent_next_week": "CHI",
+   "actual_week_15": 2.3,
+   "projected_week_15": 5.21,
+   "trending_adds_72h": 14392
+  },
+  {
+   "player_id": "12498",
+   "name": "Mason Taylor",
+   "pos": "TE",
+   "team": "NYJ",
+   "injury_status": null,
+   "injury_body_part": null,
+   "depth_chart_order": 1,
+   "bye_or_status": "Active",
+   "proj_next_week": 5.5,
+   "opponent_next_week": "NE",
+   "actual_week_15": 12.2,
+   "projected_week_15": 5.71,
+   "trending_adds_72h": 13690
+  }
+ ],
+ "rostered_projections_next": {
+  "10213": {
+   "p": 8.9,
+   "opp": "TEN"
+  },
+  "10229": {
+   "p": 7.99,
+   "opp": "SF"
+  },
+  "10859": {
+   "p": 8.68,
+   "opp": "NYG"
+  },
+  "11435": {
+   "p": 7.04,
+   "opp": "LAR"
+  },
+  "11559": {
+   "p": 0.0,
+   "opp": null
+  },
+  "11560": {
+   "p": 20.54,
+   "opp": "GB"
+  },
+  "11564": {
+   "p": 0.0,
+   "opp": null
+  },
+  "11566": {
+   "p": 17.25,
+   "opp": "MIN"
+  },
+  "11576": {
+   "p": 10.06,
+   "opp": "NE"
+  },
+  "11579": {
+   "p": 7.08,
+   "opp": "ARI"
+  },
+  "11581": {
+   "p": 0.0,
+   "opp": null
+  },
+  "11583": {
+   "p": 3.88,
+   "opp": "PIT"
+  },
+  "11584": {
+   "p": 0.0,
+   "opp": null
+  },
+  "11586": {
+   "p": 12.93,
+   "opp": "SEA"
+  },
+  "11604": {
+   "p": 15.46,
+   "opp": "TEN"
+  },
+  "11610": {
+   "p": 0.0,
+   "opp": null
+  },
+  "11620": {
+   "p": 11.69,
+   "opp": "GB"
+  },
+  "11625": {
+   "p": 7.17,
+   "opp": "NE"
+  },
+  "11628": {
+   "p": 5.31,
+   "opp": "PHI"
+  },
+  "11631": {
+   "p": 3.8,
+   "opp": "DAL"
+  },
+  "11632": {
+   "p": 13.37,
+   "opp": "DET"
+  },
+  "11635": {
+   "p": 12.33,
+   "opp": "MIA"
+  },
+  "11637": {
+   "p": 5.45,
+   "opp": "DEN"
+  },
+  "11646": {
+   "p": 9.52,
+   "opp": "PIT"
+  },
+  "1166": {
+   "p": 21.22,
+   "opp": "WAS"
+  },
+  "11729": {
+   "p": 1.96,
+   "opp": "NYG"
+  },
+  "11834": {
+   "p": 6.84,
+   "opp": "ARI"
+  },
+  "12469": {
+   "p": 5.9,
+   "opp": "BAL"
+  },
+  "12472": {
+   "p": 5.57,
+   "opp": "BAL"
+  },
+  "12474": {
+   "p": 8.29,
+   "opp": "PHI"
+  },
+  "12481": {
+   "p": 10.0,
+   "opp": "DET"
+  },
+  "12483": {
+   "p": 5.53,
+   "opp": "TEN"
+  },
+  "12489": {
+   "p": 8.62,
+   "opp": "BUF"
+  },
+  "12490": {
+   "p": 15.1,
+   "opp": "DAL"
+  },
+  "12492": {
+   "p": 11.95,
+   "opp": "BUF"
+  },
+  "12495": {
+   "p": 8.18,
+   "opp": "LAC"
+  },
+  "12501": {
+   "p": 15.18,
+   "opp": "CHI"
+  },
+  "12506": {
+   "p": 10.17,
+   "opp": "BAL"
+  },
+  "12507": {
+   "p": 12.11,
+   "opp": "MIA"
+  },
+  "12508": {
+   "p": 0.0,
+   "opp": null
+  },
+  "12512": {
+   "p": 4.94,
+   "opp": "BAL"
+  },
+  "12514": {
+   "p": 7.7,
+   "opp": "ATL"
+  },
+  "12517": {
+   "p": 8.03,
+   "opp": "GB"
+  },
+  "12519": {
+   "p": 11.51,
+   "opp": "GB"
+  },
+  "12522": {
+   "p": 20.75,
+   "opp": "LV"
+  },
+  "12524": {
+   "p": 17.97,
+   "opp": "BAL"
+  },
+  "12526": {
+   "p": 12.44,
+   "opp": "PIT"
+  },
+  "12527": {
+   "p": 14.67,
+   "opp": "TEN"
+  },
+  "12533": {
+   "p": 8.03,
+   "opp": "MIN"
+  },
+  "12534": {
+   "p": 7.67,
+   "opp": "GB"
+  },
+  "12545": {
+   "p": 0.0,
+   "opp": null
+  },
+  "12718": {
+   "p": 4.54,
+   "opp": "SEA"
+  },
+  "12787": {
+   "p": 5.5,
+   "opp": "ATL"
+  },
+  "13269": {
+   "p": 21.31,
+   "opp": "TEN"
+  },
+  "13274": {
+   "p": 5.19,
+   "opp": "CAR"
+  },
+  "13276": {
+   "p": 7.54,
+   "opp": "NE"
+  },
+  "13279": {
+   "p": 12.18,
+   "opp": "LV"
+  },
+  "13281": {
+   "p": 6.99,
+   "opp": "ARI"
+  },
+  "13285": {
+   "p": 7.06,
+   "opp": "DET"
+  },
+  "13286": {
+   "p": 0.0,
+   "opp": null
+  },
+  "13287": {
+   "p": 6.76,
+   "opp": "NO"
+  },
+  "13294": {
+   "p": 5.3,
+   "opp": "HOU"
+  },
+  "13296": {
+   "p": 10.03,
+   "opp": "LAC"
+  },
+  "13298": {
+   "p": 10.67,
+   "opp": "BAL"
+  },
+  "13305": {
+   "p": 6.78,
+   "opp": "TEN"
+  },
+  "13317": {
+   "p": 6.54,
+   "opp": "ATL"
+  },
+  "13337": {
+   "p": 5.18,
+   "opp": "SF"
+  },
+  "13345": {
+   "p": 13.06,
+   "opp": "BUF"
+  },
+  "13346": {
+   "p": 9.31,
+   "opp": "BAL"
+  },
+  "13394": {
+   "p": 5.23,
+   "opp": "DAL"
+  },
+  "13414": {
+   "p": 3.77,
+   "opp": "KC"
+  },
+  "13417": {
+   "p": 0.0,
+   "opp": "KC"
+  },
+  "13670": {
+   "p": 9.55,
+   "opp": "NO"
+  },
+  "1466": {
+   "p": 9.82,
+   "opp": "SF"
+  },
+  "1479": {
+   "p": 7.43,
+   "opp": "KC"
+  },
+  "2133": {
+   "p": 11.91,
+   "opp": "SEA"
+  },
+  "2216": {
+   "p": 12.14,
+   "opp": "KC"
+  },
+  "2449": {
+   "p": 9.09,
+   "opp": "MIN"
+  },
+  "3163": {
+   "p": 21.1,
+   "opp": "NYG"
+  },
+  "3198": {
+   "p": 13.22,
+   "opp": "CLE"
+  },
+  "3271": {
+   "p": 3.96,
+   "opp": "SEA"
+  },
+  "3294": {
+   "p": 22.35,
+   "opp": "JAX"
+  },
+  "3634": {
+   "p": 4.51,
+   "opp": "GB"
+  },
+  "4034": {
+   "p": 16.82,
+   "opp": "KC"
+  },
+  "4035": {
+   "p": 2.98,
+   "opp": "ARI"
+  },
+  "4046": {
+   "p": 19.65,
+   "opp": "SF"
+  },
+  "4137": {
+   "p": 0.0,
+   "opp": null
+  },
+  "4147": {
+   "p": 9.59,
+   "opp": "IND"
+  },
+  "4199": {
+   "p": 9.72,
+   "opp": "WAS"
+  },
+  "421": {
+   "p": 12.54,
+   "opp": "SEA"
+  },
+  "4217": {
+   "p": 11.05,
+   "opp": "KC"
+  },
+  "4663": {
+   "p": 4.2,
+   "opp": "MIN"
+  },
+  "4866": {
+   "p": 7.86,
+   "opp": "HOU"
+  },
+  "4881": {
+   "p": 0.0,
+   "opp": null
+  },
+  "4892": {
+   "p": 17.2,
+   "opp": "ATL"
+  },
+  "4983": {
+   "p": 11.82,
+   "opp": "DEN"
+  },
+  "4984": {
+   "p": 25.41,
+   "opp": "DEN"
+  },
+  "5045": {
+   "p": 3.38,
+   "opp": "BUF"
+  },
+  "5844": {
+   "p": 9.5,
+   "opp": "WAS"
+  },
+  "5846": {
+   "p": 7.28,
+   "opp": "CAR"
+  },
+  "5850": {
+   "p": 13.93,
+   "opp": "CHI"
+  },
+  "5859": {
+   "p": 0.0,
+   "opp": null
+  },
+  "5872": {
+   "p": 6.39,
+   "opp": "KC"
+  },
+  "5892": {
+   "p": 0.0,
+   "opp": null
+  },
+  "5947": {
+   "p": 7.69,
+   "opp": "DAL"
+  },
+  "5967": {
+   "p": 16.63,
+   "opp": "LV"
+  },
+  "5995": {
+   "p": 8.85,
+   "opp": "CLE"
+  },
+  "6770": {
+   "p": 27.78,
+   "opp": "IND"
+  },
+  "6786": {
+   "p": 16.7,
+   "opp": "JAX"
+  },
+  "6790": {
+   "p": 12.01,
+   "opp": "GB"
+  },
+  "6794": {
+   "p": 14.9,
+   "opp": "WAS"
+  },
+  "6801": {
+   "p": 14.71,
+   "opp": "IND"
+  },
+  "6803": {
+   "p": 0.0,
+   "opp": null
+  },
+  "6804": {
+   "p": 21.44,
+   "opp": "CHI"
+  },
+  "6806": {
+   "p": 5.57,
+   "opp": "DAL"
+  },
+  "6813": {
+   "p": 15.18,
+   "opp": "CIN"
+  },
+  "7021": {
+   "p": 9.97,
+   "opp": "CAR"
+  },
+  "7523": {
+   "p": 24.23,
+   "opp": "DAL"
+  },
+  "7525": {
+   "p": 11.3,
+   "opp": "HOU"
+  },
+  "7526": {
+   "p": 8.13,
+   "opp": "BUF"
+  },
+  "7543": {
+   "p": 11.5,
+   "opp": "ARI"
+  },
+  "7547": {
+   "p": 15.33,
+   "opp": "NYG"
+  },
+  "7564": {
+   "p": 16.29,
+   "opp": "IND"
+  },
+  "7567": {
+   "p": 0.0,
+   "opp": null
+  },
+  "7569": {
+   "p": 11.35,
+   "opp": "PHI"
+  },
+  "7588": {
+   "p": 13.8,
+   "opp": "JAX"
+  },
+  "7594": {
+   "p": 17.15,
+   "opp": "PIT"
+  },
+  "7611": {
+   "p": 13.47,
+   "opp": "NYJ"
+  },
+  "8112": {
+   "p": 12.05,
+   "opp": "TB"
+  },
+  "8121": {
+   "p": 7.26,
+   "opp": "NYJ"
+  },
+  "8130": {
+   "p": 13.04,
+   "opp": "NO"
+  },
+  "8131": {
+   "p": 11.76,
+   "opp": "DET"
+  },
+  "8132": {
+   "p": 8.9,
+   "opp": "NO"
+  },
+  "8134": {
+   "p": 9.44,
+   "opp": "DEN"
+  },
+  "8137": {
+   "p": 12.33,
+   "opp": "JAX"
+  },
+  "8138": {
+   "p": 15.73,
+   "opp": "DEN"
+  },
+  "8144": {
+   "p": 12.36,
+   "opp": "ARI"
+  },
+  "8146": {
+   "p": 11.62,
+   "opp": "NE"
+  },
+  "8148": {
+   "p": 12.4,
+   "opp": "NYG"
+  },
+  "8150": {
+   "p": 7.87,
+   "opp": "SEA"
+  },
+  "8151": {
+   "p": 17.06,
+   "opp": "SF"
+  },
+  "8155": {
+   "p": 9.97,
+   "opp": "NE"
+  },
+  "8167": {
+   "p": 14.52,
+   "opp": "CHI"
+  },
+  "8183": {
+   "p": 22.14,
+   "opp": "KC"
+  },
+  "8205": {
+   "p": 1.41,
+   "opp": "NYG"
+  },
+  "8228": {
+   "p": 11.87,
+   "opp": "CAR"
+  },
+  "8408": {
+   "p": 8.4,
+   "opp": "WAS"
+  },
+  "9221": {
+   "p": 24.65,
+   "opp": "NYG"
+  },
+  "9224": {
+   "p": 12.29,
+   "opp": "IND"
+  },
+  "9228": {
+   "p": 18.93,
+   "opp": "PIT"
+  },
+  "9229": {
+   "p": 18.68,
+   "opp": "CIN"
+  },
+  "9487": {
+   "p": 14.89,
+   "opp": "DAL"
+  },
+  "9488": {
+   "p": 19.77,
+   "opp": "LAR"
+  },
+  "9500": {
+   "p": 8.1,
+   "opp": "SF"
+  },
+  "9502": {
+   "p": 4.89,
+   "opp": "PHI"
+  },
+  "9506": {
+   "p": 16.37,
+   "opp": "ATL"
+  },
+  "9509": {
+   "p": 14.7,
+   "opp": "TB"
+  },
+  "9753": {
+   "p": 10.7,
+   "opp": "LAR"
+  },
+  "9756": {
+   "p": 8.26,
+   "opp": "WAS"
+  },
+  "9758": {
+   "p": 19.81,
+   "opp": "PHI"
+  },
+  "9997": {
+   "p": 13.06,
+   "opp": "CLE"
+  },
+  "BAL": {
+   "p": 8.06,
+   "opp": "CLE"
+  },
+  "CHI": {
+   "p": 7.67,
+   "opp": "GB"
+  },
+  "CLE": {
+   "p": 7.55,
+   "opp": "BAL"
+  },
+  "DEN": {
+   "p": 6.06,
+   "opp": "BUF"
+  },
+  "DET": {
+   "p": 7.41,
+   "opp": "NYG"
+  },
+  "HOU": {
+   "p": 9.2,
+   "opp": "PHI"
+  },
+  "KC": {
+   "p": 6.24,
+   "opp": "SF"
+  },
+  "LAR": {
+   "p": 6.22,
+   "opp": "SEA"
+  },
+  "MIN": {
+   "p": 9.42,
+   "opp": "WAS"
+  },
+  "NYG": {
+   "p": 4.13,
+   "opp": "DET"
+  },
+  "NYJ": {
+   "p": 8.79,
+   "opp": "NE"
+  },
+  "PIT": {
+   "p": 7.38,
+   "opp": "CAR"
+  },
+  "SEA": {
+   "p": 8.3,
+   "opp": "LAR"
+  },
+  "SF": {
+   "p": 6.7,
+   "opp": "KC"
+  },
+  "TB": {
+   "p": 8.2,
+   "opp": "ATL"
+  },
+  "WAS": {
+   "p": 6.07,
+   "opp": "MIN"
+  }
+ }
+}

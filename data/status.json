@@ -3,20 +3,20 @@
   "build": {
    "task": "build",
    "ok": true,
-   "summary": "index.html + reports/2026/week11.html; lineup changes 3, claims 8, signals 16, accuracy weeks 10",
-   "started_utc": "2026-12-22T18:26:05Z",
-   "finished_utc": "2026-12-22T18:26:07Z",
+   "summary": "index.html + reports/2026/week16.html; lineup changes 1, claims 8, signals 16, accuracy weeks 15",
+   "started_utc": "2026-12-23T17:44:24Z",
+   "finished_utc": "2026-12-23T17:44:26Z",
    "error": null
   },
   "pull": {
    "task": "pull",
    "ok": true,
-   "summary": "completed wk 10, upcoming wk 11, waiver pool 685, matchup weeks 18, scored files 1, record check: median game ON: each team plays its opponent and the league median every week",
-   "started_utc": "2026-11-19T00:00:54Z",
-   "finished_utc": "2026-11-19T00:01:02Z",
+   "summary": "completed wk 15, upcoming wk 16, waiver pool 697, matchup weeks 18, scored files 5, record check: median game ON: each team plays its opponent and the league median every week",
+   "started_utc": "2026-12-23T17:44:11Z",
+   "finished_utc": "2026-12-23T17:44:22Z",
    "error": null,
-   "completed_week": 10,
-   "upcoming_week": 11
+   "completed_week": 15,
+   "upcoming_week": 16
   },
   "injuries": {
    "task": "injuries",
@@ -47,37 +47,13 @@
   "usage": {
    "task": "usage",
    "ok": true,
-   "summary": "10 weeks of 2026 usage, 581 players with a stat row, 740 Sleeper ids mapped (164 from Sleeper, 463 from the rankings file, 113 by name), 682,594 bytes",
-   "started_utc": "2026-11-19T00:01:03Z",
-   "finished_utc": "2026-11-19T00:01:05Z",
+   "summary": "15 weeks of 2026 usage, 618 players with a stat row, 749 Sleeper ids mapped (163 from Sleeper, 463 from the rankings file, 123 by name), 807,246 bytes",
+   "started_utc": "2026-12-23T17:44:22Z",
+   "finished_utc": "2026-12-23T17:44:24Z",
    "error": null
   }
  },
  "runs": [
-  {
-   "task": "auto-skip",
-   "ok": true,
-   "summary": "skipped at 2026-12-04T22:10:08-06:00",
-   "started_utc": "2026-12-05T04:10:08Z",
-   "finished_utc": "2026-12-05T04:10:08Z",
-   "error": null
-  },
-  {
-   "task": "build",
-   "ok": true,
-   "summary": "index.html + reports/2026/week11.html; lineup changes 1, claims 8, signals 16, accuracy weeks 10",
-   "started_utc": "2026-12-05T04:10:09Z",
-   "finished_utc": "2026-12-05T04:10:10Z",
-   "error": null
-  },
-  {
-   "task": "auto-skip",
-   "ok": true,
-   "summary": "skipped at 2026-12-04T23:46:14-06:00",
-   "started_utc": "2026-12-05T05:46:14Z",
-   "finished_utc": "2026-12-05T05:46:14Z",
-   "error": null
-  },
   {
    "task": "build",
    "ok": true,
@@ -1667,14 +1643,40 @@
    "started_utc": "2026-12-22T18:26:05Z",
    "finished_utc": "2026-12-22T18:26:07Z",
    "error": null
+  },
+  {
+   "task": "pull",
+   "ok": true,
+   "summary": "completed wk 15, upcoming wk 16, waiver pool 697, matchup weeks 18, scored files 5, record check: median game ON: each team plays its opponent and the league median every week",
+   "started_utc": "2026-12-23T17:44:11Z",
+   "finished_utc": "2026-12-23T17:44:22Z",
+   "error": null,
+   "completed_week": 15,
+   "upcoming_week": 16
+  },
+  {
+   "task": "usage",
+   "ok": true,
+   "summary": "15 weeks of 2026 usage, 618 players with a stat row, 749 Sleeper ids mapped (163 from Sleeper, 463 from the rankings file, 123 by name), 807,246 bytes",
+   "started_utc": "2026-12-23T17:44:22Z",
+   "finished_utc": "2026-12-23T17:44:24Z",
+   "error": null
+  },
+  {
+   "task": "build",
+   "ok": true,
+   "summary": "index.html + reports/2026/week16.html; lineup changes 1, claims 8, signals 16, accuracy weeks 15",
+   "started_utc": "2026-12-23T17:44:24Z",
+   "finished_utc": "2026-12-23T17:44:26Z",
+   "error": null
   }
  ],
  "last_run": {
   "task": "build",
   "ok": true,
-  "summary": "index.html + reports/2026/week11.html; lineup changes 3, claims 8, signals 16, accuracy weeks 10",
-  "started_utc": "2026-12-22T18:26:05Z",
-  "finished_utc": "2026-12-22T18:26:07Z",
+  "summary": "index.html + reports/2026/week16.html; lineup changes 1, claims 8, signals 16, accuracy weeks 15",
+  "started_utc": "2026-12-23T17:44:24Z",
+  "finished_utc": "2026-12-23T17:44:26Z",
   "error": null
  }
 }

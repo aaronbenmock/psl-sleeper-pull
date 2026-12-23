@@ -1,96 +1,84 @@
 {
- "week": 11,
+ "week": 16,
  "available": true,
  "median_game": true,
- "opponent": "Be Safe, Get Jaxcinated",
- "manager": "jnally8",
- "roster_id": 3,
- "my_total": 77.3,
- "opp_set_total": 59.9,
- "opp_best_total": 86.8,
- "verdict": "favored",
- "margin": 17.4,
- "verdict_vs_best": "underdog",
- "opp_injured": [
-  {
-   "name": "Blake Corum",
-   "pos": "RB",
-   "status": null,
-   "expected": 0.0,
-   "body": null
-  }
- ],
- "opp_byes": [
-  "Jordan Love",
-  "Jaxon Smith-Njigba"
- ],
+ "opponent": "Amateur Hour",
+ "manager": "cjgordon819",
+ "roster_id": 2,
+ "my_total": 88.9,
+ "opp_set_total": 92.9,
+ "opp_best_total": 92.9,
+ "verdict": "toss-up",
+ "margin": -4.0,
+ "verdict_vs_best": "toss-up",
+ "opp_injured": [],
+ "opp_byes": [],
  "opp_starters": [
   {
-   "name": "Jordan Love",
+   "name": "Cam Ward",
    "pos": "QB",
-   "expected": 0.0,
+   "expected": 19.75,
    "injury_status": null,
    "baseline_only": false
   },
   {
-   "name": "Blake Corum",
+   "name": "Jonah Coleman",
    "pos": "RB",
-   "expected": 0.0,
+   "expected": 11.84,
    "injury_status": null,
    "baseline_only": false
   },
   {
-   "name": "Aaron Jones Sr.",
+   "name": "Sean Tucker",
    "pos": "RB",
-   "expected": 8.27,
+   "expected": 12.67,
    "injury_status": null,
    "baseline_only": false
   },
   {
-   "name": "Zay Flowers",
+   "name": "Rome Odunze",
    "pos": "WR",
-   "expected": 12.41,
+   "expected": 11.3,
    "injury_status": null,
    "baseline_only": false
   },
   {
-   "name": "Chris Olave",
+   "name": "Tetairoa McMillan",
    "pos": "WR",
-   "expected": 12.71,
+   "expected": 12.75,
    "injury_status": null,
    "baseline_only": false
   },
   {
-   "name": "Jaxon Smith-Njigba",
-   "pos": "WR",
-   "expected": 0.0,
-   "injury_status": null,
-   "baseline_only": false
-  },
-  {
-   "name": "Christian McCaffrey",
+   "name": "Travis Etienne Jr.",
    "pos": "RB",
-   "expected": 18.72,
+   "expected": 10.06,
    "injury_status": null,
    "baseline_only": false
   },
   {
-   "name": "SF DEF",
+   "name": "T.J. Hockenson",
+   "pos": "TE",
+   "expected": 9.2,
+   "injury_status": null,
+   "baseline_only": false
+  },
+  {
+   "name": "NYG DEF",
    "pos": "DEF",
-   "expected": 7.76,
+   "expected": 5.37,
    "injury_status": null,
    "baseline_only": false
   }
  ],
- "median_total": 78.9,
- "median_verdict": "toss-up",
- "median_margin": -1.6,
+ "median_total": 95.3,
+ "median_verdict": "underdog",
+ "median_margin": -6.4,
  "source": {
-  "kind": "pre-kickoff snapshot",
-  "taken_at_utc": "2026-11-19T00:01:03Z",
-  "label": "wed_pm"
+  "kind": "latest.json",
+  "taken_at_utc": "2026-12-23T17:44:22+00:00"
  },
  "opp_baseline_only": 0,
- "why": "Your recommended lineup projects 77.3; Be Safe, Get Jaxcinated's set lineup 59.9 (best possible from their roster 86.8). Margin +17.4: favored.",
+ "why": "Your recommended lineup projects 88.9; Amateur Hour's set lineup 92.9 (best possible from their roster 92.9). Margin -4.0: toss-up, with a 5-point band called a toss-up.",
  "note": "Both sides use the engine blend (0.65 x Sleeper + 0.35 x baseline, injury multipliers), so the totals are comparable. Inside +/-5 points the game is called a toss-up [Guessing]. Your own lineup still follows max expected points; the matchup does not change who you start."
 }

@@ -1,0 +1,318 @@
+{
+ "week": 16,
+ "first_recorded_utc": "2026-12-23T17:44:24Z",
+ "source": "live build",
+ "updated_utc": "2026-12-23T17:44:24Z",
+ "start_sit": [
+  {
+   "type": "start_sit",
+   "kind": "change",
+   "player_id": "12474",
+   "name": "Woody Marks",
+   "alt_id": "11579",
+   "alt_name": "Audric Estime",
+   "expected": 8.18,
+   "alt_expected": 6.66,
+   "started": false
+  },
+  {
+   "type": "start_sit",
+   "kind": "close_call",
+   "player_id": "5947",
+   "name": "Jakobi Meyers",
+   "alt_id": "5846",
+   "alt_name": "DK Metcalf",
+   "expected": 8.03,
+   "alt_expected": 7.76,
+   "started": false
+  },
+  {
+   "type": "start_sit",
+   "kind": "close_call",
+   "player_id": "5947",
+   "name": "Jakobi Meyers",
+   "alt_id": "5872",
+   "alt_name": "Deebo Samuel Sr.",
+   "expected": 8.03,
+   "alt_expected": 7.71,
+   "started": false
+  },
+  {
+   "type": "start_sit",
+   "kind": "close_call",
+   "player_id": "5947",
+   "name": "Jakobi Meyers",
+   "alt_id": "13285",
+   "alt_name": "Malachi Fields",
+   "expected": 8.03,
+   "alt_expected": 6.65,
+   "started": false
+  },
+  {
+   "type": "start_sit",
+   "kind": "close_call",
+   "player_id": "12534",
+   "name": "Kyle Monangai",
+   "alt_id": "5846",
+   "alt_name": "DK Metcalf",
+   "expected": 8.85,
+   "alt_expected": 7.76,
+   "started": false
+  },
+  {
+   "type": "start_sit",
+   "kind": "close_call",
+   "player_id": "12534",
+   "name": "Kyle Monangai",
+   "alt_id": "5872",
+   "alt_name": "Deebo Samuel Sr.",
+   "expected": 8.85,
+   "alt_expected": 7.71,
+   "started": false
+  },
+  {
+   "type": "start_sit",
+   "kind": "close_call",
+   "player_id": "12474",
+   "name": "Woody Marks",
+   "alt_id": "5846",
+   "alt_name": "DK Metcalf",
+   "expected": 8.18,
+   "alt_expected": 7.76,
+   "started": false
+  },
+  {
+   "type": "start_sit",
+   "kind": "close_call",
+   "player_id": "12474",
+   "name": "Woody Marks",
+   "alt_id": "5872",
+   "alt_name": "Deebo Samuel Sr.",
+   "expected": 8.18,
+   "alt_expected": 7.71,
+   "started": false
+  }
+ ],
+ "lineup": [
+  {
+   "slot": "QB",
+   "player_id": "4984",
+   "name": "Josh Allen",
+   "expected": 25.63,
+   "started": false,
+   "frozen": false
+  },
+  {
+   "slot": "RB",
+   "player_id": "9753",
+   "name": "Zach Charbonnet",
+   "expected": 9.37,
+   "started": false,
+   "frozen": false
+  },
+  {
+   "slot": "RB",
+   "player_id": "7021",
+   "name": "Rico Dowdle",
+   "expected": 8.88,
+   "started": false,
+   "frozen": false
+  },
+  {
+   "slot": "WR",
+   "player_id": "11635",
+   "name": "Ladd McConkey",
+   "expected": 10.83,
+   "started": false,
+   "frozen": false
+  },
+  {
+   "slot": "WR",
+   "player_id": "5947",
+   "name": "Jakobi Meyers",
+   "expected": 8.03,
+   "started": false,
+   "frozen": false
+  },
+  {
+   "slot": "FLEX",
+   "player_id": "12534",
+   "name": "Kyle Monangai",
+   "expected": 8.85,
+   "started": false,
+   "frozen": false
+  },
+  {
+   "slot": "FLEX",
+   "player_id": "12474",
+   "name": "Woody Marks",
+   "expected": 8.18,
+   "started": false,
+   "frozen": false
+  },
+  {
+   "slot": "DEF",
+   "player_id": "SEA",
+   "name": "SEA DEF",
+   "expected": 9.13,
+   "started": false,
+   "frozen": false
+  }
+ ],
+ "claims_freeze_utc": "2026-12-24T08:00:00Z",
+ "claims": [
+  {
+   "type": "claim",
+   "player_id": "4943",
+   "name": "Sam Darnold",
+   "pos": "QB",
+   "bid": 11,
+   "league_bid": 16,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "claim",
+   "player_id": "11563",
+   "name": "Bo Nix",
+   "pos": "QB",
+   "bid": 11,
+   "league_bid": 15,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "claim",
+   "player_id": "1373",
+   "name": "Geno Smith",
+   "pos": "QB",
+   "bid": 10,
+   "league_bid": 14,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "claim",
+   "player_id": "3257",
+   "name": "Jacoby Brissett",
+   "pos": "QB",
+   "bid": 10,
+   "league_bid": 14,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "claim",
+   "player_id": "6797",
+   "name": "Justin Herbert",
+   "pos": "QB",
+   "bid": 10,
+   "league_bid": 14,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "claim",
+   "player_id": "11565",
+   "name": "J.J. McCarthy",
+   "pos": "QB",
+   "bid": 7,
+   "league_bid": 10,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "claim",
+   "player_id": "8161",
+   "name": "Malik Willis",
+   "pos": "QB",
+   "bid": 7,
+   "league_bid": 9,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "claim",
+   "player_id": "13272",
+   "name": "Carson Beck",
+   "pos": "QB",
+   "bid": 6,
+   "league_bid": 9,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "speculative",
+   "player_id": "11643",
+   "name": "Jaylen Wright",
+   "pos": "RB",
+   "bid": 1,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "speculative",
+   "player_id": "12520",
+   "name": "Xavier Restrepo",
+   "pos": "WR",
+   "bid": 1,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "speculative",
+   "player_id": "13405",
+   "name": "Kaytron Allen",
+   "pos": "RB",
+   "bid": 2,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "speculative",
+   "player_id": "13297",
+   "name": "Reggie Virgil",
+   "pos": "WR",
+   "bid": 2,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "speculative",
+   "player_id": "12509",
+   "name": "Tre' Harris",
+   "pos": "WR",
+   "bid": 1,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "speculative",
+   "player_id": "8154",
+   "name": "Brian Robinson Jr.",
+   "pos": "RB",
+   "bid": 2,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "speculative",
+   "player_id": "4039",
+   "name": "Cooper Kupp",
+   "pos": "WR",
+   "bid": 2,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  },
+  {
+   "type": "speculative",
+   "player_id": "8136",
+   "name": "Rachaad White",
+   "pos": "RB",
+   "bid": 1,
+   "alt_id": "5045",
+   "alt_name": "Courtland Sutton"
+  }
+ ],
+ "claims_rec_utc": "2026-12-23T17:44:24Z"
+}

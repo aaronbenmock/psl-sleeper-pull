@@ -1,5 +1,5 @@
 {
- "week_next": 11,
+ "week_next": 16,
  "weeks_completed": [
   1,
   2,
@@ -10,11 +10,134 @@
   7,
   8,
   9,
-  10
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
  ],
  "median_game": true,
- "league_avg": 104.1,
+ "league_avg": 104.03,
  "teams": [
+  {
+   "roster_id": 3,
+   "team": "Be Safe, Get Jaxcinated",
+   "manager": "jnally8",
+   "is_mine": false,
+   "wins": 20,
+   "losses": 8,
+   "ties": 0,
+   "h2h": "10-5",
+   "median": "12-3",
+   "allplay": "126-39",
+   "allplay_pct": 0.764,
+   "scores": [
+    151.06,
+    138.4,
+    144.0,
+    106.18,
+    115.1,
+    113.58,
+    118.08,
+    95.9,
+    103.18,
+    142.22,
+    114.5,
+    133.12,
+    92.96,
+    159.98,
+    146.7
+   ],
+   "avg": 125.0,
+   "last": 146.7,
+   "pf": 1874.96,
+   "proj_totals": [
+    110.58,
+    114.87,
+    124.35,
+    123.91,
+    118.21,
+    112.3,
+    118.42,
+    122.32,
+    114.77,
+    119.31,
+    107.39,
+    117.09,
+    123.41,
+    113.12,
+    131.14
+   ],
+   "vs_proj": 103.77,
+   "bench_left": [
+    0.7,
+    4.9,
+    13.12,
+    3.5,
+    10.2,
+    5.4,
+    19.4,
+    9.5,
+    12.1,
+    21.7,
+    4.0,
+    26.9,
+    13.2,
+    5.7,
+    6.0
+   ],
+   "efficiency": 0.92,
+   "injured_starters": [],
+   "byes_next": [],
+   "proj_next": 120.66,
+   "future_opps": [
+    1,
+    1,
+    1
+   ],
+   "faab_used": 152,
+   "starters_now": [
+    {
+     "name": "Jordan Love",
+     "pos": "QB"
+    },
+    {
+     "name": "Blake Corum",
+     "pos": "RB"
+    },
+    {
+     "name": "Christian McCaffrey",
+     "pos": "RB"
+    },
+    {
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR"
+    },
+    {
+     "name": "Chris Olave",
+     "pos": "WR"
+    },
+    {
+     "name": "Trey McBride",
+     "pos": "TE"
+    },
+    {
+     "name": "Bhayshul Tuten",
+     "pos": "RB"
+    },
+    {
+     "name": "HOU DEF",
+     "pos": "DEF"
+    }
+   ],
+   "trend": -0.0,
+   "trend_label": "flat",
+   "sos_remaining": 111.83,
+   "power": 123.3,
+   "power_rank": 1,
+   "pf_rank": 1
+  },
   {
    "roster_id": 12,
    "team": "Baker\u2019s Dozen",
@@ -23,10 +146,10 @@
    "wins": 20,
    "losses": 8,
    "ties": 0,
-   "h2h": "7-3",
-   "median": "8-2",
-   "allplay": "76-34",
-   "allplay_pct": 0.691,
+   "h2h": "9-6",
+   "median": "12-3",
+   "allplay": "111-54",
+   "allplay_pct": 0.673,
    "scores": [
     128.5,
     133.16,
@@ -37,11 +160,16 @@
     142.42,
     151.2,
     138.75,
-    117.22
+    117.22,
+    113.5,
+    119.34,
+    116.62,
+    96.74,
+    132.54
    ],
-   "avg": 121.16,
-   "last": 117.22,
-   "pf": 1211.55,
+   "avg": 119.35,
+   "last": 132.54,
+   "pf": 1790.29,
    "proj_totals": [
     105.33,
     102.62,
@@ -52,9 +180,14 @@
     115.62,
     116.92,
     112.18,
-    94.6
+    94.6,
+    106.64,
+    110.7,
+    115.73,
+    123.95,
+    123.29
    ],
-   "vs_proj": 146.76,
+   "vs_proj": 145.19,
    "bench_left": [
     14.54,
     5.1,
@@ -65,25 +198,30 @@
     16.96,
     0.0,
     0.0,
-    33.3
+    33.3,
+    6.3,
+    4.2,
+    1.42,
+    11.1,
+    17.9
    ],
    "efficiency": 0.92,
-   "injured_starters": [],
-   "byes_next": [
-    "Matthew Golden"
+   "injured_starters": [
+    {
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "status": "Questionable",
+     "body": "Ribs"
+    }
    ],
-   "proj_next": 107.95,
+   "byes_next": [],
+   "proj_next": 120.22,
    "future_opps": [
-    2,
-    11,
-    5,
-    9,
     6,
-    7,
-    4,
-    8
+    1,
+    1
    ],
-   "faab_used": 51,
+   "faab_used": 54,
    "starters_now": [
     {
      "name": "Dak Prescott",
@@ -94,7 +232,7 @@
      "pos": "RB"
     },
     {
-     "name": "Bucky Irving",
+     "name": "Tony Pollard",
      "pos": "RB"
     },
     {
@@ -106,24 +244,24 @@
      "pos": "WR"
     },
     {
-     "name": "Tony Pollard",
-     "pos": "RB"
+     "name": "Harold Fannin Jr.",
+     "pos": "TE"
     },
     {
      "name": "Tee Higgins",
      "pos": "WR"
     },
     {
-     "name": "LV DEF",
+     "name": "NYJ DEF",
      "pos": "DEF"
     }
    ],
-   "trend": 1.4,
+   "trend": -0.0,
    "trend_label": "flat",
-   "sos_remaining": 98.5,
-   "power": 115.9,
-   "power_rank": 1,
-   "pf_rank": 2
+   "sos_remaining": 108.82,
+   "power": 119.7,
+   "power_rank": 2,
+   "pf_rank": 3
   },
   {
    "roster_id": 7,
@@ -133,10 +271,10 @@
    "wins": 17,
    "losses": 11,
    "ties": 0,
-   "h2h": "6-4",
-   "median": "7-3",
-   "allplay": "72-38",
-   "allplay_pct": 0.655,
+   "h2h": "9-6",
+   "median": "10-5",
+   "allplay": "101-64",
+   "allplay_pct": 0.612,
    "scores": [
     107.96,
     82.0,
@@ -147,11 +285,16 @@
     125.66,
     151.98,
     136.64,
-    96.11
+    96.11,
+    117.7,
+    134.84,
+    75.34,
+    90.98,
+    128.28
    ],
-   "avg": 120.1,
-   "last": 96.11,
-   "pf": 1200.99,
+   "avg": 116.54,
+   "last": 128.28,
+   "pf": 1748.13,
    "proj_totals": [
     111.34,
     95.73,
@@ -162,9 +305,14 @@
     112.35,
     123.02,
     125.86,
-    96.09
+    96.09,
+    117.17,
+    114.51,
+    111.6,
+    102.14,
+    115.94
    ],
-   "vs_proj": 92.0,
+   "vs_proj": 77.78,
    "bench_left": [
     8.5,
     32.38,
@@ -175,31 +323,46 @@
     31.22,
     3.0,
     14.44,
-    0.0
+    0.0,
+    3.4,
+    14.2,
+    9.8,
+    8.2,
+    11.3
    ],
    "efficiency": 0.91,
    "injured_starters": [
     {
-     "name": "Mike Evans",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "status": "Questionable",
+     "body": "Undisclosed"
+    },
+    {
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "status": "Out",
+     "body": "Knee"
+    },
+    {
+     "name": "CeeDee Lamb",
      "pos": "WR",
      "status": "Questionable",
-     "body": "Achilles"
+     "body": "Ankle"
+    },
+    {
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "status": "Questionable",
+     "body": "Illness"
     }
    ],
-   "byes_next": [
-    "Rhamondre Stevenson",
-    "Josh Jacobs"
-   ],
-   "proj_next": 82.82,
+   "byes_next": [],
+   "proj_next": 120.13,
    "future_opps": [
-    10,
-    9,
-    3,
-    6,
+    11,
     1,
-    12,
-    2,
-    4
+    1
    ],
    "faab_used": 200,
    "starters_now": [
@@ -208,7 +371,7 @@
      "pos": "QB"
     },
     {
-     "name": "Ashton Jeanty",
+     "name": "D'Andre Swift",
      "pos": "RB"
     },
     {
@@ -216,7 +379,7 @@
      "pos": "RB"
     },
     {
-     "name": "Mike Evans",
+     "name": "CeeDee Lamb",
      "pos": "WR"
     },
     {
@@ -224,11 +387,11 @@
      "pos": "WR"
     },
     {
-     "name": "DJ Moore",
-     "pos": "WR"
+     "name": "Josh Jacobs",
+     "pos": "RB"
     },
     {
-     "name": "Josh Jacobs",
+     "name": "Ashton Jeanty",
      "pos": "RB"
     },
     {
@@ -236,12 +399,399 @@
      "pos": "DEF"
     }
    ],
-   "trend": 3.1,
+   "trend": -0.1,
    "trend_label": "flat",
-   "sos_remaining": 103.0,
-   "power": 105.2,
-   "power_rank": 2,
-   "pf_rank": 3
+   "sos_remaining": 114.62,
+   "power": 118.0,
+   "power_rank": 3,
+   "pf_rank": 4
+  },
+  {
+   "roster_id": 11,
+   "team": "RafiBomb",
+   "manager": "TheRafiBombb",
+   "is_mine": false,
+   "wins": 22,
+   "losses": 6,
+   "ties": 0,
+   "h2h": "11-4",
+   "median": "12-3",
+   "allplay": "114-51",
+   "allplay_pct": 0.691,
+   "scores": [
+    93.45,
+    123.88,
+    113.24,
+    127.91,
+    169.22,
+    116.23,
+    62.07,
+    111.48,
+    127.87,
+    124.25,
+    122.46,
+    145.02,
+    92.22,
+    144.84,
+    129.0
+   ],
+   "avg": 120.21,
+   "last": 129.0,
+   "pf": 1803.14,
+   "proj_totals": [
+    103.14,
+    106.09,
+    104.53,
+    115.01,
+    108.1,
+    127.9,
+    108.05,
+    117.25,
+    114.95,
+    118.04,
+    102.8,
+    111.44,
+    105.88,
+    109.75,
+    114.72
+   ],
+   "vs_proj": 135.49,
+   "bench_left": [
+    26.6,
+    10.0,
+    27.56,
+    27.55,
+    10.4,
+    10.36,
+    15.08,
+    13.18,
+    20.82,
+    29.12,
+    0.0,
+    17.94,
+    12.98,
+    12.54,
+    19.8
+   ],
+   "efficiency": 0.87,
+   "injured_starters": [
+    {
+     "name": "Christian Watson",
+     "pos": "WR",
+     "status": "Questionable",
+     "body": "Quadriceps"
+    },
+    {
+     "name": "Parker Washington",
+     "pos": "WR",
+     "status": "Out",
+     "body": "Shoulder - AC Joint"
+    }
+   ],
+   "byes_next": [],
+   "proj_next": 104.81,
+   "future_opps": [
+    7,
+    1,
+    1
+   ],
+   "faab_used": 10,
+   "starters_now": [
+    {
+     "name": "Bryce Young",
+     "pos": "QB"
+    },
+    {
+     "name": "Chuba Hubbard",
+     "pos": "RB"
+    },
+    {
+     "name": "James Cook III",
+     "pos": "RB"
+    },
+    {
+     "name": "Christian Watson",
+     "pos": "WR"
+    },
+    {
+     "name": "Emeka Egbuka",
+     "pos": "WR"
+    },
+    {
+     "name": "Parker Washington",
+     "pos": "WR"
+    },
+    {
+     "name": "Travis Kelce",
+     "pos": "TE"
+    },
+    {
+     "name": "WAS DEF",
+     "pos": "DEF"
+    }
+   ],
+   "trend": 1.0,
+   "trend_label": "flat",
+   "sos_remaining": 113.4,
+   "power": 114.0,
+   "power_rank": 4,
+   "pf_rank": 2
+  },
+  {
+   "roster_id": 1,
+   "team": "tacocats",
+   "manager": "ben_g",
+   "is_mine": false,
+   "wins": 16,
+   "losses": 12,
+   "ties": 0,
+   "h2h": "8-7",
+   "median": "10-5",
+   "allplay": "94-71",
+   "allplay_pct": 0.57,
+   "scores": [
+    95.3,
+    112.28,
+    141.58,
+    93.22,
+    101.06,
+    98.46,
+    103.62,
+    128.62,
+    105.38,
+    148.36,
+    113.85,
+    107.3,
+    96.82,
+    98.28,
+    133.38
+   ],
+   "avg": 111.83,
+   "last": 133.38,
+   "pf": 1677.51,
+   "proj_totals": [
+    98.39,
+    105.4,
+    107.37,
+    97.3,
+    100.65,
+    98.55,
+    114.64,
+    98.16,
+    111.12,
+    100.78,
+    102.46,
+    112.62,
+    109.63,
+    97.77,
+    111.73
+   ],
+   "vs_proj": 110.94,
+   "bench_left": [
+    0.3,
+    6.0,
+    12.7,
+    15.6,
+    3.6,
+    7.3,
+    1.3,
+    0.0,
+    4.0,
+    6.1,
+    34.2,
+    14.55,
+    9.6,
+    10.0,
+    14.85
+   ],
+   "efficiency": 0.93,
+   "injured_starters": [
+    {
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "status": "Out",
+     "body": "Ankle"
+    }
+   ],
+   "byes_next": [],
+   "proj_next": 109.33,
+   "future_opps": [
+    3,
+    2,
+    2
+   ],
+   "faab_used": 200,
+   "starters_now": [
+    {
+     "name": "Brock Purdy",
+     "pos": "QB"
+    },
+    {
+     "name": "Jahmyr Gibbs",
+     "pos": "RB"
+    },
+    {
+     "name": "Braelon Allen",
+     "pos": "RB"
+    },
+    {
+     "name": "Luther Burden III",
+     "pos": "WR"
+    },
+    {
+     "name": "Jameson Williams",
+     "pos": "WR"
+    },
+    {
+     "name": "Breece Hall",
+     "pos": "RB"
+    },
+    {
+     "name": "George Kittle",
+     "pos": "TE"
+    },
+    {
+     "name": "CLE DEF",
+     "pos": "DEF"
+    }
+   ],
+   "trend": 0.6,
+   "trend_label": "flat",
+   "sos_remaining": 102.26,
+   "power": 110.8,
+   "power_rank": 5,
+   "pf_rank": 5
+  },
+  {
+   "roster_id": 10,
+   "team": "Derrelick my Balls",
+   "manager": "dlamas",
+   "is_mine": false,
+   "wins": 12,
+   "losses": 16,
+   "ties": 0,
+   "h2h": "6-9",
+   "median": "6-9",
+   "allplay": "72-93",
+   "allplay_pct": 0.436,
+   "scores": [
+    106.59,
+    124.18,
+    117.54,
+    110.0,
+    102.62,
+    89.18,
+    68.62,
+    119.14,
+    89.76,
+    117.64,
+    92.46,
+    120.56,
+    63.67,
+    94.26,
+    61.11
+   ],
+   "avg": 98.49,
+   "last": 61.11,
+   "pf": 1477.33,
+   "proj_totals": [
+    96.09,
+    92.16,
+    101.35,
+    118.53,
+    104.35,
+    104.28,
+    107.36,
+    92.94,
+    100.01,
+    98.42,
+    106.37,
+    112.25,
+    96.34,
+    119.73,
+    106.86
+   ],
+   "vs_proj": -79.71,
+   "bench_left": [
+    39.22,
+    1.6,
+    38.0,
+    28.8,
+    0.0,
+    1.9,
+    21.5,
+    9.3,
+    41.03,
+    26.78,
+    3.0,
+    46.68,
+    9.98,
+    10.86,
+    21.69
+   ],
+   "efficiency": 0.84,
+   "injured_starters": [
+    {
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "status": "Questionable",
+     "body": "Hamstring"
+    },
+    {
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "status": "Questionable",
+     "body": "Knee"
+    }
+   ],
+   "byes_next": [],
+   "proj_next": 107.08,
+   "future_opps": [
+    9,
+    1,
+    1
+   ],
+   "faab_used": 200,
+   "starters_now": [
+    {
+     "name": "Patrick Mahomes",
+     "pos": "QB"
+    },
+    {
+     "name": "Bijan Robinson",
+     "pos": "RB"
+    },
+    {
+     "name": "Derrick Henry",
+     "pos": "RB"
+    },
+    {
+     "name": "Nico Collins",
+     "pos": "WR"
+    },
+    {
+     "name": "Josh Downs",
+     "pos": "WR"
+    },
+    {
+     "name": "Jonathan Taylor",
+     "pos": "RB"
+    },
+    {
+     "name": "Brock Bowers",
+     "pos": "TE"
+    },
+    {
+     "name": "MIN DEF",
+     "pos": "DEF"
+    }
+   ],
+   "trend": -2.4,
+   "trend_label": "flat",
+   "sos_remaining": 107.21,
+   "power": 101.9,
+   "power_rank": 6,
+   "pf_rank": 7
   },
   {
    "roster_id": 6,
@@ -251,10 +801,10 @@
    "wins": 17,
    "losses": 11,
    "ties": 0,
-   "h2h": "7-3",
-   "median": "6-4",
-   "allplay": "65-45",
-   "allplay_pct": 0.591,
+   "h2h": "9-6",
+   "median": "8-7",
+   "allplay": "87-78",
+   "allplay_pct": 0.527,
    "scores": [
     100.22,
     82.96,
@@ -265,11 +815,16 @@
     103.4,
     100.73,
     111.14,
-    151.02
+    151.02,
+    68.2,
+    83.64,
+    119.48,
+    100.04,
+    93.4
    ],
-   "avg": 107.7,
-   "last": 151.02,
-   "pf": 1077.03,
+   "avg": 102.79,
+   "last": 93.4,
+   "pf": 1541.79,
    "proj_totals": [
     113.68,
     109.02,
@@ -280,9 +835,14 @@
     105.38,
     109.08,
     109.11,
-    105.3
+    105.3,
+    115.44,
+    115.55,
+    104.96,
+    86.77,
+    107.0
    ],
-   "vs_proj": 22.69,
+   "vs_proj": -42.27,
    "bench_left": [
     21.9,
     23.0,
@@ -293,28 +853,45 @@
     17.9,
     12.6,
     8.0,
-    9.9
+    9.9,
+    29.72,
+    9.48,
+    19.0,
+    5.35,
+    35.18
    ],
-   "efficiency": 0.89,
-   "injured_starters": [],
-   "byes_next": [
-    "Drake London"
+   "efficiency": 0.87,
+   "injured_starters": [
+    {
+     "name": "Chase Brown",
+     "pos": "RB",
+     "status": "Questionable",
+     "body": "Ankle"
+    },
+    {
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "status": "Questionable",
+     "body": "Ankle"
+    },
+    {
+     "name": "Drake London",
+     "pos": "WR",
+     "status": "Questionable",
+     "body": "Concussion"
+    }
    ],
-   "proj_next": 96.8,
+   "byes_next": [],
+   "proj_next": 100.37,
    "future_opps": [
-    11,
-    5,
-    9,
-    7,
     12,
-    4,
-    8,
-    10
+    1,
+    1
    ],
-   "faab_used": 93,
+   "faab_used": 138,
    "starters_now": [
     {
-     "name": "Kirk Cousins",
+     "name": "Anthony Richardson Sr.",
      "pos": "QB"
     },
     {
@@ -322,7 +899,7 @@
      "pos": "RB"
     },
     {
-     "name": "Cam Skattebo",
+     "name": "Javonte Williams",
      "pos": "RB"
     },
     {
@@ -346,460 +923,262 @@
      "pos": "DEF"
     }
    ],
-   "trend": 3.8,
+   "trend": 0.0,
    "trend_label": "flat",
-   "sos_remaining": 103.55,
-   "power": 103.3,
-   "power_rank": 3,
+   "sos_remaining": 114.34,
+   "power": 101.8,
+   "power_rank": 7,
    "pf_rank": 6
   },
   {
-   "roster_id": 11,
-   "team": "RafiBomb",
-   "manager": "TheRafiBombb",
+   "roster_id": 2,
+   "team": "Amateur Hour",
+   "manager": "cjgordon819",
    "is_mine": false,
-   "wins": 22,
-   "losses": 6,
+   "wins": 9,
+   "losses": 19,
    "ties": 0,
-   "h2h": "7-3",
-   "median": "8-2",
-   "allplay": "72-38",
-   "allplay_pct": 0.655,
+   "h2h": "6-9",
+   "median": "5-10",
+   "allplay": "62-103",
+   "allplay_pct": 0.376,
    "scores": [
-    93.45,
-    123.88,
-    113.24,
-    127.91,
-    169.22,
-    116.23,
-    62.07,
-    111.48,
-    127.87,
-    124.25
+    59.72,
+    57.72,
+    37.96,
+    114.34,
+    62.01,
+    83.15,
+    84.04,
+    129.96,
+    94.56,
+    52.32,
+    109.52,
+    105.76,
+    138.5,
+    91.94,
+    141.86
    ],
-   "avg": 116.96,
-   "last": 124.25,
-   "pf": 1169.6,
+   "avg": 90.89,
+   "last": 141.86,
+   "pf": 1363.36,
    "proj_totals": [
-    103.14,
-    106.09,
-    104.53,
-    115.01,
-    108.1,
-    127.9,
-    108.05,
-    117.25,
-    114.95,
-    118.04
+    106.79,
+    94.32,
+    88.99,
+    78.27,
+    72.7,
+    90.71,
+    87.27,
+    92.05,
+    84.94,
+    85.26,
+    89.34,
+    88.35,
+    84.32,
+    89.55,
+    101.41
    ],
-   "vs_proj": 46.54,
+   "vs_proj": 29.09,
    "bench_left": [
-    26.6,
-    10.0,
-    27.56,
-    27.55,
-    10.4,
-    10.36,
-    15.08,
-    13.18,
-    20.82,
-    29.12
-   ],
-   "efficiency": 0.86,
-   "injured_starters": [],
-   "byes_next": [
-    "Christian Watson"
-   ],
-   "proj_next": 77.17,
-   "future_opps": [
-    6,
-    12,
-    4,
-    8,
-    10,
-    3,
-    1,
-    2
-   ],
-   "faab_used": 10,
-   "starters_now": [
-    {
-     "name": "Jared Goff",
-     "pos": "QB"
-    },
-    {
-     "name": "Chuba Hubbard",
-     "pos": "RB"
-    },
-    {
-     "name": "James Cook III",
-     "pos": "RB"
-    },
-    {
-     "name": "Christian Watson",
-     "pos": "WR"
-    },
-    {
-     "name": "Emeka Egbuka",
-     "pos": "WR"
-    },
-    {
-     "name": "Kyren Williams",
-     "pos": "RB"
-    },
-    {
-     "name": "Travis Kelce",
-     "pos": "TE"
-    },
-    {
-     "name": "DET DEF",
-     "pos": "DEF"
-    }
-   ],
-   "trend": 0.3,
-   "trend_label": "flat",
-   "sos_remaining": 103.74,
-   "power": 101.0,
-   "power_rank": 4,
-   "pf_rank": 4
-  },
-  {
-   "roster_id": 10,
-   "team": "Derrelick my Balls",
-   "manager": "dlamas",
-   "is_mine": false,
-   "wins": 12,
-   "losses": 16,
-   "ties": 0,
-   "h2h": "5-5",
-   "median": "5-5",
-   "allplay": "55-55",
-   "allplay_pct": 0.5,
-   "scores": [
-    106.59,
-    124.18,
-    117.54,
-    110.0,
-    102.62,
-    89.18,
-    68.62,
-    119.14,
-    89.76,
-    117.64
-   ],
-   "avg": 104.53,
-   "last": 117.64,
-   "pf": 1045.27,
-   "proj_totals": [
-    96.09,
-    92.16,
-    101.35,
-    118.53,
-    104.35,
-    104.28,
-    107.36,
-    92.94,
-    100.01,
-    98.42
-   ],
-   "vs_proj": 29.78,
-   "bench_left": [
-    39.22,
-    1.6,
-    38.0,
-    28.8,
-    0.0,
-    1.9,
-    21.5,
-    9.3,
-    41.03,
-    26.78
-   ],
-   "efficiency": 0.84,
-   "injured_starters": [],
-   "byes_next": [
-    "Bijan Robinson"
-   ],
-   "proj_next": 95.35,
-   "future_opps": [
-    7,
-    3,
-    1,
-    2,
-    11,
-    5,
-    9,
-    6
-   ],
-   "faab_used": 200,
-   "starters_now": [
-    {
-     "name": "C.J. Stroud",
-     "pos": "QB"
-    },
-    {
-     "name": "Bijan Robinson",
-     "pos": "RB"
-    },
-    {
-     "name": "Derrick Henry",
-     "pos": "RB"
-    },
-    {
-     "name": "Nico Collins",
-     "pos": "WR"
-    },
-    {
-     "name": "Garrett Wilson",
-     "pos": "WR"
-    },
-    {
-     "name": "Jonathan Taylor",
-     "pos": "RB"
-    },
-    {
-     "name": "Brock Bowers",
-     "pos": "TE"
-    },
-    {
-     "name": "MIN DEF",
-     "pos": "DEF"
-    }
-   ],
-   "trend": -1.6,
-   "trend_label": "flat",
-   "sos_remaining": 105.03,
-   "power": 100.9,
-   "power_rank": 5,
-   "pf_rank": 7
-  },
-  {
-   "roster_id": 3,
-   "team": "Be Safe, Get Jaxcinated",
-   "manager": "jnally8",
-   "is_mine": false,
-   "wins": 20,
-   "losses": 8,
-   "ties": 0,
-   "h2h": "5-5",
-   "median": "8-2",
-   "allplay": "82-28",
-   "allplay_pct": 0.745,
-   "scores": [
-    151.06,
-    138.4,
-    144.0,
-    106.18,
-    115.1,
-    113.58,
-    118.08,
-    95.9,
-    103.18,
-    142.22
-   ],
-   "avg": 122.77,
-   "last": 142.22,
-   "pf": 1227.7,
-   "proj_totals": [
-    110.58,
-    114.87,
-    124.35,
-    123.91,
-    118.21,
-    112.3,
-    118.42,
-    122.32,
-    114.77,
-    119.31
-   ],
-   "vs_proj": 48.66,
-   "bench_left": [
+    8.3,
+    11.9,
+    18.5,
+    32.72,
     0.7,
-    4.9,
-    13.12,
-    3.5,
-    10.2,
-    5.4,
-    19.4,
-    9.5,
-    12.1,
-    21.7
+    4.3,
+    1.95,
+    3.1,
+    13.8,
+    3.2,
+    14.56,
+    19.06,
+    5.7,
+    7.55,
+    11.2
    ],
-   "efficiency": 0.93,
-   "injured_starters": [],
-   "byes_next": [
-    "Jordan Love",
-    "Jaxon Smith-Njigba"
-   ],
-   "proj_next": 57.86,
-   "future_opps": [
-    8,
-    10,
-    7,
-    1,
-    2,
-    11,
-    5,
-    9
-   ],
-   "faab_used": 152,
-   "starters_now": [
-    {
-     "name": "Jordan Love",
-     "pos": "QB"
-    },
-    {
-     "name": "Blake Corum",
-     "pos": "RB"
-    },
-    {
-     "name": "Aaron Jones Sr.",
-     "pos": "RB"
-    },
-    {
-     "name": "Zay Flowers",
-     "pos": "WR"
-    },
-    {
-     "name": "Chris Olave",
-     "pos": "WR"
-    },
-    {
-     "name": "Jaxon Smith-Njigba",
-     "pos": "WR"
-    },
-    {
-     "name": "Christian McCaffrey",
-     "pos": "RB"
-    },
-    {
-     "name": "SF DEF",
-     "pos": "DEF"
-    }
-   ],
-   "trend": -3.2,
-   "trend_label": "flat",
-   "sos_remaining": 101.74,
-   "power": 96.8,
-   "power_rank": 6,
-   "pf_rank": 1
-  },
-  {
-   "roster_id": 1,
-   "team": "tacocats",
-   "manager": "ben_g",
-   "is_mine": false,
-   "wins": 16,
-   "losses": 12,
-   "ties": 0,
-   "h2h": "4-6",
-   "median": "7-3",
-   "allplay": "62-48",
-   "allplay_pct": 0.564,
-   "scores": [
-    95.3,
-    112.28,
-    141.58,
-    93.22,
-    101.06,
-    98.46,
-    103.62,
-    128.62,
-    105.38,
-    148.36
-   ],
-   "avg": 112.79,
-   "last": 148.36,
-   "pf": 1127.88,
-   "proj_totals": [
-    98.39,
-    105.4,
-    107.37,
-    97.3,
-    100.65,
-    98.55,
-    114.64,
-    98.16,
-    111.12,
-    100.78
-   ],
-   "vs_proj": 95.52,
-   "bench_left": [
-    0.3,
-    6.0,
-    12.7,
-    15.6,
-    3.6,
-    7.3,
-    1.3,
-    0.0,
-    4.0,
-    6.1
-   ],
-   "efficiency": 0.95,
+   "efficiency": 0.89,
    "injured_starters": [
     {
-     "name": "Sione Vaki",
-     "pos": "RB",
-     "status": "Out",
-     "body": "Ribs"
+     "name": "T.J. Hockenson",
+     "pos": "TE",
+     "status": "Questionable",
+     "body": "Chest"
     }
    ],
-   "byes_next": [
-    "CLE DEF"
-   ],
-   "proj_next": 66.85,
+   "byes_next": [],
+   "proj_next": 99.44,
    "future_opps": [
-    4,
     8,
-    10,
-    3,
-    7,
-    2,
-    11,
-    5
+    1,
+    1
    ],
-   "faab_used": 178,
+   "faab_used": 184,
    "starters_now": [
     {
-     "name": "Brock Purdy",
+     "name": "Cam Ward",
      "pos": "QB"
     },
     {
-     "name": "Sione Vaki",
+     "name": "Jonah Coleman",
      "pos": "RB"
     },
     {
-     "name": "Breece Hall",
+     "name": "Sean Tucker",
      "pos": "RB"
     },
     {
-     "name": "Luther Burden III",
+     "name": "Rome Odunze",
      "pos": "WR"
     },
     {
-     "name": "Jameson Williams",
+     "name": "Tetairoa McMillan",
      "pos": "WR"
     },
     {
-     "name": "Salvon Ahmed",
+     "name": "Travis Etienne Jr.",
      "pos": "RB"
     },
     {
-     "name": "George Kittle",
+     "name": "T.J. Hockenson",
      "pos": "TE"
     },
     {
-     "name": "CLE DEF",
+     "name": "NYG DEF",
      "pos": "DEF"
     }
    ],
-   "trend": 2.4,
+   "trend": 4.8,
+   "trend_label": "rising",
+   "sos_remaining": 107.08,
+   "power": 94.3,
+   "power_rank": 8,
+   "pf_rank": 10
+  },
+  {
+   "roster_id": 8,
+   "team": "ValKilmersComeback",
+   "manager": "Mockstar",
+   "is_mine": true,
+   "wins": 11,
+   "losses": 17,
+   "ties": 0,
+   "h2h": "6-9",
+   "median": "5-10",
+   "allplay": "69-96",
+   "allplay_pct": 0.418,
+   "scores": [
+    111.26,
+    138.87,
+    96.91,
+    98.12,
+    108.05,
+    99.9,
+    81.6,
+    81.06,
+    82.86,
+    98.04,
+    58.91,
+    62.24,
+    109.28,
+    139.49,
+    97.14
+   ],
+   "avg": 97.58,
+   "last": 97.14,
+   "pf": 1463.73,
+   "proj_totals": [
+    95.5,
+    101.61,
+    100.01,
+    100.98,
+    100.5,
+    98.31,
+    94.31,
+    95.46,
+    100.98,
+    104.67,
+    90.92,
+    75.89,
+    83.93,
+    98.38,
+    88.48
+   ],
+   "vs_proj": 33.8,
+   "bench_left": [
+    24.2,
+    18.3,
+    8.9,
+    30.85,
+    12.5,
+    4.4,
+    9.6,
+    15.5,
+    7.7,
+    22.55,
+    9.8,
+    2.0,
+    3.5,
+    10.85,
+    16.6
+   ],
+   "efficiency": 0.89,
+   "injured_starters": [
+    {
+     "name": "Zach Charbonnet",
+     "pos": "RB",
+     "status": "Questionable",
+     "body": "Concussion"
+    }
+   ],
+   "byes_next": [],
+   "proj_next": 89.15,
+   "future_opps": [
+    2,
+    1,
+    1
+   ],
+   "faab_used": 166,
+   "starters_now": [
+    {
+     "name": "Josh Allen",
+     "pos": "QB"
+    },
+    {
+     "name": "Zach Charbonnet",
+     "pos": "RB"
+    },
+    {
+     "name": "Kyle Monangai",
+     "pos": "RB"
+    },
+    {
+     "name": "Ladd McConkey",
+     "pos": "WR"
+    },
+    {
+     "name": "Jakobi Meyers",
+     "pos": "WR"
+    },
+    {
+     "name": "Rico Dowdle",
+     "pos": "RB"
+    },
+    {
+     "name": "Audric Estime",
+     "pos": "RB"
+    },
+    {
+     "name": "SEA DEF",
+     "pos": "DEF"
+    }
+   ],
+   "trend": -1.2,
    "trend_label": "flat",
-   "sos_remaining": 101.72,
-   "power": 94.4,
-   "power_rank": 7,
-   "pf_rank": 5
+   "sos_remaining": 104.85,
+   "power": 94.2,
+   "power_rank": 9,
+   "pf_rank": 9
   },
   {
    "roster_id": 5,
@@ -809,10 +1188,10 @@
    "wins": 8,
    "losses": 20,
    "ties": 0,
-   "h2h": "3-7",
-   "median": "3-7",
-   "allplay": "38-72",
-   "allplay_pct": 0.345,
+   "h2h": "4-11",
+   "median": "4-11",
+   "allplay": "49-116",
+   "allplay_pct": 0.297,
    "scores": [
     122.3,
     37.56,
@@ -823,11 +1202,16 @@
     101.32,
     94.45,
     55.78,
-    110.58
+    110.58,
+    95.04,
+    56.62,
+    107.66,
+    66.65,
+    56.0
    ],
-   "avg": 88.48,
-   "last": 110.58,
-   "pf": 884.78,
+   "avg": 84.45,
+   "last": 56.0,
+   "pf": 1266.75,
    "proj_totals": [
     108.72,
     107.0,
@@ -838,9 +1222,14 @@
     96.26,
     103.9,
     83.25,
-    98.03
+    98.03,
+    99.77,
+    100.19,
+    90.13,
+    84.03,
+    79.76
    ],
-   "vs_proj": -91.15,
+   "vs_proj": -163.06,
    "bench_left": [
     33.8,
     14.95,
@@ -851,29 +1240,33 @@
     35.7,
     4.25,
     13.1,
-    1.1
+    1.1,
+    11.7,
+    38.65,
+    4.4,
+    17.4,
+    7.7
    ],
-   "efficiency": 0.85,
+   "efficiency": 0.84,
    "injured_starters": [
     {
      "name": "Trevor Lawrence",
      "pos": "QB",
      "status": "Questionable",
      "body": "Concussion"
+    },
+    {
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "status": "Questionable",
+     "body": "Neck"
     }
    ],
-   "byes_next": [
-    "KC Concepcion Jr."
-   ],
-   "proj_next": 95.9,
+   "byes_next": [],
+   "proj_next": 98.76,
    "future_opps": [
-    9,
-    6,
-    12,
     4,
-    8,
-    10,
-    3,
+    1,
     1
    ],
    "faab_used": 0,
@@ -911,12 +1304,12 @@
      "pos": "DEF"
     }
    ],
-   "trend": 1.1,
+   "trend": -1.0,
    "trend_label": "flat",
-   "sos_remaining": 105.77,
-   "power": 91.4,
-   "power_rank": 8,
-   "pf_rank": 10
+   "sos_remaining": 102.29,
+   "power": 90.2,
+   "power_rank": 10,
+   "pf_rank": 11
   },
   {
    "roster_id": 9,
@@ -926,10 +1319,10 @@
    "wins": 8,
    "losses": 20,
    "ties": 0,
-   "h2h": "2-8",
-   "median": "2-8",
-   "allplay": "35-75",
-   "allplay_pct": 0.318,
+   "h2h": "5-10",
+   "median": "4-11",
+   "allplay": "65-100",
+   "allplay_pct": 0.394,
    "scores": [
     145.36,
     67.32,
@@ -940,11 +1333,16 @@
     145.32,
     86.38,
     72.56,
-    99.26
+    99.26,
+    88.99,
+    111.4,
+    121.66,
+    113.08,
+    96.44
    ],
-   "avg": 93.82,
-   "last": 99.26,
-   "pf": 938.17,
+   "avg": 97.98,
+   "last": 96.44,
+   "pf": 1469.74,
    "proj_totals": [
     95.65,
     98.63,
@@ -955,9 +1353,14 @@
     89.96,
     81.13,
     86.14,
-    78.8
+    78.8,
+    82.34,
+    86.78,
+    78.49,
+    90.04,
+    91.49
    ],
-   "vs_proj": 68.26,
+   "vs_proj": 170.69,
    "bench_left": [
     11.4,
     29.87,
@@ -968,23 +1371,28 @@
     8.45,
     7.6,
     0.0,
-    10.1
+    10.1,
+    13.9,
+    2.65,
+    28.35,
+    12.05,
+    14.6
    ],
-   "efficiency": 0.86,
-   "injured_starters": [],
-   "byes_next": [
-    "Dylan Sampson"
+   "efficiency": 0.87,
+   "injured_starters": [
+    {
+     "name": "Stefon Diggs",
+     "pos": "WR",
+     "status": "Questionable",
+     "body": "Knee"
+    }
    ],
-   "proj_next": 67.47,
+   "byes_next": [],
+   "proj_next": 72.19,
    "future_opps": [
-    5,
-    7,
-    6,
-    12,
-    4,
-    8,
     10,
-    3
+    1,
+    1
    ],
    "faab_used": 200,
    "starters_now": [
@@ -993,23 +1401,11 @@
      "pos": "QB"
     },
     {
-     "name": "Dylan Sampson",
-     "pos": "RB"
-    },
-    {
-     "name": "RJ Harvey",
-     "pos": "RB"
-    },
-    {
-     "name": "Carnell Tate",
-     "pos": "WR"
-    },
-    {
-     "name": "Pat Bryant",
-     "pos": "WR"
-    },
-    {
      "name": "Jacory Croskey-Merritt",
+     "pos": "RB"
+    },
+    {
+     "name": "Dylan Sampson",
      "pos": "RB"
     },
     {
@@ -1017,235 +1413,24 @@
      "pos": "WR"
     },
     {
-     "name": "CHI DEF",
+     "name": "Pat Bryant",
+     "pos": "WR"
+    },
+    {
+     "name": "RJ Harvey",
+     "pos": "RB"
+    },
+    {
+     "name": "BAL DEF",
      "pos": "DEF"
     }
    ],
-   "trend": -1.2,
+   "trend": 0.8,
    "trend_label": "flat",
-   "sos_remaining": 106.01,
-   "power": 83.3,
-   "power_rank": 9,
-   "pf_rank": 9
-  },
-  {
-   "roster_id": 8,
-   "team": "ValKilmersComeback",
-   "manager": "Mockstar",
-   "is_mine": true,
-   "wins": 11,
-   "losses": 17,
-   "ties": 0,
-   "h2h": "6-4",
-   "median": "3-7",
-   "allplay": "47-63",
-   "allplay_pct": 0.427,
-   "scores": [
-    111.26,
-    138.87,
-    96.91,
-    98.12,
-    108.05,
-    99.9,
-    81.6,
-    81.06,
-    82.86,
-    98.04
-   ],
-   "avg": 99.67,
-   "last": 98.04,
-   "pf": 996.67,
-   "proj_totals": [
-    95.5,
-    101.61,
-    100.01,
-    100.98,
-    100.5,
-    98.31,
-    94.31,
-    95.46,
-    100.98,
-    104.67
-   ],
-   "vs_proj": 4.34,
-   "bench_left": [
-    24.2,
-    18.3,
-    8.9,
-    30.85,
-    12.5,
-    4.4,
-    9.6,
-    15.5,
-    7.7,
-    22.55
-   ],
-   "efficiency": 0.87,
-   "injured_starters": [],
-   "byes_next": [
-    "Zach Charbonnet",
-    "SEA DEF"
-   ],
-   "proj_next": 56.86,
-   "future_opps": [
-    3,
-    1,
-    2,
-    11,
-    5,
-    9,
-    6,
-    12
-   ],
-   "faab_used": 166,
-   "starters_now": [
-    {
-     "name": "Josh Allen",
-     "pos": "QB"
-    },
-    {
-     "name": "Zach Charbonnet",
-     "pos": "RB"
-    },
-    {
-     "name": "Kyle Monangai",
-     "pos": "RB"
-    },
-    {
-     "name": "Ladd McConkey",
-     "pos": "WR"
-    },
-    {
-     "name": "Jakobi Meyers",
-     "pos": "WR"
-    },
-    {
-     "name": "Woody Marks",
-     "pos": "RB"
-    },
-    {
-     "name": "Audric Estime",
-     "pos": "RB"
-    },
-    {
-     "name": "SEA DEF",
-     "pos": "DEF"
-    }
-   ],
-   "trend": -3.9,
-   "trend_label": "flat",
-   "sos_remaining": 105.16,
-   "power": 82.5,
-   "power_rank": 10,
-   "pf_rank": 8
-  },
-  {
-   "roster_id": 2,
-   "team": "Amateur Hour",
-   "manager": "cjgordon819",
-   "is_mine": false,
-   "wins": 9,
-   "losses": 19,
-   "ties": 0,
-   "h2h": "4-6",
-   "median": "2-8",
-   "allplay": "29-81",
-   "allplay_pct": 0.264,
-   "scores": [
-    59.72,
-    57.72,
-    37.96,
-    114.34,
-    62.01,
-    83.15,
-    84.04,
-    129.96,
-    94.56,
-    52.32
-   ],
-   "avg": 77.58,
-   "last": 52.32,
-   "pf": 775.78,
-   "proj_totals": [
-    106.79,
-    94.32,
-    88.99,
-    78.27,
-    72.7,
-    90.71,
-    87.27,
-    92.05,
-    84.94,
-    85.26
-   ],
-   "vs_proj": -105.52,
-   "bench_left": [
-    8.3,
-    11.9,
-    18.5,
-    32.72,
-    0.7,
-    4.3,
-    1.95,
-    3.1,
-    13.8,
-    3.2
-   ],
-   "efficiency": 0.89,
-   "injured_starters": [],
-   "byes_next": [],
-   "proj_next": 84.86,
-   "future_opps": [
-    12,
-    4,
-    8,
-    10,
-    3,
-    1,
-    7,
-    11
-   ],
-   "faab_used": 119,
-   "starters_now": [
-    {
-     "name": "Cam Ward",
-     "pos": "QB"
-    },
-    {
-     "name": "Jonah Coleman",
-     "pos": "RB"
-    },
-    {
-     "name": "Travis Etienne Jr.",
-     "pos": "RB"
-    },
-    {
-     "name": "Rome Odunze",
-     "pos": "WR"
-    },
-    {
-     "name": "Tetairoa McMillan",
-     "pos": "WR"
-    },
-    {
-     "name": "Adonai Mitchell",
-     "pos": "WR"
-    },
-    {
-     "name": "T.J. Hockenson",
-     "pos": "TE"
-    },
-    {
-     "name": "PHI DEF",
-     "pos": "DEF"
-    }
-   ],
-   "trend": 3.5,
-   "trend_label": "flat",
-   "sos_remaining": 110.21,
-   "power": 80.5,
+   "sos_remaining": 107.38,
+   "power": 87.7,
    "power_rank": 11,
-   "pf_rank": 12
+   "pf_rank": 8
   },
   {
    "roster_id": 4,
@@ -1255,10 +1440,10 @@
    "wins": 8,
    "losses": 20,
    "ties": 0,
-   "h2h": "4-6",
-   "median": "1-9",
-   "allplay": "27-83",
-   "allplay_pct": 0.245,
+   "h2h": "6-9",
+   "median": "2-13",
+   "allplay": "40-125",
+   "allplay_pct": 0.242,
    "scores": [
     84.46,
     65.68,
@@ -1269,11 +1454,16 @@
     51.17,
     68.45,
     79.8,
-    104.98
+    104.98,
+    79.08,
+    112.32,
+    81.11,
+    69.84,
+    69.13
    ],
-   "avg": 83.69,
-   "last": 104.98,
-   "pf": 836.88,
+   "avg": 83.22,
+   "last": 69.13,
+   "pf": 1248.36,
    "proj_totals": [
     100.04,
     98.72,
@@ -1284,9 +1474,14 @@
     79.15,
     76.64,
     86.47,
-    91.51
+    91.51,
+    90.35,
+    77.65,
+    75.6,
+    60.17,
+    77.07
    ],
-   "vs_proj": -97.4,
+   "vs_proj": -66.76,
    "bench_left": [
     11.7,
     8.1,
@@ -1297,23 +1492,21 @@
     2.25,
     61.3,
     8.35,
-    4.0
+    4.0,
+    11.06,
+    11.5,
+    11.0,
+    32.45,
+    5.6
    ],
    "efficiency": 0.85,
    "injured_starters": [],
-   "byes_next": [
-    "Romeo Doubs"
-   ],
-   "proj_next": 42.85,
+   "byes_next": [],
+   "proj_next": 65.81,
    "future_opps": [
-    1,
-    2,
-    11,
     5,
-    9,
-    6,
-    12,
-    7
+    1,
+    1
    ],
    "faab_used": 141,
    "starters_now": [
@@ -1350,118 +1543,117 @@
      "pos": "DEF"
     }
    ],
-   "trend": -0.6,
+   "trend": -0.5,
    "trend_label": "flat",
-   "sos_remaining": 104.82,
-   "power": 67.4,
+   "sos_remaining": 102.7,
+   "power": 76.3,
    "power_rank": 12,
-   "pf_rank": 11
+   "pf_rank": 12
   }
  ],
  "signals": [
   {
-   "team": "ValKilmersComeback",
-   "kind": "bye_crunch",
-   "severity": "medium",
-   "text": "ValKilmersComeback (you) has 2 current starters on bye in week 11: Zach Charbonnet, SEA DEF."
-  },
-  {
-   "team": "Be Safe, Get Jaxcinated",
-   "kind": "bye_crunch",
-   "severity": "medium",
-   "text": "Be Safe, Get Jaxcinated has 2 current starters on bye in week 11: Jordan Love, Jaxon Smith-Njigba."
-  },
-  {
    "team": "Cheeky Nando\u2019s",
-   "kind": "bye_crunch",
-   "severity": "medium",
-   "text": "Cheeky Nando\u2019s has 2 current starters on bye in week 11: Rhamondre Stevenson, Josh Jacobs."
+   "kind": "injured_starters",
+   "severity": "high",
+   "text": "Cheeky Nando\u2019s is the #4 scorer at 116.54 a week but has 4 of 8 starters carrying injury tags: Joe Burrow Questionable (Undisclosed), D'Andre Swift Out (Knee), CeeDee Lamb Questionable (Ankle), Josh Jacobs Questionable (Illness)."
   },
   {
-   "team": "Amateur Hour",
-   "kind": "lucky",
-   "severity": "low",
-   "text": "Amateur Hour is 9-19 but would be about 7.4-20.6 against the whole league each week (all-play 29-81). Record flatters the roster."
-  },
-  {
-   "team": "Baker\u2019s Dozen",
-   "kind": "bench_points",
-   "severity": "low",
-   "text": "Baker\u2019s Dozen left 33 points on the bench in week 10 (lineup efficiency 92%)."
-  },
-  {
-   "team": "Be Safe, Get Jaxcinated",
-   "kind": "hot",
-   "severity": "low",
-   "text": "Be Safe, Get Jaxcinated scored 142.22 last week, 19 above its average of 122.77."
-  },
-  {
-   "team": "Cheeky Nando\u2019s",
-   "kind": "injured_starter",
-   "severity": "low",
-   "text": "Cheeky Nando\u2019s (#3 scorer) has Mike Evans listed Questionable."
-  },
-  {
-   "team": "Cheeky Nando\u2019s",
-   "kind": "unlucky",
-   "severity": "low",
-   "text": "Cheeky Nando\u2019s is 17-11 but would be about 18.3-9.7 against the whole league (all-play 72-38). Better than the record."
-  },
-  {
-   "team": "City of Champyinz",
-   "kind": "hot",
-   "severity": "low",
-   "text": "City of Champyinz scored 104.98 last week, 21 above its average of 83.69."
-  },
-  {
-   "team": "City of Champyinz",
-   "kind": "lucky",
-   "severity": "low",
-   "text": "City of Champyinz is 8-20 but would be about 6.9-21.1 against the whole league each week (all-play 27-83). Record flatters the roster."
+   "team": "RafiBomb",
+   "kind": "injured_starters",
+   "severity": "high",
+   "text": "RafiBomb is the #2 scorer at 120.21 a week but has 2 of 8 starters carrying injury tags: Christian Watson Questionable (Quadriceps), Parker Washington Out (Shoulder - AC Joint)."
   },
   {
    "team": "Derrelick my Balls",
-   "kind": "unlucky",
-   "severity": "low",
-   "text": "Derrelick my Balls is 12-16 but would be about 14.0-14.0 against the whole league (all-play 55-55). Better than the record."
+   "kind": "injured_starters",
+   "severity": "medium",
+   "text": "Derrelick my Balls has 2 of 8 starters carrying injury tags: Patrick Mahomes Questionable (Hamstring), Bijan Robinson Questionable (Knee)."
   },
   {
    "team": "Eazy E Squad",
+   "kind": "injured_starters",
+   "severity": "medium",
+   "text": "Eazy E Squad has 2 of 8 starters carrying injury tags: Trevor Lawrence Questionable (Concussion), Saquon Barkley Questionable (Neck)."
+  },
+  {
+   "team": "ScampDaddy",
+   "kind": "injured_starters",
+   "severity": "medium",
+   "text": "ScampDaddy has 3 of 8 starters carrying injury tags: Chase Brown Questionable (Ankle), Javonte Williams Questionable (Ankle), Drake London Questionable (Concussion)."
+  },
+  {
+   "team": "Amateur Hour",
+   "kind": "hot",
+   "severity": "low",
+   "text": "Amateur Hour scored 141.86 last week, 51 above its average of 90.89."
+  },
+  {
+   "team": "Amateur Hour",
    "kind": "unlucky",
    "severity": "low",
-   "text": "Eazy E Squad is 8-20 but would be about 9.7-18.3 against the whole league (all-play 38-72). Better than the record."
+   "text": "Amateur Hour is 9-19 but would be about 10.5-17.5 against the whole league (all-play 62-103). Better than the record."
+  },
+  {
+   "team": "Baker\u2019s Dozen",
+   "kind": "injured_starter",
+   "severity": "low",
+   "text": "Baker\u2019s Dozen (#3 scorer) has Amon-Ra St. Brown listed Questionable."
+  },
+  {
+   "team": "Baker\u2019s Dozen",
+   "kind": "lucky",
+   "severity": "low",
+   "text": "Baker\u2019s Dozen is 20-8 but would be about 18.8-9.2 against the whole league each week (all-play 111-54). Record flatters the roster."
+  },
+  {
+   "team": "Be Safe, Get Jaxcinated",
+   "kind": "hot",
+   "severity": "low",
+   "text": "Be Safe, Get Jaxcinated scored 146.7 last week, 22 above its average of 125.0."
+  },
+  {
+   "team": "Be Safe, Get Jaxcinated",
+   "kind": "unlucky",
+   "severity": "low",
+   "text": "Be Safe, Get Jaxcinated is 20-8 but would be about 21.4-6.6 against the whole league (all-play 126-39). Better than the record."
+  },
+  {
+   "team": "City of Champyinz",
+   "kind": "lucky",
+   "severity": "low",
+   "text": "City of Champyinz is 8-20 but would be about 6.8-21.2 against the whole league each week (all-play 40-125). Record flatters the roster."
+  },
+  {
+   "team": "Derrelick my Balls",
+   "kind": "cold",
+   "severity": "low",
+   "text": "Derrelick my Balls scored 61.11 last week, 37 below its average of 98.49."
+  },
+  {
+   "team": "Eazy E Squad",
+   "kind": "cold",
+   "severity": "low",
+   "text": "Eazy E Squad scored 56.0 last week, 28 below its average of 84.45."
+  },
+  {
+   "team": "Girthenheimer",
+   "kind": "unlucky",
+   "severity": "low",
+   "text": "Girthenheimer is 8-20 but would be about 11.0-17.0 against the whole league (all-play 65-100). Better than the record."
   },
   {
    "team": "RafiBomb",
    "kind": "lucky",
    "severity": "low",
-   "text": "RafiBomb is 22-6 but would be about 18.3-9.7 against the whole league each week (all-play 72-38). Record flatters the roster."
-  },
-  {
-   "team": "RafiBomb",
-   "kind": "bench_points",
-   "severity": "low",
-   "text": "RafiBomb left 29 points on the bench in week 10 (lineup efficiency 86%)."
-  },
-  {
-   "team": "ScampDaddy",
-   "kind": "hot",
-   "severity": "low",
-   "text": "ScampDaddy scored 151.02 last week, 43 above its average of 107.7."
-  },
-  {
-   "team": "tacocats",
-   "kind": "hot",
-   "severity": "low",
-   "text": "tacocats scored 148.36 last week, 36 above its average of 112.79."
+   "text": "RafiBomb is 22-6 but would be about 19.3-8.7 against the whole league each week (all-play 114-51). Record flatters the roster."
   }
  ],
  "notes": [
   "This league plays a second game against the league median every week, which is why records add up to two games per week (your 2-0 after week 1)."
  ],
  "projection_source": {
-  "kind": "pre-kickoff snapshot",
-  "taken_at_utc": "2026-11-19T00:01:03Z",
-  "label": "wed_pm"
+  "kind": "latest.json",
+  "taken_at_utc": "2026-12-23T17:44:22+00:00"
  }
 }

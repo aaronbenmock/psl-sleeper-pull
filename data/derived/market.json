@@ -1,6 +1,188 @@
 {
  "claims": [
   {
+   "run": 29958241,
+   "processed_utc": "2026-12-17T08:01:00Z",
+   "processed": "Thu Dec 17 2:01 AM",
+   "player_id": "9506",
+   "name": "Sean Tucker",
+   "pos": "RB",
+   "winner_rid": 2,
+   "winner": "Amateur Hour",
+   "winning_bid": 65,
+   "dropped": [
+    "Mack Hollins"
+   ],
+   "losing": [
+    {
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "bid": 62,
+     "reason": "This player was claimed by another owner."
+    },
+    {
+     "roster_id": 1,
+     "team": "tacocats",
+     "bid": 22,
+     "reason": "This player was claimed by another owner."
+    },
+    {
+     "roster_id": 7,
+     "team": "Cheeky Nando\u2019s",
+     "bid": 0,
+     "reason": "This player was claimed by another owner."
+    },
+    {
+     "roster_id": 9,
+     "team": "Girthenheimer",
+     "bid": 0,
+     "reason": "This player was claimed by another owner."
+    }
+   ],
+   "n_bidders": 5
+  },
+  {
+   "run": 29958241,
+   "processed_utc": "2026-12-17T08:01:00Z",
+   "processed": "Thu Dec 17 2:01 AM",
+   "player_id": "9229",
+   "name": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "winner_rid": 6,
+   "winner": "ScampDaddy",
+   "winning_bid": 45,
+   "dropped": [
+    "Joe Milton"
+   ],
+   "losing": [
+    {
+     "roster_id": 9,
+     "team": "Girthenheimer",
+     "bid": 0,
+     "reason": "This player was claimed by another owner."
+    }
+   ],
+   "n_bidders": 2
+  },
+  {
+   "run": 29958241,
+   "processed_utc": "2026-12-17T08:01:00Z",
+   "processed": "Thu Dec 17 2:01 AM",
+   "player_id": "12787",
+   "name": "Josh Williams",
+   "pos": "RB",
+   "winner_rid": 1,
+   "winner": "tacocats",
+   "winning_bid": 22,
+   "dropped": [
+    "Sione Vaki"
+   ],
+   "losing": [
+    {
+     "roster_id": 9,
+     "team": "Girthenheimer",
+     "bid": 0,
+     "reason": "This player was claimed by another owner."
+    }
+   ],
+   "n_bidders": 2
+  },
+  {
+   "run": 29958241,
+   "processed_utc": "2026-12-17T08:01:00Z",
+   "processed": "Thu Dec 17 2:01 AM",
+   "player_id": "12472",
+   "name": "Raheim Sanders",
+   "pos": "RB",
+   "winner_rid": 9,
+   "winner": "Girthenheimer",
+   "winning_bid": 0,
+   "dropped": [],
+   "losing": [
+    {
+     "roster_id": 7,
+     "team": "Cheeky Nando\u2019s",
+     "bid": 0,
+     "reason": "This player was claimed by another owner."
+    }
+   ],
+   "n_bidders": 2
+  },
+  {
+   "run": 29958241,
+   "processed_utc": "2026-12-17T08:01:00Z",
+   "processed": "Thu Dec 17 2:01 AM",
+   "player_id": "NYJ",
+   "name": "NYJ DEF",
+   "pos": "DEF",
+   "winner_rid": 12,
+   "winner": "Baker\u2019s Dozen",
+   "winning_bid": 3,
+   "dropped": [
+    "LV DEF"
+   ],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29958241,
+   "processed_utc": "2026-12-17T08:01:00Z",
+   "processed": "Thu Dec 17 2:01 AM",
+   "player_id": "11583",
+   "name": "Jonathon Brooks",
+   "pos": "RB",
+   "winner_rid": 7,
+   "winner": "Cheeky Nando\u2019s",
+   "winning_bid": 0,
+   "dropped": [
+    "Corey Kiner"
+   ],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29958241,
+   "processed_utc": "2026-12-17T08:01:00Z",
+   "processed": "Thu Dec 17 2:01 AM",
+   "player_id": "9754",
+   "name": "Quentin Johnston",
+   "pos": "WR",
+   "winner_rid": null,
+   "winner": null,
+   "winning_bid": null,
+   "dropped": [],
+   "losing": [
+    {
+     "roster_id": 9,
+     "team": "Girthenheimer",
+     "bid": 0,
+     "reason": "Unfortunately, your roster will have too many players after this transaction."
+    }
+   ],
+   "n_bidders": 1
+  },
+  {
+   "run": 29958241,
+   "processed_utc": "2026-12-17T08:01:00Z",
+   "processed": "Thu Dec 17 2:01 AM",
+   "player_id": "6797",
+   "name": "Justin Herbert",
+   "pos": "QB",
+   "winner_rid": null,
+   "winner": null,
+   "winning_bid": null,
+   "dropped": [],
+   "losing": [
+    {
+     "roster_id": 9,
+     "team": "Girthenheimer",
+     "bid": 0,
+     "reason": "Unfortunately, your roster will have too many players after this transaction."
+    }
+   ],
+   "n_bidders": 1
+  },
+  {
    "run": 29950982,
    "processed_utc": "2026-12-12T07:02:00Z",
    "processed": "Sat Dec 12 1:02 AM",
@@ -84,18 +266,18 @@
    "run": 29948161,
    "processed_utc": "2026-12-10T08:01:00Z",
    "processed": "Thu Dec 10 2:01 AM",
-   "player_id": "12499",
-   "name": "Elic Ayomanor",
-   "pos": "WR",
+   "player_id": "11579",
+   "name": "Audric Estime",
+   "pos": "RB",
    "winner_rid": null,
    "winner": null,
    "winning_bid": null,
    "dropped": [],
    "losing": [
     {
-     "roster_id": 1,
-     "team": "tacocats",
-     "bid": 0,
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "bid": 5,
      "reason": "Unfortunately, your roster will have too many players after this transaction."
     }
    ],
@@ -126,18 +308,18 @@
    "run": 29948161,
    "processed_utc": "2026-12-10T08:01:00Z",
    "processed": "Thu Dec 10 2:01 AM",
-   "player_id": "11579",
-   "name": "Audric Estime",
-   "pos": "RB",
+   "player_id": "12499",
+   "name": "Elic Ayomanor",
+   "pos": "WR",
    "winner_rid": null,
    "winner": null,
    "winning_bid": null,
    "dropped": [],
    "losing": [
     {
-     "roster_id": 3,
-     "team": "Be Safe, Get Jaxcinated",
-     "bid": 5,
+     "roster_id": 1,
+     "team": "tacocats",
+     "bid": 0,
      "reason": "Unfortunately, your roster will have too many players after this transaction."
     }
    ],
@@ -220,8 +402,29 @@
    "run": 29938082,
    "processed_utc": "2026-12-03T08:02:00Z",
    "processed": "Thu Dec 3 2:02 AM",
-   "player_id": "11628",
-   "name": "Marvin Harrison Jr.",
+   "player_id": "9229",
+   "name": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "winner_rid": null,
+   "winner": null,
+   "winning_bid": null,
+   "dropped": [],
+   "losing": [
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "bid": 9,
+     "reason": "Unfortunately, your roster will have too many players after this transaction."
+    }
+   ],
+   "n_bidders": 1
+  },
+  {
+   "run": 29938082,
+   "processed_utc": "2026-12-03T08:02:00Z",
+   "processed": "Thu Dec 3 2:02 AM",
+   "player_id": "13075",
+   "name": "Myles Price",
    "pos": "WR",
    "winner_rid": null,
    "winner": null,
@@ -241,8 +444,8 @@
    "run": 29938082,
    "processed_utc": "2026-12-03T08:02:00Z",
    "processed": "Thu Dec 3 2:02 AM",
-   "player_id": "10232",
-   "name": "Michael Wilson",
+   "player_id": "8917",
+   "name": "KaVontae Turpin",
    "pos": "WR",
    "winner_rid": null,
    "winner": null,
@@ -276,8 +479,8 @@
    "run": 29938082,
    "processed_utc": "2026-12-03T08:02:00Z",
    "processed": "Thu Dec 3 2:02 AM",
-   "player_id": "8917",
-   "name": "KaVontae Turpin",
+   "player_id": "10232",
+   "name": "Michael Wilson",
    "pos": "WR",
    "winner_rid": null,
    "winner": null,
@@ -297,8 +500,8 @@
    "run": 29938082,
    "processed_utc": "2026-12-03T08:02:00Z",
    "processed": "Thu Dec 3 2:02 AM",
-   "player_id": "13075",
-   "name": "Myles Price",
+   "player_id": "11628",
+   "name": "Marvin Harrison Jr.",
    "pos": "WR",
    "winner_rid": null,
    "winner": null,
@@ -315,21 +518,367 @@
    "n_bidders": 1
   },
   {
-   "run": 29938082,
-   "processed_utc": "2026-12-03T08:02:00Z",
-   "processed": "Thu Dec 3 2:02 AM",
-   "player_id": "9229",
-   "name": "Anthony Richardson Sr.",
-   "pos": "QB",
+   "run": 29926571,
+   "processed_utc": "2026-11-25T08:11:00Z",
+   "processed": "Wed Nov 25 2:11 AM",
+   "player_id": "13317",
+   "name": "Ted Hurst III",
+   "pos": "WR",
+   "winner_rid": 4,
+   "winner": "City of Champyinz",
+   "winning_bid": 32,
+   "dropped": [],
+   "losing": [
+    {
+     "roster_id": 9,
+     "team": "Girthenheimer",
+     "bid": 5,
+     "reason": "This player was claimed by another owner."
+    }
+   ],
+   "n_bidders": 2
+  },
+  {
+   "run": 29926571,
+   "processed_utc": "2026-11-25T08:11:00Z",
+   "processed": "Wed Nov 25 2:11 AM",
+   "player_id": "CLE",
+   "name": "CLE DEF",
+   "pos": "DEF",
+   "winner_rid": 1,
+   "winner": "tacocats",
+   "winning_bid": 7,
+   "dropped": [
+    "BUF DEF"
+   ],
+   "losing": [
+    {
+     "roster_id": 11,
+     "team": "RafiBomb",
+     "bid": 0,
+     "reason": "This player was claimed by another owner."
+    }
+   ],
+   "n_bidders": 2
+  },
+  {
+   "run": 29926571,
+   "processed_utc": "2026-11-25T08:11:00Z",
+   "processed": "Wed Nov 25 2:11 AM",
+   "player_id": "NYG",
+   "name": "NYG DEF",
+   "pos": "DEF",
+   "winner_rid": 1,
+   "winner": "tacocats",
+   "winning_bid": 2,
+   "dropped": [
+    "Xavier Hutchinson"
+   ],
+   "losing": [
+    {
+     "roster_id": 11,
+     "team": "RafiBomb",
+     "bid": 0,
+     "reason": "This player was claimed by another owner."
+    }
+   ],
+   "n_bidders": 2
+  },
+  {
+   "run": 29926571,
+   "processed_utc": "2026-11-25T08:11:00Z",
+   "processed": "Wed Nov 25 2:11 AM",
+   "player_id": "12483",
+   "name": "Jack Bech",
+   "pos": "WR",
+   "winner_rid": 9,
+   "winner": "Girthenheimer",
+   "winning_bid": 5,
+   "dropped": [],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29926571,
+   "processed_utc": "2026-11-25T08:11:00Z",
+   "processed": "Wed Nov 25 2:11 AM",
+   "player_id": "WAS",
+   "name": "WAS DEF",
+   "pos": "DEF",
+   "winner_rid": 11,
+   "winner": "RafiBomb",
+   "winning_bid": 0,
+   "dropped": [],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29926571,
+   "processed_utc": "2026-11-25T08:11:00Z",
+   "processed": "Wed Nov 25 2:11 AM",
+   "player_id": "10236",
+   "name": "Dalton Kincaid",
+   "pos": "TE",
    "winner_rid": null,
    "winner": null,
    "winning_bid": null,
+   "dropped": [],
+   "losing": [
+    {
+     "roster_id": 9,
+     "team": "Girthenheimer",
+     "bid": 0,
+     "reason": "Unfortunately, your roster will have too many players after this transaction."
+    }
+   ],
+   "n_bidders": 1
+  },
+  {
+   "run": 29926571,
+   "processed_utc": "2026-11-25T08:11:00Z",
+   "processed": "Wed Nov 25 2:11 AM",
+   "player_id": "11729",
+   "name": "Sione Vaki",
+   "pos": "RB",
+   "winner_rid": 1,
+   "winner": "tacocats",
+   "winning_bid": 0,
+   "dropped": [
+    "Ja'Kobi Lane"
+   ],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29926571,
+   "processed_utc": "2026-11-25T08:11:00Z",
+   "processed": "Wed Nov 25 2:11 AM",
+   "player_id": "8676",
+   "name": "Rashid Shaheed",
+   "pos": "WR",
+   "winner_rid": null,
+   "winner": null,
+   "winning_bid": null,
+   "dropped": [],
+   "losing": [
+    {
+     "roster_id": 7,
+     "team": "Cheeky Nando\u2019s",
+     "bid": 0,
+     "reason": "Unfortunately, your roster will have too many players after this transaction."
+    }
+   ],
+   "n_bidders": 1
+  },
+  {
+   "run": 29926571,
+   "processed_utc": "2026-11-25T08:11:00Z",
+   "processed": "Wed Nov 25 2:11 AM",
+   "player_id": "11583",
+   "name": "Jonathon Brooks",
+   "pos": "RB",
+   "winner_rid": 7,
+   "winner": "Cheeky Nando\u2019s",
+   "winning_bid": 0,
+   "dropped": [],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29917921,
+   "processed_utc": "2026-11-19T08:01:00Z",
+   "processed": "Thu Nov 19 2:01 AM",
+   "player_id": "13424",
+   "name": "Seth McGowan",
+   "pos": "RB",
+   "winner_rid": 9,
+   "winner": "Girthenheimer",
+   "winning_bid": 30,
+   "dropped": [
+    "Kaleb Johnson"
+   ],
+   "losing": [
+    {
+     "roster_id": 1,
+     "team": "tacocats",
+     "bid": 26,
+     "reason": "This player was claimed by another owner."
+    },
+    {
+     "roster_id": 8,
+     "team": "ValKilmersComeback",
+     "bid": 14,
+     "reason": "This player was claimed by another owner."
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "bid": 12,
+     "reason": "This player was claimed by another owner."
+    }
+   ],
+   "n_bidders": 4
+  },
+  {
+   "run": 29917921,
+   "processed_utc": "2026-11-19T08:01:00Z",
+   "processed": "Thu Nov 19 2:01 AM",
+   "player_id": "12499",
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "winner_rid": 8,
+   "winner": "ValKilmersComeback",
+   "winning_bid": 22,
    "dropped": [],
    "losing": [
     {
      "roster_id": 3,
      "team": "Be Safe, Get Jaxcinated",
-     "bid": 9,
+     "bid": 8,
+     "reason": "This player was claimed by another owner."
+    },
+    {
+     "roster_id": 9,
+     "team": "Girthenheimer",
+     "bid": 5,
+     "reason": "This player was claimed by another owner."
+    }
+   ],
+   "n_bidders": 3
+  },
+  {
+   "run": 29917921,
+   "processed_utc": "2026-11-19T08:01:00Z",
+   "processed": "Thu Nov 19 2:01 AM",
+   "player_id": "12522",
+   "name": "Cam Ward",
+   "pos": "QB",
+   "winner_rid": 2,
+   "winner": "Amateur Hour",
+   "winning_bid": 5,
+   "dropped": [
+    "Jaylen Wright"
+   ],
+   "losing": [
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "bid": 2,
+     "reason": "This player was claimed by another owner."
+    }
+   ],
+   "n_bidders": 2
+  },
+  {
+   "run": 29917921,
+   "processed_utc": "2026-11-19T08:01:00Z",
+   "processed": "Thu Nov 19 2:01 AM",
+   "player_id": "SF",
+   "name": "SF DEF",
+   "pos": "DEF",
+   "winner_rid": 3,
+   "winner": "Be Safe, Get Jaxcinated",
+   "winning_bid": 1,
+   "dropped": [
+    "Aaron Rodgers"
+   ],
+   "losing": [
+    {
+     "roster_id": 7,
+     "team": "Cheeky Nando\u2019s",
+     "bid": 0,
+     "reason": "This player was claimed by another owner."
+    }
+   ],
+   "n_bidders": 2
+  },
+  {
+   "run": 29917921,
+   "processed_utc": "2026-11-19T08:01:00Z",
+   "processed": "Thu Nov 19 2:01 AM",
+   "player_id": "10218",
+   "name": "Xavier Hutchinson",
+   "pos": "WR",
+   "winner_rid": 1,
+   "winner": "tacocats",
+   "winning_bid": 0,
+   "dropped": [
+    "Dalton Kincaid"
+   ],
+   "losing": [
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "bid": 0,
+     "reason": "This player was claimed by another owner."
+    }
+   ],
+   "n_bidders": 2
+  },
+  {
+   "run": 29917921,
+   "processed_utc": "2026-11-19T08:01:00Z",
+   "processed": "Thu Nov 19 2:01 AM",
+   "player_id": "13269",
+   "name": "Fernando Mendoza",
+   "pos": "QB",
+   "winner_rid": 2,
+   "winner": "Amateur Hour",
+   "winning_bid": 2,
+   "dropped": [
+    "Hunter Henry"
+   ],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29917921,
+   "processed_utc": "2026-11-19T08:01:00Z",
+   "processed": "Thu Nov 19 2:01 AM",
+   "player_id": "4147",
+   "name": "Samaje Perine",
+   "pos": "RB",
+   "winner_rid": 6,
+   "winner": "ScampDaddy",
+   "winning_bid": 1,
+   "dropped": [
+    "GB DEF"
+   ],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29917921,
+   "processed_utc": "2026-11-19T08:01:00Z",
+   "processed": "Thu Nov 19 2:01 AM",
+   "player_id": "TB",
+   "name": "TB DEF",
+   "pos": "DEF",
+   "winner_rid": 7,
+   "winner": "Cheeky Nando\u2019s",
+   "winning_bid": 1,
+   "dropped": [
+    "TreVeyon Henderson"
+   ],
+   "losing": [],
+   "n_bidders": 1
+  },
+  {
+   "run": 29917921,
+   "processed_utc": "2026-11-19T08:01:00Z",
+   "processed": "Thu Nov 19 2:01 AM",
+   "player_id": "DAL",
+   "name": "DAL DEF",
+   "pos": "DEF",
+   "winner_rid": null,
+   "winner": null,
+   "winning_bid": null,
+   "dropped": [],
+   "losing": [
+    {
+     "roster_id": 8,
+     "team": "ValKilmersComeback",
+     "bid": 2,
      "reason": "Unfortunately, your roster will have too many players after this transaction."
     }
    ],
@@ -1209,7 +1758,7 @@
    "winner": "tacocats",
    "winning_bid": 2,
    "dropped": [
-    "Pierre Strong Jr."
+    "Pierre Strong"
    ],
    "losing": [],
    "n_bidders": 1
@@ -1507,7 +2056,7 @@
    "processed_utc": "2026-10-15T07:01:00Z",
    "processed": "Thu Oct 15 2:01 AM",
    "player_id": "8116",
-   "name": "Pierre Strong Jr.",
+   "name": "Pierre Strong",
    "pos": "RB",
    "winner_rid": 1,
    "winner": "tacocats",
@@ -2695,28 +3244,28 @@
  "price_guide": {
   "by_pos": {
    "QB": {
-    "n_wins": 16,
-    "median_win": 8.0,
+    "n_wins": 19,
+    "median_win": 8,
     "max_win": 65,
-    "n_contested": 6,
+    "n_contested": 8,
     "median_contested": 23.5,
     "max_contested": 65
    },
    "RB": {
-    "n_wins": 23,
+    "n_wins": 31,
     "median_win": 15,
     "max_win": 126,
-    "n_contested": 14,
-    "median_contested": 25.0,
+    "n_contested": 18,
+    "median_contested": 26.0,
     "max_contested": 126
    },
    "WR": {
-    "n_wins": 24,
+    "n_wins": 28,
     "median_win": 9.5,
     "max_win": 37,
-    "n_contested": 11,
-    "median_contested": 23,
-    "max_contested": 31
+    "n_contested": 14,
+    "median_contested": 22.5,
+    "max_contested": 32
    },
    "TE": {
     "n_wins": 9,
@@ -2727,15 +3276,23 @@
     "max_contested": 31
    },
    "DEF": {
-    "n_wins": 24,
+    "n_wins": 30,
     "median_win": 3.0,
     "max_win": 31,
-    "n_contested": 9,
-    "median_contested": 6,
+    "n_contested": 12,
+    "median_contested": 4.5,
     "max_contested": 13
    }
   },
   "most_contested": [
+   {
+    "processed": "Thu Dec 17 2:01 AM",
+    "name": "Sean Tucker",
+    "pos": "RB",
+    "winner": "Amateur Hour",
+    "winning_bid": 65,
+    "n_bidders": 5
+   },
    {
     "processed": "Thu Dec 3 2:02 AM",
     "name": "Malachi Fields",
@@ -2743,6 +3300,22 @@
     "winner": "ValKilmersComeback",
     "winning_bid": 27,
     "n_bidders": 3
+   },
+   {
+    "processed": "Wed Nov 25 2:11 AM",
+    "name": "Ted Hurst III",
+    "pos": "WR",
+    "winner": "City of Champyinz",
+    "winning_bid": 32,
+    "n_bidders": 2
+   },
+   {
+    "processed": "Thu Nov 19 2:01 AM",
+    "name": "Seth McGowan",
+    "pos": "RB",
+    "winner": "Girthenheimer",
+    "winning_bid": 30,
+    "n_bidders": 4
    },
    {
     "processed": "Thu Nov 12 2:01 AM",
@@ -2841,24 +3414,24 @@
     "n_bidders": 5
    }
   ],
-  "most_contested_median": 20
+  "most_contested_median": 26.5
  },
  "teams": [
   {
    "roster_id": 7,
    "team": "Cheeky Nando\u2019s",
    "spent": 200,
-   "spent_in_log": 199,
-   "log_matches": false,
+   "spent_in_log": 200,
+   "log_matches": true,
    "remaining": 0,
-   "n_claims": 13,
-   "n_wins": 5,
+   "n_claims": 20,
+   "n_wins": 8,
    "biggest_win": {
     "name": "Corey Kiner",
     "bid": 126
    },
-   "usual_bid": 8,
-   "usual_how": "bid $8 2 times",
+   "usual_bid": 1,
+   "usual_how": "bid $1 3 times",
    "repeated": [
     8,
     6,
@@ -2890,17 +3463,17 @@
    "roster_id": 9,
    "team": "Girthenheimer",
    "spent": 200,
-   "spent_in_log": 165,
-   "log_matches": false,
+   "spent_in_log": 200,
+   "log_matches": true,
    "remaining": 0,
-   "n_claims": 37,
-   "n_wins": 16,
+   "n_claims": 48,
+   "n_wins": 19,
    "biggest_win": {
-    "name": "Kaleb Johnson",
+    "name": "Seth McGowan",
     "bid": 30
    },
-   "usual_bid": 3,
-   "usual_how": "bid $3 6 times",
+   "usual_bid": 5,
+   "usual_how": "bid $5 8 times",
    "repeated": [
     30,
     18,
@@ -2914,12 +3487,12 @@
   {
    "roster_id": 1,
    "team": "tacocats",
-   "spent": 178,
-   "spent_in_log": 169,
-   "log_matches": false,
-   "remaining": 22,
-   "n_claims": 45,
-   "n_wins": 18,
+   "spent": 200,
+   "spent_in_log": 200,
+   "log_matches": true,
+   "remaining": 0,
+   "n_claims": 52,
+   "n_wins": 23,
    "biggest_win": {
     "name": "MarShawn Lloyd",
     "bid": 58
@@ -2927,21 +3500,43 @@
    "usual_bid": 1,
    "usual_how": "bid $1 4 times",
    "repeated": [
+    22,
     13,
     12,
     9,
+    2,
     1
+   ]
+  },
+  {
+   "roster_id": 2,
+   "team": "Amateur Hour",
+   "spent": 184,
+   "spent_in_log": 184,
+   "log_matches": true,
+   "remaining": 16,
+   "n_claims": 14,
+   "n_wins": 9,
+   "biggest_win": {
+    "name": "Sean Tucker",
+    "bid": 65
+   },
+   "usual_bid": 3,
+   "usual_how": "bid $3 5 times",
+   "repeated": [
+    7,
+    3
    ]
   },
   {
    "roster_id": 8,
    "team": "ValKilmersComeback",
    "spent": 166,
-   "spent_in_log": 144,
-   "log_matches": false,
+   "spent_in_log": 166,
+   "log_matches": true,
    "remaining": 34,
-   "n_claims": 14,
-   "n_wins": 8,
+   "n_claims": 17,
+   "n_wins": 9,
    "biggest_win": {
     "name": "Ollie Gordon II",
     "bid": 47
@@ -2950,6 +3545,7 @@
    "usual_how": "bid $17 3 times",
    "repeated": [
     27,
+    22,
     17,
     11
    ]
@@ -2958,11 +3554,11 @@
    "roster_id": 3,
    "team": "Be Safe, Get Jaxcinated",
    "spent": 152,
-   "spent_in_log": 151,
-   "log_matches": false,
+   "spent_in_log": 152,
+   "log_matches": true,
    "remaining": 48,
-   "n_claims": 22,
-   "n_wins": 8,
+   "n_claims": 27,
+   "n_wins": 9,
    "biggest_win": {
     "name": "Joe Milton",
     "bid": 39
@@ -2973,6 +3569,7 @@
     22,
     10,
     9,
+    8,
     5
    ]
   },
@@ -2980,11 +3577,11 @@
    "roster_id": 4,
    "team": "City of Champyinz",
    "spent": 141,
-   "spent_in_log": 109,
-   "log_matches": false,
+   "spent_in_log": 141,
+   "log_matches": true,
    "remaining": 59,
-   "n_claims": 10,
-   "n_wins": 7,
+   "n_claims": 11,
+   "n_wins": 8,
    "biggest_win": {
     "name": "Tyler Shough",
     "bid": 65
@@ -2996,37 +3593,17 @@
    ]
   },
   {
-   "roster_id": 2,
-   "team": "Amateur Hour",
-   "spent": 119,
-   "spent_in_log": 112,
-   "log_matches": false,
-   "remaining": 81,
-   "n_claims": 11,
-   "n_wins": 6,
-   "biggest_win": {
-    "name": "Jaylen Wright",
-    "bid": 53
-   },
-   "usual_bid": 3,
-   "usual_how": "bid $3 5 times",
-   "repeated": [
-    7,
-    3
-   ]
-  },
-  {
    "roster_id": 6,
    "team": "ScampDaddy",
-   "spent": 93,
-   "spent_in_log": 92,
-   "log_matches": false,
-   "remaining": 107,
-   "n_claims": 17,
-   "n_wins": 9,
+   "spent": 138,
+   "spent_in_log": 138,
+   "log_matches": true,
+   "remaining": 62,
+   "n_claims": 20,
+   "n_wins": 11,
    "biggest_win": {
-    "name": "J.J. McCarthy",
-    "bid": 26
+    "name": "Anthony Richardson Sr.",
+    "bid": 45
    },
    "usual_bid": 11,
    "usual_how": "bid $11 4 times",
@@ -3034,18 +3611,19 @@
     26,
     16,
     11,
-    6
+    6,
+    1
    ]
   },
   {
    "roster_id": 12,
    "team": "Baker\u2019s Dozen",
-   "spent": 51,
-   "spent_in_log": 51,
+   "spent": 54,
+   "spent_in_log": 54,
    "log_matches": true,
-   "remaining": 149,
-   "n_claims": 8,
-   "n_wins": 4,
+   "remaining": 146,
+   "n_claims": 9,
+   "n_wins": 5,
    "biggest_win": {
     "name": "Tutu Atwell",
     "bid": 37
@@ -3063,13 +3641,13 @@
    "spent_in_log": 10,
    "log_matches": true,
    "remaining": 190,
-   "n_claims": 12,
-   "n_wins": 7,
+   "n_claims": 15,
+   "n_wins": 8,
    "biggest_win": {
     "name": "Joe Mixon",
     "bid": 10
    },
-   "usual_bid": 0,
+   "usual_bid": 0.0,
    "usual_how": "median winning bid",
    "repeated": []
   },
@@ -3100,6 +3678,42 @@
    "winner": "ValKilmersComeback",
    "n_bidders": 3,
    "next_best": 11
+  },
+  {
+   "processed": "Thu Nov 19 2:01 AM",
+   "run": 29917921,
+   "name": "Seth McGowan",
+   "pos": "RB",
+   "result": "lost",
+   "my_bid": 14,
+   "winning_bid": 30,
+   "winner": "Girthenheimer",
+   "n_bidders": 4,
+   "reason": "This player was claimed by another owner."
+  },
+  {
+   "processed": "Thu Nov 19 2:01 AM",
+   "run": 29917921,
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "result": "won",
+   "my_bid": 22,
+   "winning_bid": 22,
+   "winner": "ValKilmersComeback",
+   "n_bidders": 3,
+   "next_best": 8
+  },
+  {
+   "processed": "Thu Nov 19 2:01 AM",
+   "run": 29917921,
+   "name": "DAL DEF",
+   "pos": "DEF",
+   "result": "lost",
+   "my_bid": 2,
+   "winning_bid": null,
+   "winner": null,
+   "n_bidders": 1,
+   "reason": "Unfortunately, your roster will have too many players after this transaction."
   },
   {
    "processed": "Thu Nov 12 2:01 AM",
@@ -3247,10 +3861,10 @@
   }
  ],
  "latest": {
-  "run": 29950982,
-  "processed": "Sat Dec 12 1:02 AM",
-  "processed_utc": "2026-12-12T07:02:00Z",
-  "n_claims_league": 1,
+  "run": 29958241,
+  "processed": "Thu Dec 17 2:01 AM",
+  "processed_utc": "2026-12-17T08:01:00Z",
+  "n_claims_league": 15,
   "bids": []
  },
  "latest_mine": {
@@ -3272,8 +3886,8 @@
   ]
  },
  "budget_total": 200,
- "n_runs": 20,
- "ids_total": 174,
+ "n_runs": 23,
+ "ids_total": 190,
  "ids_unresolved": [],
  "note": "Losing bids come from Sleeper's failed-claim records. A failed claim above the winning bid failed for another reason (roster limit, budget, an earlier claim), so it is not read as an outbid. Failure reasons are only recorded from October 2026 on."
 }

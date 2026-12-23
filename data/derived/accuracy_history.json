@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-22T18:26:05Z",
+ "generated_at_utc": "2026-12-23T17:44:24Z",
  "weeks": [
   {
    "week": 1,
@@ -2223,18 +2223,18 @@
      "spearman": 0.735
     },
     "preseason": {
-     "n": 179,
+     "n": 180,
      "mae": 7.65,
-     "bias": -0.52,
-     "spearman": 0.274
+     "bias": -0.57,
+     "spearman": 0.273
     },
     "naive": {
-     "n": 183,
-     "mae": 7.4,
-     "bias": -1.01,
-     "spearman": 0.384
+     "n": 184,
+     "mae": 7.42,
+     "bias": -1.07,
+     "spearman": 0.378
     },
-    "n_players": 183,
+    "n_players": 184,
     "sleeper_from_snapshot": 181
    },
    "waiver": {
@@ -2270,16 +2270,16 @@
     },
     "preseason": {
      "n_teams": 12,
-     "avg_points": 94.29,
-     "pct_of_optimal": 74.0,
-     "vs_manager": -19.21,
+     "avg_points": 93.13,
+     "pct_of_optimal": 73.0,
+     "vs_manager": -20.37,
      "beat_manager": 1
     },
     "naive": {
      "n_teams": 12,
-     "avg_points": 106.2,
-     "pct_of_optimal": 83.3,
-     "vs_manager": -7.3,
+     "avg_points": 105.04,
+     "pct_of_optimal": 82.4,
+     "vs_manager": -8.46,
      "beat_manager": 1
     },
     "manager": {
@@ -2355,8 +2355,8 @@
      "actual": 96.11,
      "optimal": 96.11,
      "sleeper": 95.31,
-     "preseason": 78.66,
-     "naive": 79.66
+     "preseason": 64.76,
+     "naive": 65.76
     },
     {
      "roster_id": 8,
@@ -2434,92 +2434,1312 @@
     "posthoc_drift_mae": 0.17,
     "posthoc_drift_n": 863
    }
+  },
+  {
+   "week": 11,
+   "started": {
+    "sleeper": {
+     "n": 96,
+     "mae": 5.4,
+     "bias": -0.13,
+     "spearman": 0.561
+    },
+    "preseason": {
+     "n": 96,
+     "mae": 5.46,
+     "bias": 1.41,
+     "spearman": 0.509
+    },
+    "naive": {
+     "n": 96,
+     "mae": 5.55,
+     "bias": -0.29,
+     "spearman": 0.493
+    },
+    "n_players": 96,
+    "sleeper_from_snapshot": 96
+   },
+   "rostered": {
+    "sleeper": {
+     "n": 179,
+     "mae": 4.2,
+     "bias": 0.02,
+     "spearman": 0.774
+    },
+    "preseason": {
+     "n": 178,
+     "mae": 6.57,
+     "bias": -1.55,
+     "spearman": 0.319
+    },
+    "naive": {
+     "n": 182,
+     "mae": 6.53,
+     "bias": -2.24,
+     "spearman": 0.368
+    },
+    "n_players": 182,
+    "sleeper_from_snapshot": 179
+   },
+   "waiver": {
+    "sleeper": {
+     "n": 40,
+     "mae": 4.05,
+     "bias": -2.12,
+     "spearman": 0.205
+    },
+    "preseason": {
+     "n": 39,
+     "mae": 4.02,
+     "bias": -2.27,
+     "spearman": 0.169
+    },
+    "naive": {
+     "n": 40,
+     "mae": 3.52,
+     "bias": -1.02,
+     "spearman": 0.441
+    },
+    "n_players": 40,
+    "sleeper_from_snapshot": 40
+   },
+   "waiver_cut": 5.0,
+   "lineups": {
+    "sleeper": {
+     "n_teams": 12,
+     "avg_points": 101.52,
+     "pct_of_optimal": 92.6,
+     "vs_manager": 3.67,
+     "beat_manager": 6
+    },
+    "preseason": {
+     "n_teams": 12,
+     "avg_points": 79.0,
+     "pct_of_optimal": 72.0,
+     "vs_manager": -18.85,
+     "beat_manager": 3
+    },
+    "naive": {
+     "n_teams": 12,
+     "avg_points": 80.78,
+     "pct_of_optimal": 73.7,
+     "vs_manager": -17.07,
+     "beat_manager": 2
+    },
+    "manager": {
+     "avg_points": 97.85,
+     "pct_of_optimal": 89.2
+    }
+   },
+   "lineup_rows": [
+    {
+     "roster_id": 1,
+     "team": "tacocats",
+     "is_mine": false,
+     "actual": 113.85,
+     "optimal": 148.05,
+     "sleeper": 130.8,
+     "preseason": 135.05,
+     "naive": 115.25
+    },
+    {
+     "roster_id": 2,
+     "team": "Amateur Hour",
+     "is_mine": false,
+     "actual": 109.52,
+     "optimal": 124.08,
+     "sleeper": 109.52,
+     "preseason": 50.5,
+     "naive": 55.4
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "is_mine": false,
+     "actual": 114.5,
+     "optimal": 118.5,
+     "sleeper": 114.5,
+     "preseason": 94.2,
+     "naive": 74.4
+    },
+    {
+     "roster_id": 4,
+     "team": "City of Champyinz",
+     "is_mine": false,
+     "actual": 79.08,
+     "optimal": 90.14,
+     "sleeper": 88.24,
+     "preseason": 50.78,
+     "naive": 80.98
+    },
+    {
+     "roster_id": 5,
+     "team": "Eazy E Squad",
+     "is_mine": false,
+     "actual": 95.04,
+     "optimal": 106.74,
+     "sleeper": 100.24,
+     "preseason": 103.94,
+     "naive": 92.74
+    },
+    {
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "is_mine": false,
+     "actual": 68.2,
+     "optimal": 97.92,
+     "sleeper": 80.4,
+     "preseason": 61.5,
+     "naive": 66.6
+    },
+    {
+     "roster_id": 7,
+     "team": "Cheeky Nando\u2019s",
+     "is_mine": false,
+     "actual": 117.7,
+     "optimal": 121.1,
+     "sleeper": 117.7,
+     "preseason": 105.5,
+     "naive": 105.5
+    },
+    {
+     "roster_id": 8,
+     "team": "ValKilmersComeback",
+     "is_mine": true,
+     "actual": 58.91,
+     "optimal": 68.71,
+     "sleeper": 60.36,
+     "preseason": 35.01,
+     "naive": 36.61
+    },
+    {
+     "roster_id": 9,
+     "team": "Girthenheimer",
+     "is_mine": false,
+     "actual": 88.99,
+     "optimal": 102.89,
+     "sleeper": 96.86,
+     "preseason": 89.76,
+     "naive": 81.41
+    },
+    {
+     "roster_id": 10,
+     "team": "Derrelick my Balls",
+     "is_mine": false,
+     "actual": 92.46,
+     "optimal": 95.46,
+     "sleeper": 88.46,
+     "preseason": 72.76,
+     "naive": 67.16
+    },
+    {
+     "roster_id": 11,
+     "team": "RafiBomb",
+     "is_mine": false,
+     "actual": 122.46,
+     "optimal": 122.46,
+     "sleeper": 119.66,
+     "preseason": 79.16,
+     "naive": 86.86
+    },
+    {
+     "roster_id": 12,
+     "team": "Baker\u2019s Dozen",
+     "is_mine": false,
+     "actual": 113.5,
+     "optimal": 119.8,
+     "sleeper": 111.5,
+     "preseason": 69.9,
+     "naive": 106.5
+    }
+   ],
+   "mine": {
+    "roster_id": 8,
+    "team": "ValKilmersComeback",
+    "is_mine": true,
+    "actual": 58.91,
+    "optimal": 68.71,
+    "sleeper": 60.36,
+    "preseason": 35.01,
+    "naive": 36.61
+   },
+   "def_bias": {
+    "n": 26,
+    "bias": 0.87,
+    "mae": 4.3,
+    "unprojected_pts": 1.75,
+    "note": "unprojected_pts = points from 3-and-outs and 4th-down stops, which Sleeper scores but never projects",
+    "started_n": 12,
+    "started_bias": 3.04
+   },
+   "coverage": {
+    "starters_with_snapshot": 96,
+    "starters": 96,
+    "posthoc_drift_mae": 0.31,
+    "posthoc_drift_n": 871
+   }
+  },
+  {
+   "week": 12,
+   "started": {
+    "sleeper": {
+     "n": 96,
+     "mae": 6.46,
+     "bias": 0.7,
+     "spearman": 0.429
+    },
+    "preseason": {
+     "n": 96,
+     "mae": 7.01,
+     "bias": 2.32,
+     "spearman": 0.206
+    },
+    "naive": {
+     "n": 96,
+     "mae": 6.93,
+     "bias": 0.84,
+     "spearman": 0.365
+    },
+    "n_players": 96,
+    "sleeper_from_snapshot": 75
+   },
+   "rostered": {
+    "sleeper": {
+     "n": 181,
+     "mae": 5.12,
+     "bias": 0.35,
+     "spearman": 0.646
+    },
+    "preseason": {
+     "n": 176,
+     "mae": 7.06,
+     "bias": -0.12,
+     "spearman": 0.207
+    },
+    "naive": {
+     "n": 181,
+     "mae": 6.54,
+     "bias": -0.75,
+     "spearman": 0.418
+    },
+    "n_players": 181,
+    "sleeper_from_snapshot": 144
+   },
+   "waiver": {
+    "sleeper": {
+     "n": 62,
+     "mae": 4.54,
+     "bias": -0.04,
+     "spearman": 0.375
+    },
+    "preseason": {
+     "n": 58,
+     "mae": 3.83,
+     "bias": -0.43,
+     "spearman": 0.532
+    },
+    "naive": {
+     "n": 62,
+     "mae": 5.33,
+     "bias": 2.12,
+     "spearman": 0.076
+    },
+    "n_players": 62,
+    "sleeper_from_snapshot": 55
+   },
+   "waiver_cut": 5.0,
+   "lineups": {
+    "sleeper": {
+     "n_teams": 12,
+     "avg_points": 109.86,
+     "pct_of_optimal": 87.9,
+     "vs_manager": 2.18,
+     "beat_manager": 6
+    },
+    "preseason": {
+     "n_teams": 12,
+     "avg_points": 88.9,
+     "pct_of_optimal": 71.1,
+     "vs_manager": -18.78,
+     "beat_manager": 1
+    },
+    "naive": {
+     "n_teams": 12,
+     "avg_points": 98.65,
+     "pct_of_optimal": 78.9,
+     "vs_manager": -9.03,
+     "beat_manager": 2
+    },
+    "manager": {
+     "avg_points": 107.68,
+     "pct_of_optimal": 86.1
+    }
+   },
+   "lineup_rows": [
+    {
+     "roster_id": 1,
+     "team": "tacocats",
+     "is_mine": false,
+     "actual": 107.3,
+     "optimal": 121.85,
+     "sleeper": 108.6,
+     "preseason": 99.65,
+     "naive": 100.95
+    },
+    {
+     "roster_id": 2,
+     "team": "Amateur Hour",
+     "is_mine": false,
+     "actual": 105.76,
+     "optimal": 124.82,
+     "sleeper": 119.72,
+     "preseason": 57.4,
+     "naive": 75.0
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "is_mine": false,
+     "actual": 133.12,
+     "optimal": 160.02,
+     "sleeper": 133.12,
+     "preseason": 113.2,
+     "naive": 125.42
+    },
+    {
+     "roster_id": 4,
+     "team": "City of Champyinz",
+     "is_mine": false,
+     "actual": 112.32,
+     "optimal": 123.82,
+     "sleeper": 117.12,
+     "preseason": 65.52,
+     "naive": 110.82
+    },
+    {
+     "roster_id": 5,
+     "team": "Eazy E Squad",
+     "is_mine": false,
+     "actual": 56.62,
+     "optimal": 95.27,
+     "sleeper": 59.62,
+     "preseason": 59.62,
+     "naive": 89.02
+    },
+    {
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "is_mine": false,
+     "actual": 83.64,
+     "optimal": 93.12,
+     "sleeper": 83.64,
+     "preseason": 71.2,
+     "naive": 83.64
+    },
+    {
+     "roster_id": 7,
+     "team": "Cheeky Nando\u2019s",
+     "is_mine": false,
+     "actual": 134.84,
+     "optimal": 149.04,
+     "sleeper": 142.34,
+     "preseason": 134.84,
+     "naive": 97.34
+    },
+    {
+     "roster_id": 8,
+     "team": "ValKilmersComeback",
+     "is_mine": true,
+     "actual": 62.24,
+     "optimal": 64.24,
+     "sleeper": 44.04,
+     "preseason": 49.34,
+     "naive": 44.64
+    },
+    {
+     "roster_id": 9,
+     "team": "Girthenheimer",
+     "is_mine": false,
+     "actual": 111.4,
+     "optimal": 114.05,
+     "sleeper": 111.4,
+     "preseason": 101.5,
+     "naive": 74.2
+    },
+    {
+     "roster_id": 10,
+     "team": "Derrelick my Balls",
+     "is_mine": false,
+     "actual": 120.56,
+     "optimal": 167.24,
+     "sleeper": 141.04,
+     "preseason": 111.16,
+     "naive": 141.04
+    },
+    {
+     "roster_id": 11,
+     "team": "RafiBomb",
+     "is_mine": false,
+     "actual": 145.02,
+     "optimal": 162.96,
+     "sleeper": 139.52,
+     "preseason": 123.32,
+     "naive": 131.52
+    },
+    {
+     "roster_id": 12,
+     "team": "Baker\u2019s Dozen",
+     "is_mine": false,
+     "actual": 119.34,
+     "optimal": 123.54,
+     "sleeper": 118.14,
+     "preseason": 80.1,
+     "naive": 110.24
+    }
+   ],
+   "mine": {
+    "roster_id": 8,
+    "team": "ValKilmersComeback",
+    "is_mine": true,
+    "actual": 62.24,
+    "optimal": 64.24,
+    "sleeper": 44.04,
+    "preseason": 49.34,
+    "naive": 44.64
+   },
+   "def_bias": {
+    "n": 32,
+    "bias": 2.63,
+    "mae": 4.59,
+    "unprojected_pts": 1.91,
+    "note": "unprojected_pts = points from 3-and-outs and 4th-down stops, which Sleeper scores but never projects",
+    "started_n": 12,
+    "started_bias": 2.14
+   },
+   "coverage": {
+    "starters_with_snapshot": 75,
+    "starters": 96,
+    "posthoc_drift_mae": 0.19,
+    "posthoc_drift_n": 719
+   }
+  },
+  {
+   "week": 13,
+   "started": {
+    "sleeper": {
+     "n": 96,
+     "mae": 5.8,
+     "bias": 0.5,
+     "spearman": 0.505
+    },
+    "preseason": {
+     "n": 95,
+     "mae": 6.43,
+     "bias": 1.81,
+     "spearman": 0.267
+    },
+    "naive": {
+     "n": 96,
+     "mae": 6.96,
+     "bias": -0.06,
+     "spearman": 0.26
+    },
+    "n_players": 96,
+    "sleeper_from_snapshot": 96
+   },
+   "rostered": {
+    "sleeper": {
+     "n": 182,
+     "mae": 4.71,
+     "bias": -0.29,
+     "spearman": 0.686
+    },
+    "preseason": {
+     "n": 178,
+     "mae": 7.04,
+     "bias": -1.7,
+     "spearman": 0.202
+    },
+    "naive": {
+     "n": 184,
+     "mae": 6.94,
+     "bias": -2.29,
+     "spearman": 0.322
+    },
+    "n_players": 184,
+    "sleeper_from_snapshot": 182
+   },
+   "waiver": {
+    "sleeper": {
+     "n": 47,
+     "mae": 4.64,
+     "bias": 0.35,
+     "spearman": 0.356
+    },
+    "preseason": {
+     "n": 45,
+     "mae": 4.53,
+     "bias": -0.74,
+     "spearman": 0.35
+    },
+    "naive": {
+     "n": 47,
+     "mae": 5.71,
+     "bias": 2.36,
+     "spearman": -0.039
+    },
+    "n_players": 47,
+    "sleeper_from_snapshot": 47
+   },
+   "waiver_cut": 5.0,
+   "lineups": {
+    "sleeper": {
+     "n_teams": 12,
+     "avg_points": 97.7,
+     "pct_of_optimal": 87.2,
+     "vs_manager": -3.58,
+     "beat_manager": 3
+    },
+    "preseason": {
+     "n_teams": 12,
+     "avg_points": 79.74,
+     "pct_of_optimal": 71.2,
+     "vs_manager": -21.54,
+     "beat_manager": 1
+    },
+    "naive": {
+     "n_teams": 12,
+     "avg_points": 80.27,
+     "pct_of_optimal": 71.7,
+     "vs_manager": -21.01,
+     "beat_manager": 1
+    },
+    "manager": {
+     "avg_points": 101.28,
+     "pct_of_optimal": 90.4
+    }
+   },
+   "lineup_rows": [
+    {
+     "roster_id": 1,
+     "team": "tacocats",
+     "is_mine": false,
+     "actual": 96.82,
+     "optimal": 106.42,
+     "sleeper": 96.82,
+     "preseason": 98.82,
+     "naive": 98.62
+    },
+    {
+     "roster_id": 2,
+     "team": "Amateur Hour",
+     "is_mine": false,
+     "actual": 138.5,
+     "optimal": 144.2,
+     "sleeper": 138.5,
+     "preseason": 82.8,
+     "naive": 93.5
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "is_mine": false,
+     "actual": 92.96,
+     "optimal": 106.16,
+     "sleeper": 90.26,
+     "preseason": 60.8,
+     "naive": 77.26
+    },
+    {
+     "roster_id": 4,
+     "team": "City of Champyinz",
+     "is_mine": false,
+     "actual": 81.11,
+     "optimal": 92.11,
+     "sleeper": 87.41,
+     "preseason": 67.56,
+     "naive": 64.15
+    },
+    {
+     "roster_id": 5,
+     "team": "Eazy E Squad",
+     "is_mine": false,
+     "actual": 107.66,
+     "optimal": 112.06,
+     "sleeper": 99.1,
+     "preseason": 95.16,
+     "naive": 71.36
+    },
+    {
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "is_mine": false,
+     "actual": 119.48,
+     "optimal": 138.48,
+     "sleeper": 109.28,
+     "preseason": 85.8,
+     "naive": 109.28
+    },
+    {
+     "roster_id": 7,
+     "team": "Cheeky Nando\u2019s",
+     "is_mine": false,
+     "actual": 75.34,
+     "optimal": 85.14,
+     "sleeper": 75.34,
+     "preseason": 66.14,
+     "naive": 66.14
+    },
+    {
+     "roster_id": 8,
+     "team": "ValKilmersComeback",
+     "is_mine": true,
+     "actual": 109.28,
+     "optimal": 112.78,
+     "sleeper": 93.88,
+     "preseason": 71.38,
+     "naive": 61.68
+    },
+    {
+     "roster_id": 9,
+     "team": "Girthenheimer",
+     "is_mine": false,
+     "actual": 121.66,
+     "optimal": 150.01,
+     "sleeper": 123.68,
+     "preseason": 121.66,
+     "naive": 110.56
+    },
+    {
+     "roster_id": 10,
+     "team": "Derrelick my Balls",
+     "is_mine": false,
+     "actual": 63.67,
+     "optimal": 73.65,
+     "sleeper": 68.17,
+     "preseason": 40.9,
+     "naive": 33.32
+    },
+    {
+     "roster_id": 11,
+     "team": "RafiBomb",
+     "is_mine": false,
+     "actual": 92.22,
+     "optimal": 105.2,
+     "sleeper": 81.92,
+     "preseason": 80.02,
+     "naive": 69.32
+    },
+    {
+     "roster_id": 12,
+     "team": "Baker\u2019s Dozen",
+     "is_mine": false,
+     "actual": 116.62,
+     "optimal": 118.04,
+     "sleeper": 108.02,
+     "preseason": 85.84,
+     "naive": 108.02
+    }
+   ],
+   "mine": {
+    "roster_id": 8,
+    "team": "ValKilmersComeback",
+    "is_mine": true,
+    "actual": 109.28,
+    "optimal": 112.78,
+    "sleeper": 93.88,
+    "preseason": 71.38,
+    "naive": 61.68
+   },
+   "def_bias": {
+    "n": 28,
+    "bias": 0.02,
+    "mae": 3.52,
+    "unprojected_pts": 1.54,
+    "note": "unprojected_pts = points from 3-and-outs and 4th-down stops, which Sleeper scores but never projects",
+    "started_n": 12,
+    "started_bias": 1.44
+   },
+   "coverage": {
+    "starters_with_snapshot": 96,
+    "starters": 96,
+    "posthoc_drift_mae": 0.24,
+    "posthoc_drift_n": 873
+   }
+  },
+  {
+   "week": 14,
+   "started": {
+    "sleeper": {
+     "n": 96,
+     "mae": 5.85,
+     "bias": 1.3,
+     "spearman": 0.479
+    },
+    "preseason": {
+     "n": 94,
+     "mae": 6.71,
+     "bias": 2.32,
+     "spearman": 0.216
+    },
+    "naive": {
+     "n": 96,
+     "mae": 6.82,
+     "bias": 0.55,
+     "spearman": 0.319
+    },
+    "n_players": 96,
+    "sleeper_from_snapshot": 89
+   },
+   "rostered": {
+    "sleeper": {
+     "n": 181,
+     "mae": 4.81,
+     "bias": 0.54,
+     "spearman": 0.647
+    },
+    "preseason": {
+     "n": 173,
+     "mae": 6.86,
+     "bias": -0.61,
+     "spearman": 0.159
+    },
+    "naive": {
+     "n": 181,
+     "mae": 6.62,
+     "bias": -1.1,
+     "spearman": 0.331
+    },
+    "n_players": 181,
+    "sleeper_from_snapshot": 168
+   },
+   "waiver": {
+    "sleeper": {
+     "n": 59,
+     "mae": 6.27,
+     "bias": 2.0,
+     "spearman": 0.427
+    },
+    "preseason": {
+     "n": 57,
+     "mae": 6.28,
+     "bias": 1.45,
+     "spearman": 0.378
+    },
+    "naive": {
+     "n": 59,
+     "mae": 6.97,
+     "bias": 3.65,
+     "spearman": 0.084
+    },
+    "n_players": 59,
+    "sleeper_from_snapshot": 55
+   },
+   "waiver_cut": 5.0,
+   "lineups": {
+    "sleeper": {
+     "n_teams": 12,
+     "avg_points": 101.94,
+     "pct_of_optimal": 86.7,
+     "vs_manager": -3.58,
+     "beat_manager": 2
+    },
+    "preseason": {
+     "n_teams": 12,
+     "avg_points": 80.39,
+     "pct_of_optimal": 68.4,
+     "vs_manager": -25.12,
+     "beat_manager": 1
+    },
+    "naive": {
+     "n_teams": 12,
+     "avg_points": 90.92,
+     "pct_of_optimal": 77.4,
+     "vs_manager": -14.59,
+     "beat_manager": 0
+    },
+    "manager": {
+     "avg_points": 105.51,
+     "pct_of_optimal": 89.8
+    }
+   },
+   "lineup_rows": [
+    {
+     "roster_id": 1,
+     "team": "tacocats",
+     "is_mine": false,
+     "actual": 98.28,
+     "optimal": 108.28,
+     "sleeper": 90.38,
+     "preseason": 100.48,
+     "naive": 86.68
+    },
+    {
+     "roster_id": 2,
+     "team": "Amateur Hour",
+     "is_mine": false,
+     "actual": 91.94,
+     "optimal": 99.49,
+     "sleeper": 72.54,
+     "preseason": 44.1,
+     "naive": 55.0
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "is_mine": false,
+     "actual": 159.98,
+     "optimal": 165.68,
+     "sleeper": 165.68,
+     "preseason": 113.1,
+     "naive": 154.08
+    },
+    {
+     "roster_id": 4,
+     "team": "City of Champyinz",
+     "is_mine": false,
+     "actual": 69.84,
+     "optimal": 102.29,
+     "sleeper": 64.94,
+     "preseason": 50.74,
+     "naive": 34.55
+    },
+    {
+     "roster_id": 5,
+     "team": "Eazy E Squad",
+     "is_mine": false,
+     "actual": 66.65,
+     "optimal": 84.05,
+     "sleeper": 83.85,
+     "preseason": 40.8,
+     "naive": 66.65
+    },
+    {
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "is_mine": false,
+     "actual": 100.04,
+     "optimal": 105.39,
+     "sleeper": 100.04,
+     "preseason": 67.0,
+     "naive": 83.24
+    },
+    {
+     "roster_id": 7,
+     "team": "Cheeky Nando\u2019s",
+     "is_mine": false,
+     "actual": 90.98,
+     "optimal": 99.18,
+     "sleeper": 80.88,
+     "preseason": 57.88,
+     "naive": 57.88
+    },
+    {
+     "roster_id": 8,
+     "team": "ValKilmersComeback",
+     "is_mine": true,
+     "actual": 139.49,
+     "optimal": 150.34,
+     "sleeper": 122.39,
+     "preseason": 107.84,
+     "naive": 128.64
+    },
+    {
+     "roster_id": 9,
+     "team": "Girthenheimer",
+     "is_mine": false,
+     "actual": 113.08,
+     "optimal": 125.13,
+     "sleeper": 113.08,
+     "preseason": 103.88,
+     "naive": 99.98
+    },
+    {
+     "roster_id": 10,
+     "team": "Derrelick my Balls",
+     "is_mine": false,
+     "actual": 94.26,
+     "optimal": 105.12,
+     "sleeper": 94.26,
+     "preseason": 85.82,
+     "naive": 94.26
+    },
+    {
+     "roster_id": 11,
+     "team": "RafiBomb",
+     "is_mine": false,
+     "actual": 144.84,
+     "optimal": 157.38,
+     "sleeper": 138.44,
+     "preseason": 118.24,
+     "naive": 138.44
+    },
+    {
+     "roster_id": 12,
+     "team": "Baker\u2019s Dozen",
+     "is_mine": false,
+     "actual": 96.74,
+     "optimal": 107.84,
+     "sleeper": 96.74,
+     "preseason": 74.84,
+     "naive": 91.7
+    }
+   ],
+   "mine": {
+    "roster_id": 8,
+    "team": "ValKilmersComeback",
+    "is_mine": true,
+    "actual": 139.49,
+    "optimal": 150.34,
+    "sleeper": 122.39,
+    "preseason": 107.84,
+    "naive": 128.64
+   },
+   "def_bias": {
+    "n": 30,
+    "bias": 0.64,
+    "mae": 4.39,
+    "unprojected_pts": 1.7,
+    "note": "unprojected_pts = points from 3-and-outs and 4th-down stops, which Sleeper scores but never projects",
+    "started_n": 12,
+    "started_bias": 0.07
+   },
+   "coverage": {
+    "starters_with_snapshot": 89,
+    "starters": 96,
+    "posthoc_drift_mae": 0.29,
+    "posthoc_drift_n": 821
+   }
+  },
+  {
+   "week": 15,
+   "started": {
+    "sleeper": {
+     "n": 96,
+     "mae": 6.02,
+     "bias": 0.42,
+     "spearman": 0.408
+    },
+    "preseason": {
+     "n": 95,
+     "mae": 7.1,
+     "bias": 2.47,
+     "spearman": 0.182
+    },
+    "naive": {
+     "n": 96,
+     "mae": 6.54,
+     "bias": 0.42,
+     "spearman": 0.294
+    },
+    "n_players": 96,
+    "sleeper_from_snapshot": 91
+   },
+   "rostered": {
+    "sleeper": {
+     "n": 180,
+     "mae": 4.6,
+     "bias": 0.17,
+     "spearman": 0.671
+    },
+    "preseason": {
+     "n": 173,
+     "mae": 6.83,
+     "bias": -0.35,
+     "spearman": 0.217
+    },
+    "naive": {
+     "n": 180,
+     "mae": 6.0,
+     "bias": -0.62,
+     "spearman": 0.417
+    },
+    "n_players": 180,
+    "sleeper_from_snapshot": 169
+   },
+   "waiver": {
+    "sleeper": {
+     "n": 65,
+     "mae": 5.09,
+     "bias": 1.15,
+     "spearman": 0.375
+    },
+    "preseason": {
+     "n": 60,
+     "mae": 4.94,
+     "bias": 0.92,
+     "spearman": 0.337
+    },
+    "naive": {
+     "n": 65,
+     "mae": 5.71,
+     "bias": 3.01,
+     "spearman": 0.173
+    },
+    "n_players": 65,
+    "sleeper_from_snapshot": 62
+   },
+   "waiver_cut": 5.0,
+   "lineups": {
+    "sleeper": {
+     "n_teams": 12,
+     "avg_points": 107.13,
+     "pct_of_optimal": 87.6,
+     "vs_manager": 0.05,
+     "beat_manager": 4
+    },
+    "preseason": {
+     "n_teams": 12,
+     "avg_points": 80.75,
+     "pct_of_optimal": 66.0,
+     "vs_manager": -26.33,
+     "beat_manager": 0
+    },
+    "naive": {
+     "n_teams": 12,
+     "avg_points": 98.52,
+     "pct_of_optimal": 80.6,
+     "vs_manager": -8.56,
+     "beat_manager": 4
+    },
+    "manager": {
+     "avg_points": 107.08,
+     "pct_of_optimal": 87.6
+    }
+   },
+   "lineup_rows": [
+    {
+     "roster_id": 1,
+     "team": "tacocats",
+     "is_mine": false,
+     "actual": 133.38,
+     "optimal": 148.23,
+     "sleeper": 133.38,
+     "preseason": 118.18,
+     "naive": 112.38
+    },
+    {
+     "roster_id": 2,
+     "team": "Amateur Hour",
+     "is_mine": false,
+     "actual": 141.86,
+     "optimal": 153.06,
+     "sleeper": 141.86,
+     "preseason": 71.8,
+     "naive": 101.8
+    },
+    {
+     "roster_id": 3,
+     "team": "Be Safe, Get Jaxcinated",
+     "is_mine": false,
+     "actual": 146.7,
+     "optimal": 152.7,
+     "sleeper": 140.2,
+     "preseason": 91.6,
+     "naive": 136.7
+    },
+    {
+     "roster_id": 4,
+     "team": "City of Champyinz",
+     "is_mine": false,
+     "actual": 69.13,
+     "optimal": 74.73,
+     "sleeper": 59.73,
+     "preseason": 50.88,
+     "naive": 48.4
+    },
+    {
+     "roster_id": 5,
+     "team": "Eazy E Squad",
+     "is_mine": false,
+     "actual": 56.0,
+     "optimal": 63.7,
+     "sleeper": 56.0,
+     "preseason": 48.1,
+     "naive": 59.9
+    },
+    {
+     "roster_id": 6,
+     "team": "ScampDaddy",
+     "is_mine": false,
+     "actual": 93.4,
+     "optimal": 128.58,
+     "sleeper": 98.98,
+     "preseason": 73.5,
+     "naive": 98.98
+    },
+    {
+     "roster_id": 7,
+     "team": "Cheeky Nando\u2019s",
+     "is_mine": false,
+     "actual": 128.28,
+     "optimal": 139.58,
+     "sleeper": 123.98,
+     "preseason": 112.48,
+     "naive": 112.48
+    },
+    {
+     "roster_id": 8,
+     "team": "ValKilmersComeback",
+     "is_mine": true,
+     "actual": 97.14,
+     "optimal": 113.74,
+     "sleeper": 84.94,
+     "preseason": 83.14,
+     "naive": 85.14
+    },
+    {
+     "roster_id": 9,
+     "team": "Girthenheimer",
+     "is_mine": false,
+     "actual": 96.44,
+     "optimal": 111.04,
+     "sleeper": 100.44,
+     "preseason": 82.84,
+     "naive": 89.54
+    },
+    {
+     "roster_id": 10,
+     "team": "Derrelick my Balls",
+     "is_mine": false,
+     "actual": 61.11,
+     "optimal": 82.8,
+     "sleeper": 75.26,
+     "preseason": 44.76,
+     "naive": 79.7
+    },
+    {
+     "roster_id": 11,
+     "team": "RafiBomb",
+     "is_mine": false,
+     "actual": 129.0,
+     "optimal": 148.8,
+     "sleeper": 138.3,
+     "preseason": 89.58,
+     "naive": 140.6
+    },
+    {
+     "roster_id": 12,
+     "team": "Baker\u2019s Dozen",
+     "is_mine": false,
+     "actual": 132.54,
+     "optimal": 150.44,
+     "sleeper": 132.54,
+     "preseason": 102.2,
+     "naive": 116.64
+    }
+   ],
+   "mine": {
+    "roster_id": 8,
+    "team": "ValKilmersComeback",
+    "is_mine": true,
+    "actual": 97.14,
+    "optimal": 113.74,
+    "sleeper": 84.94,
+    "preseason": 83.14,
+    "naive": 85.14
+   },
+   "def_bias": {
+    "n": 32,
+    "bias": 1.54,
+    "mae": 4.02,
+    "unprojected_pts": 1.94,
+    "note": "unprojected_pts = points from 3-and-outs and 4th-down stops, which Sleeper scores but never projects",
+    "started_n": 12,
+    "started_bias": 1.29
+   },
+   "coverage": {
+    "starters_with_snapshot": 91,
+    "starters": 96,
+    "posthoc_drift_mae": 0.11,
+    "posthoc_drift_n": 824
+   }
   }
  ],
  "pooled": {
   "started": {
    "sleeper": {
-    "n": 960,
-    "mae": 6.21,
-    "bias": 0.22,
-    "weeks": 10
+    "n": 1440,
+    "mae": 6.11,
+    "bias": 0.33,
+    "weeks": 15
    },
    "preseason": {
-    "n": 947,
-    "mae": 6.35,
-    "bias": 1.75,
-    "weeks": 10
+    "n": 1423,
+    "mae": 6.41,
+    "bias": 1.86,
+    "weeks": 15
    },
    "naive": {
-    "n": 864,
-    "mae": 6.92,
-    "bias": -0.29,
-    "weeks": 9
+    "n": 1344,
+    "mae": 6.79,
+    "bias": -0.08,
+    "weeks": 14
    }
   },
   "rostered": {
    "sleeper": {
-    "n": 1812,
-    "mae": 4.8,
+    "n": 2715,
+    "mae": 4.76,
     "bias": 0.15,
-    "weeks": 10
+    "weeks": 15
    },
    "preseason": {
-    "n": 1776,
-    "mae": 6.7,
-    "bias": -0.92,
-    "weeks": 10
+    "n": 2655,
+    "mae": 6.76,
+    "bias": -0.91,
+    "weeks": 15
    },
    "naive": {
-    "n": 1637,
-    "mae": 6.92,
-    "bias": -1.71,
-    "weeks": 9
+    "n": 2546,
+    "mae": 6.78,
+    "bias": -1.6,
+    "weeks": 14
    }
   },
   "waiver": {
    "sleeper": {
-    "n": 573,
-    "mae": 4.85,
-    "bias": 0.21,
-    "weeks": 10
+    "n": 846,
+    "mae": 4.89,
+    "bias": 0.29,
+    "weeks": 15
    },
    "preseason": {
-    "n": 561,
-    "mae": 4.93,
-    "bias": 0.05,
-    "weeks": 10
+    "n": 820,
+    "mae": 4.88,
+    "bias": 0.02,
+    "weeks": 15
    },
    "naive": {
-    "n": 512,
-    "mae": 5.39,
-    "bias": 1.49,
-    "weeks": 9
+    "n": 785,
+    "mae": 5.46,
+    "bias": 1.76,
+    "weeks": 14
    }
   },
   "lineups": {
    "sleeper": {
-    "weeks": 10,
-    "avg_points": 103.99,
-    "pct_of_optimal": 88.33,
-    "vs_manager": -0.11
+    "weeks": 15,
+    "avg_points": 103.87,
+    "pct_of_optimal": 88.35,
+    "vs_manager": -0.16
    },
    "preseason": {
-    "weeks": 10,
-    "avg_points": 87.93,
-    "pct_of_optimal": 74.55,
-    "vs_manager": -16.17
+    "weeks": 15,
+    "avg_points": 85.79,
+    "pct_of_optimal": 72.88,
+    "vs_manager": -18.23
    },
    "naive": {
-    "weeks": 9,
-    "avg_points": 89.66,
-    "pct_of_optimal": 76.66,
-    "vs_manager": -13.92
+    "weeks": 14,
+    "avg_points": 89.63,
+    "pct_of_optimal": 76.52,
+    "vs_manager": -14.05
    },
    "manager": {
-    "weeks": 10,
-    "avg_points": 104.1,
-    "pct_of_optimal": 88.51,
+    "weeks": 15,
+    "avg_points": 104.03,
+    "pct_of_optimal": 88.55,
     "vs_manager": null
    }
   }
@@ -2528,7 +3748,7 @@
  "honesty": [
   "Week 1 has no pre-kickoff snapshot (the snapshot job did not exist yet), so its Sleeper baseline is the post-hoc value stored by the Wednesday pull. From week 2 the post-hoc drift metric tells us how much that matters.",
   "The naive baseline (start the highest season-average scorer) is undefined in week 1 and thin until week 4.",
-  "The waiver pool grades the projections the FAAB bids are built on: 573 player-weeks of non-rostered players Sleeper projected at 5.0+ points. A free agent is a different population from a starter (more part-time roles, more zeroes), so compare it with the other pools carefully rather than reading one MAE against the other."
+  "The waiver pool grades the projections the FAAB bids are built on: 846 player-weeks of non-rostered players Sleeper projected at 5.0+ points. A free agent is a different population from a starter (more part-time roles, more zeroes), so compare it with the other pools carefully rather than reading one MAE against the other."
  ],
  "pools": [
   "started",

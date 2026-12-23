@@ -1614,10 +1614,10 @@
    "kind": "stats",
    "season": 2025,
    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2025.csv",
-   "downloaded_at_utc": "2026-11-19T00:01:04Z",
-   "sha256": "e5e0615b3d96a3eaebfaee91e55afb4a4e7fe0caf057454177bcd7d6ad4bcfc2",
-   "bytes": 8656387,
-   "rows": 19422,
+   "downloaded_at_utc": "2026-12-23T17:44:23Z",
+   "sha256": "a188e8e99a825beb9c7a4f54b56c02cb224ecb9e9cb371f62bb85d2feb97d861",
+   "bytes": 8650419,
+   "rows": 19400,
    "columns": [
     "player_id",
     "player_name",
@@ -1775,10 +1775,10 @@
    "kind": "stats",
    "season": 2026,
    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-   "downloaded_at_utc": "2026-11-19T00:01:03Z",
-   "sha256": "c5ce7c2aa4b54caa32707bf494fe7f997b5780ddd259e09a3e8e576f65038325",
-   "bytes": 4648921,
-   "rows": 10446,
+   "downloaded_at_utc": "2026-12-23T17:44:23Z",
+   "sha256": "74bed36e0600318e48b2f6a4216e6deb900fd6ca4d403c73ae9454792c87e246",
+   "bytes": 6906563,
+   "rows": 15504,
    "columns": [
     "player_id",
     "player_name",
@@ -7373,7 +7373,7 @@
    "kind": "injuries",
    "season": 2025,
    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2025.csv",
-   "downloaded_at_utc": "2026-11-19T00:01:04Z",
+   "downloaded_at_utc": "2026-12-23T17:44:24Z",
    "sha256": "873ca1606dd575bd01152508a243ef6b3a0f8f97b90b707217e62ee8c7ceb735",
    "bytes": 696006,
    "rows": 6068,
@@ -7400,10 +7400,10 @@
    "kind": "injuries",
    "season": 2026,
    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-   "downloaded_at_utc": "2026-11-19T00:01:03Z",
-   "sha256": "a334fa75f31fbc2037981efa0c0f5a4fcf9475077820f774124087d9ebe4c8e6",
-   "bytes": 365592,
-   "rows": 3194,
+   "downloaded_at_utc": "2026-12-23T17:44:23Z",
+   "sha256": "0e8dde760efb633b50e49998a8bc0904425b441466f0e5fd484b1013f4603b46",
+   "bytes": 570660,
+   "rows": 4991,
    "columns": [
     "season",
     "season_type",
@@ -7424,6 +7424,6 @@
    ]
   }
  },
- "generated_at_utc": "2026-11-19T00:01:04Z",
+ "generated_at_utc": "2026-12-23T17:44:24Z",
  "note": "Raw files are gitignored (too large). Re-run `python engine.py histbacktest --download` to recreate them; compare sha256 here to confirm the same bytes came back."
 }

@@ -1,14 +1,37 @@
 {
  "machine": {
   "date_central": "2026-12-15",
-  "age_hours": 173.5,
+  "age_hours": 196.8,
   "my_roster": [
+   {
+    "player_id": "9753",
+    "name": "Zach Charbonnet",
+    "pos": "RB",
+    "team": "SEA",
+    "slot": "RB",
+    "injury_status": "Questionable",
+    "injury_body_part": "Concussion",
+    "injury_start_date": null,
+    "injury_notes": null,
+    "practice_participation": null,
+    "practice_description": null,
+    "news_updated": "2026-12-14",
+    "depth_chart_order": 1,
+    "history": [
+     "2026-11-11: injury notes Surgery to none",
+     "2026-11-11: news updated 1793035817305 to 1794411625681",
+     "2026-11-18: news updated 1794411625681 to 1794814535737",
+     "2026-12-04: news updated 1794814535737 to 1796361901341",
+     "2026-12-12: news updated 1796361901341 to 1797036946983",
+     "2026-12-14: news updated 1797036946983 to 1797231007998"
+    ]
+   },
    {
     "player_id": "5872",
     "name": "Deebo Samuel Sr.",
     "pos": "WR",
     "team": "SF",
-    "slot": "WR",
+    "slot": "BN",
     "injury_status": "Questionable",
     "injury_body_part": "Shoulder",
     "injury_start_date": null,
@@ -73,34 +96,11 @@
     ]
    },
    {
-    "player_id": "5846",
-    "name": "DK Metcalf",
-    "pos": "WR",
-    "team": "PIT",
-    "slot": "FLEX",
-    "injury_status": null,
-    "injury_body_part": null,
-    "injury_start_date": null,
-    "injury_notes": null,
-    "practice_participation": null,
-    "practice_description": null,
-    "news_updated": "2026-12-15",
-    "depth_chart_order": 1,
-    "history": [
-     "2026-12-04: news updated 1794846338542 to 1796331657686",
-     "2026-12-12: injury status Questionable to none",
-     "2026-12-12: injury body part Groin to none",
-     "2026-12-12: news updated 1796331657686 to 1796649050195",
-     "2026-12-14: news updated 1796649050195 to 1797098752789",
-     "2026-12-15: news updated 1797098752789 to 1797311152982"
-    ]
-   },
-   {
     "player_id": "5947",
     "name": "Jakobi Meyers",
     "pos": "WR",
     "team": "JAX",
-    "slot": "FLEX",
+    "slot": "WR",
     "injury_status": null,
     "injury_body_part": null,
     "injury_start_date": null,
@@ -146,7 +146,7 @@
     "name": "Kyle Monangai",
     "pos": "RB",
     "team": "CHI",
-    "slot": "RB",
+    "slot": "FLEX",
     "injury_status": null,
     "injury_body_part": null,
     "injury_start_date": null,
@@ -227,6 +227,29 @@
     "history": []
    },
    {
+    "player_id": "12474",
+    "name": "Woody Marks",
+    "pos": "RB",
+    "team": "HOU",
+    "slot": "FLEX",
+    "injury_status": null,
+    "injury_body_part": null,
+    "injury_start_date": null,
+    "injury_notes": null,
+    "practice_participation": null,
+    "practice_description": null,
+    "news_updated": "2026-12-14",
+    "depth_chart_order": 1,
+    "history": [
+     "2026-12-04: news updated 1795035654545 to 1796022946569",
+     "2026-12-04: depth chart order 3 to 2",
+     "2026-12-12: news updated 1796022946569 to 1796839221757",
+     "2026-12-12: depth chart order 2 to 1",
+     "2026-12-14: news updated 1796839221757 to 1797207605237",
+     "2026-12-15: news updated 1797207605237 to 1797252310014"
+    ]
+   },
+   {
     "player_id": "11579",
     "name": "Audric Estime",
     "pos": "RB",
@@ -269,6 +292,29 @@
     ]
    },
    {
+    "player_id": "5846",
+    "name": "DK Metcalf",
+    "pos": "WR",
+    "team": "PIT",
+    "slot": "BN",
+    "injury_status": null,
+    "injury_body_part": null,
+    "injury_start_date": null,
+    "injury_notes": null,
+    "practice_participation": null,
+    "practice_description": null,
+    "news_updated": "2026-12-15",
+    "depth_chart_order": 1,
+    "history": [
+     "2026-12-04: news updated 1794846338542 to 1796331657686",
+     "2026-12-12: injury status Questionable to none",
+     "2026-12-12: injury body part Groin to none",
+     "2026-12-12: news updated 1796331657686 to 1796649050195",
+     "2026-12-14: news updated 1796649050195 to 1797098752789",
+     "2026-12-15: news updated 1797098752789 to 1797311152982"
+    ]
+   },
+   {
     "player_id": "13285",
     "name": "Malachi Fields",
     "pos": "WR",
@@ -286,52 +332,6 @@
      "2026-12-12: news updated 1796056549984 to 1796663150177",
      "2026-12-14: news updated 1796663150177 to 1797230408138",
      "2026-12-15: news updated 1797230408138 to 1797274248606"
-    ]
-   },
-   {
-    "player_id": "12474",
-    "name": "Woody Marks",
-    "pos": "RB",
-    "team": "HOU",
-    "slot": "BN",
-    "injury_status": null,
-    "injury_body_part": null,
-    "injury_start_date": null,
-    "injury_notes": null,
-    "practice_participation": null,
-    "practice_description": null,
-    "news_updated": "2026-12-14",
-    "depth_chart_order": 1,
-    "history": [
-     "2026-12-04: news updated 1795035654545 to 1796022946569",
-     "2026-12-04: depth chart order 3 to 2",
-     "2026-12-12: news updated 1796022946569 to 1796839221757",
-     "2026-12-12: depth chart order 2 to 1",
-     "2026-12-14: news updated 1796839221757 to 1797207605237",
-     "2026-12-15: news updated 1797207605237 to 1797252310014"
-    ]
-   },
-   {
-    "player_id": "9753",
-    "name": "Zach Charbonnet",
-    "pos": "RB",
-    "team": "SEA",
-    "slot": "BN",
-    "injury_status": null,
-    "injury_body_part": null,
-    "injury_start_date": null,
-    "injury_notes": null,
-    "practice_participation": null,
-    "practice_description": null,
-    "news_updated": "2026-12-14",
-    "depth_chart_order": 1,
-    "history": [
-     "2026-11-11: injury notes Surgery to none",
-     "2026-11-11: news updated 1793035817305 to 1794411625681",
-     "2026-11-18: news updated 1794411625681 to 1794814535737",
-     "2026-12-04: news updated 1794814535737 to 1796361901341",
-     "2026-12-12: news updated 1796361901341 to 1797036946983",
-     "2026-12-14: news updated 1797036946983 to 1797231007998"
     ]
    }
   ],
@@ -804,6 +804,6 @@
   "source_key": "desktop-scheduled-task",
   "n_calls": 5,
   "stale": true,
-  "age_days": 41.0
+  "age_days": 41.9
  }
 }
