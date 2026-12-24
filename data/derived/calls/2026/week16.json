@@ -2,7 +2,7 @@
  "week": 16,
  "first_recorded_utc": "2026-12-23T17:44:24Z",
  "source": "live build",
- "updated_utc": "2026-12-23T20:57:09Z",
+ "updated_utc": "2026-12-24T17:32:57Z",
  "start_sit": [
   {
    "type": "start_sit",
@@ -314,5 +314,6 @@
    "alt_name": "Courtland Sutton"
   }
  ],
- "claims_rec_utc": "2026-12-23T20:57:09Z"
+ "claims_rec_utc": "2026-12-23T20:57:09Z",
+ "claims_frozen": true
 }
