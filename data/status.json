@@ -4,8 +4,8 @@
    "task": "build",
    "ok": true,
    "summary": "index.html + reports/2026/week16.html; lineup changes 1, claims 8, signals 16, accuracy weeks 15",
-   "started_utc": "2026-12-25T18:00:27Z",
-   "finished_utc": "2026-12-25T18:00:29Z",
+   "started_utc": "2026-12-25T20:43:04Z",
+   "finished_utc": "2026-12-25T20:43:06Z",
    "error": null
   },
   "pull": {
@@ -39,9 +39,9 @@
   "auto-skip": {
    "task": "auto-skip",
    "ok": true,
-   "summary": "skipped at 2026-12-25T12:00:26-06:00",
-   "started_utc": "2026-12-25T18:00:26Z",
-   "finished_utc": "2026-12-25T18:00:26Z",
+   "summary": "skipped at 2026-12-25T14:43:04-06:00",
+   "started_utc": "2026-12-25T20:43:04Z",
+   "finished_utc": "2026-12-25T20:43:04Z",
    "error": null
   },
   "usage": {
@@ -54,22 +54,6 @@
   }
  },
  "runs": [
-  {
-   "task": "build",
-   "ok": true,
-   "summary": "index.html + reports/2026/week11.html; lineup changes 1, claims 8, signals 16, accuracy weeks 10",
-   "started_utc": "2026-12-06T22:24:59Z",
-   "finished_utc": "2026-12-06T22:25:01Z",
-   "error": null
-  },
-  {
-   "task": "auto-skip",
-   "ok": true,
-   "summary": "skipped at 2026-12-06T16:51:00-06:00",
-   "started_utc": "2026-12-06T22:51:00Z",
-   "finished_utc": "2026-12-06T22:51:00Z",
-   "error": null
-  },
   {
    "task": "build",
    "ok": true,
@@ -1669,14 +1653,30 @@
    "started_utc": "2026-12-25T18:00:27Z",
    "finished_utc": "2026-12-25T18:00:29Z",
    "error": null
+  },
+  {
+   "task": "auto-skip",
+   "ok": true,
+   "summary": "skipped at 2026-12-25T14:43:04-06:00",
+   "started_utc": "2026-12-25T20:43:04Z",
+   "finished_utc": "2026-12-25T20:43:04Z",
+   "error": null
+  },
+  {
+   "task": "build",
+   "ok": true,
+   "summary": "index.html + reports/2026/week16.html; lineup changes 1, claims 8, signals 16, accuracy weeks 15",
+   "started_utc": "2026-12-25T20:43:04Z",
+   "finished_utc": "2026-12-25T20:43:06Z",
+   "error": null
   }
  ],
  "last_run": {
   "task": "build",
   "ok": true,
   "summary": "index.html + reports/2026/week16.html; lineup changes 1, claims 8, signals 16, accuracy weeks 15",
-  "started_utc": "2026-12-25T18:00:27Z",
-  "finished_utc": "2026-12-25T18:00:29Z",
+  "started_utc": "2026-12-25T20:43:04Z",
+  "finished_utc": "2026-12-25T20:43:06Z",
   "error": null
  }
 }
