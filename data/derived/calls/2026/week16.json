@@ -2,7 +2,7 @@
  "week": 16,
  "first_recorded_utc": "2026-12-23T17:44:24Z",
  "source": "live build",
- "updated_utc": "2026-12-26T04:20:25Z",
+ "updated_utc": "2026-12-26T16:46:12Z",
  "start_sit": [
   {
    "type": "start_sit",
@@ -13,28 +13,71 @@
    "alt_name": "Audric Estime",
    "expected": 8.18,
    "alt_expected": 6.66,
-   "started": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-26T04:20:25Z"
   },
   {
    "type": "start_sit",
    "kind": "close_call",
-   "player_id": "5947",
-   "name": "Jakobi Meyers",
+   "player_id": "12534",
+   "name": "Kyle Monangai",
    "alt_id": "5846",
    "alt_name": "DK Metcalf",
-   "expected": 8.03,
+   "expected": 8.85,
    "alt_expected": 7.76,
-   "started": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-26T04:20:25Z"
   },
   {
    "type": "start_sit",
    "kind": "close_call",
-   "player_id": "5947",
-   "name": "Jakobi Meyers",
+   "player_id": "12534",
+   "name": "Kyle Monangai",
    "alt_id": "5872",
    "alt_name": "Deebo Samuel Sr.",
-   "expected": 8.03,
+   "expected": 8.85,
    "alt_expected": 7.71,
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-26T04:20:25Z"
+  },
+  {
+   "type": "start_sit",
+   "kind": "close_call",
+   "player_id": "12474",
+   "name": "Woody Marks",
+   "alt_id": "5846",
+   "alt_name": "DK Metcalf",
+   "expected": 8.18,
+   "alt_expected": 7.76,
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-26T04:20:25Z"
+  },
+  {
+   "type": "start_sit",
+   "kind": "close_call",
+   "player_id": "12474",
+   "name": "Woody Marks",
+   "alt_id": "5872",
+   "alt_name": "Deebo Samuel Sr.",
+   "expected": 8.18,
+   "alt_expected": 7.71,
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-26T04:20:25Z"
+  },
+  {
+   "type": "start_sit",
+   "kind": "change",
+   "player_id": "5846",
+   "name": "DK Metcalf",
+   "alt_id": "11579",
+   "alt_name": "Audric Estime",
+   "expected": 7.77,
+   "alt_expected": 6.66,
    "started": false
   },
   {
@@ -45,51 +88,29 @@
    "alt_id": "13285",
    "alt_name": "Malachi Fields",
    "expected": 8.03,
-   "alt_expected": 6.65,
+   "alt_expected": 6.61,
    "started": false
   },
   {
    "type": "start_sit",
    "kind": "close_call",
-   "player_id": "12534",
-   "name": "Kyle Monangai",
-   "alt_id": "5846",
-   "alt_name": "DK Metcalf",
-   "expected": 8.85,
-   "alt_expected": 7.76,
+   "player_id": "5846",
+   "name": "DK Metcalf",
+   "alt_id": "11579",
+   "alt_name": "Audric Estime",
+   "expected": 7.77,
+   "alt_expected": 6.66,
    "started": false
   },
   {
    "type": "start_sit",
    "kind": "close_call",
-   "player_id": "12534",
-   "name": "Kyle Monangai",
-   "alt_id": "5872",
-   "alt_name": "Deebo Samuel Sr.",
-   "expected": 8.85,
-   "alt_expected": 7.71,
-   "started": false
-  },
-  {
-   "type": "start_sit",
-   "kind": "close_call",
-   "player_id": "12474",
-   "name": "Woody Marks",
-   "alt_id": "5846",
-   "alt_name": "DK Metcalf",
-   "expected": 8.18,
-   "alt_expected": 7.76,
-   "started": false
-  },
-  {
-   "type": "start_sit",
-   "kind": "close_call",
-   "player_id": "12474",
-   "name": "Woody Marks",
-   "alt_id": "5872",
-   "alt_name": "Deebo Samuel Sr.",
-   "expected": 8.18,
-   "alt_expected": 7.71,
+   "player_id": "5846",
+   "name": "DK Metcalf",
+   "alt_id": "13285",
+   "alt_name": "Malachi Fields",
+   "expected": 7.77,
+   "alt_expected": 6.61,
    "started": false
   }
  ],
@@ -99,22 +120,24 @@
    "player_id": "4984",
    "name": "Josh Allen",
    "expected": 25.63,
-   "started": false,
-   "frozen": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-26T04:20:25Z"
   },
   {
    "slot": "RB",
    "player_id": "9753",
    "name": "Zach Charbonnet",
    "expected": 9.37,
-   "started": false,
-   "frozen": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-26T04:20:25Z"
   },
   {
    "slot": "RB",
    "player_id": "7021",
    "name": "Rico Dowdle",
-   "expected": 8.88,
+   "expected": 8.87,
    "started": false,
    "frozen": false
   },
@@ -122,7 +145,7 @@
    "slot": "WR",
    "player_id": "11635",
    "name": "Ladd McConkey",
-   "expected": 10.83,
+   "expected": 10.9,
    "started": false,
    "frozen": false
   },
@@ -139,24 +162,27 @@
    "player_id": "12534",
    "name": "Kyle Monangai",
    "expected": 8.85,
-   "started": false,
-   "frozen": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-26T04:20:25Z"
   },
   {
    "slot": "FLEX",
    "player_id": "12474",
    "name": "Woody Marks",
    "expected": 8.18,
-   "started": false,
-   "frozen": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-26T04:20:25Z"
   },
   {
    "slot": "DEF",
    "player_id": "SEA",
    "name": "SEA DEF",
    "expected": 9.13,
-   "started": false,
-   "frozen": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-26T04:20:25Z"
   }
  ],
  "claims_freeze_utc": "2026-12-24T08:00:00Z",
