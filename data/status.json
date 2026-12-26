@@ -4,8 +4,8 @@
    "task": "build",
    "ok": true,
    "summary": "index.html + reports/2026/week16.html; lineup changes 1, claims 8, signals 16, accuracy weeks 15",
-   "started_utc": "2026-12-26T02:49:52Z",
-   "finished_utc": "2026-12-26T02:49:56Z",
+   "started_utc": "2026-12-26T04:20:25Z",
+   "finished_utc": "2026-12-26T04:20:28Z",
    "error": null
   },
   "pull": {
@@ -39,9 +39,9 @@
   "auto-skip": {
    "task": "auto-skip",
    "ok": true,
-   "summary": "skipped at 2026-12-25T20:49:52-06:00",
-   "started_utc": "2026-12-26T02:49:52Z",
-   "finished_utc": "2026-12-26T02:49:52Z",
+   "summary": "skipped at 2026-12-25T22:20:25-06:00",
+   "started_utc": "2026-12-26T04:20:25Z",
+   "finished_utc": "2026-12-26T04:20:25Z",
    "error": null
   },
   "usage": {
@@ -54,24 +54,6 @@
   }
  },
  "runs": [
-  {
-   "task": "build",
-   "ok": true,
-   "summary": "index.html + reports/2026/week11.html; lineup changes 1, claims 8, signals 16, accuracy weeks 10",
-   "started_utc": "2026-12-07T05:53:19Z",
-   "finished_utc": "2026-12-07T05:53:20Z",
-   "error": null
-  },
-  {
-   "task": "snapshot",
-   "ok": true,
-   "summary": "week 13 mon_pm: 3146 projections, 26 NFL teams already started, 2430 players still pre-kickoff",
-   "started_utc": "2026-12-08T00:19:55Z",
-   "finished_utc": "2026-12-08T00:19:56Z",
-   "error": null,
-   "week": 13,
-   "label": "mon_pm"
-  },
   {
    "task": "build",
    "ok": true,
@@ -1669,14 +1651,30 @@
    "started_utc": "2026-12-26T02:49:52Z",
    "finished_utc": "2026-12-26T02:49:56Z",
    "error": null
+  },
+  {
+   "task": "auto-skip",
+   "ok": true,
+   "summary": "skipped at 2026-12-25T22:20:25-06:00",
+   "started_utc": "2026-12-26T04:20:25Z",
+   "finished_utc": "2026-12-26T04:20:25Z",
+   "error": null
+  },
+  {
+   "task": "build",
+   "ok": true,
+   "summary": "index.html + reports/2026/week16.html; lineup changes 1, claims 8, signals 16, accuracy weeks 15",
+   "started_utc": "2026-12-26T04:20:25Z",
+   "finished_utc": "2026-12-26T04:20:28Z",
+   "error": null
   }
  ],
  "last_run": {
   "task": "build",
   "ok": true,
   "summary": "index.html + reports/2026/week16.html; lineup changes 1, claims 8, signals 16, accuracy weeks 15",
-  "started_utc": "2026-12-26T02:49:52Z",
-  "finished_utc": "2026-12-26T02:49:56Z",
+  "started_utc": "2026-12-26T04:20:25Z",
+  "finished_utc": "2026-12-26T04:20:28Z",
   "error": null
  }
 }
