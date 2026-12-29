@@ -90,7 +90,7 @@
    "efficiency": 0.92,
    "injured_starters": [],
    "byes_next": [],
-   "proj_next": 120.63,
+   "proj_next": 120.45,
    "future_opps": [
     1,
     1,
@@ -134,7 +134,7 @@
    "trend": -0.0,
    "trend_label": "flat",
    "sos_remaining": 111.83,
-   "power": 123.3,
+   "power": 123.2,
    "power_rank": 1,
    "pf_rank": 1
   },
@@ -215,7 +215,7 @@
     }
    ],
    "byes_next": [],
-   "proj_next": 120.86,
+   "proj_next": 121.78,
    "future_opps": [
     6,
     1,
@@ -259,7 +259,7 @@
    "trend": -0.0,
    "trend_label": "flat",
    "sos_remaining": 108.82,
-   "power": 120.0,
+   "power": 120.3,
    "power_rank": 2,
    "pf_rank": 3
   },
@@ -358,7 +358,7 @@
     }
    ],
    "byes_next": [],
-   "proj_next": 122.18,
+   "proj_next": 121.71,
    "future_opps": [
     11,
     1,
@@ -402,7 +402,7 @@
    "trend": -0.1,
    "trend_label": "flat",
    "sos_remaining": 114.62,
-   "power": 118.8,
+   "power": 118.6,
    "power_rank": 3,
    "pf_rank": 4
   },
@@ -489,7 +489,7 @@
     }
    ],
    "byes_next": [],
-   "proj_next": 105.33,
+   "proj_next": 105.96,
    "future_opps": [
     7,
     1,
@@ -533,7 +533,7 @@
    "trend": 1.0,
    "trend_label": "flat",
    "sos_remaining": 113.4,
-   "power": 114.3,
+   "power": 114.5,
    "power_rank": 4,
    "pf_rank": 2
   },
@@ -614,7 +614,7 @@
     }
    ],
    "byes_next": [],
-   "proj_next": 110.43,
+   "proj_next": 110.46,
    "future_opps": [
     3,
     2,
@@ -661,6 +661,262 @@
    "power": 111.3,
    "power_rank": 5,
    "pf_rank": 5
+  },
+  {
+   "roster_id": 10,
+   "team": "Derrelick my Balls",
+   "manager": "dlamas",
+   "is_mine": false,
+   "wins": 12,
+   "losses": 16,
+   "ties": 0,
+   "h2h": "6-9",
+   "median": "6-9",
+   "allplay": "72-93",
+   "allplay_pct": 0.436,
+   "scores": [
+    106.59,
+    124.18,
+    117.54,
+    110.0,
+    102.62,
+    89.18,
+    68.62,
+    119.14,
+    89.76,
+    117.64,
+    92.46,
+    120.56,
+    63.67,
+    94.26,
+    61.11
+   ],
+   "avg": 98.49,
+   "last": 61.11,
+   "pf": 1477.33,
+   "proj_totals": [
+    96.09,
+    92.16,
+    101.35,
+    118.53,
+    104.35,
+    104.28,
+    107.36,
+    92.94,
+    100.01,
+    98.42,
+    106.37,
+    112.25,
+    96.34,
+    119.73,
+    106.86
+   ],
+   "vs_proj": -79.71,
+   "bench_left": [
+    39.22,
+    1.6,
+    38.0,
+    28.8,
+    0.0,
+    1.9,
+    21.5,
+    9.3,
+    41.03,
+    26.78,
+    3.0,
+    46.68,
+    9.98,
+    10.86,
+    21.69
+   ],
+   "efficiency": 0.84,
+   "injured_starters": [
+    {
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "status": "Questionable",
+     "body": "Hamstring"
+    },
+    {
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "status": "Questionable",
+     "body": "Knee"
+    }
+   ],
+   "byes_next": [],
+   "proj_next": 92.31,
+   "future_opps": [
+    9,
+    1,
+    1
+   ],
+   "faab_used": 200,
+   "starters_now": [
+    {
+     "name": "Patrick Mahomes",
+     "pos": "QB"
+    },
+    {
+     "name": "Bijan Robinson",
+     "pos": "RB"
+    },
+    {
+     "name": "Derrick Henry",
+     "pos": "RB"
+    },
+    {
+     "name": "Nico Collins",
+     "pos": "WR"
+    },
+    {
+     "name": "Josh Downs",
+     "pos": "WR"
+    },
+    {
+     "name": "Jonathan Taylor",
+     "pos": "RB"
+    },
+    {
+     "name": "Brock Bowers",
+     "pos": "TE"
+    },
+    {
+     "name": "MIN DEF",
+     "pos": "DEF"
+    }
+   ],
+   "trend": -2.4,
+   "trend_label": "flat",
+   "sos_remaining": 107.21,
+   "power": 96.0,
+   "power_rank": 6,
+   "pf_rank": 7
+  },
+  {
+   "roster_id": 2,
+   "team": "Amateur Hour",
+   "manager": "cjgordon819",
+   "is_mine": false,
+   "wins": 9,
+   "losses": 19,
+   "ties": 0,
+   "h2h": "6-9",
+   "median": "5-10",
+   "allplay": "62-103",
+   "allplay_pct": 0.376,
+   "scores": [
+    59.72,
+    57.72,
+    37.96,
+    114.34,
+    62.01,
+    83.15,
+    84.04,
+    129.96,
+    94.56,
+    52.32,
+    109.52,
+    105.76,
+    138.5,
+    91.94,
+    141.86
+   ],
+   "avg": 90.89,
+   "last": 141.86,
+   "pf": 1363.36,
+   "proj_totals": [
+    106.79,
+    94.32,
+    88.99,
+    78.27,
+    72.7,
+    90.71,
+    87.27,
+    92.05,
+    84.94,
+    85.26,
+    89.34,
+    88.35,
+    84.32,
+    89.55,
+    101.41
+   ],
+   "vs_proj": 29.09,
+   "bench_left": [
+    8.3,
+    11.9,
+    18.5,
+    32.72,
+    0.7,
+    4.3,
+    1.95,
+    3.1,
+    13.8,
+    3.2,
+    14.56,
+    19.06,
+    5.7,
+    7.55,
+    11.2
+   ],
+   "efficiency": 0.89,
+   "injured_starters": [
+    {
+     "name": "T.J. Hockenson",
+     "pos": "TE",
+     "status": "Questionable",
+     "body": "Chest"
+    }
+   ],
+   "byes_next": [],
+   "proj_next": 99.24,
+   "future_opps": [
+    8,
+    1,
+    1
+   ],
+   "faab_used": 184,
+   "starters_now": [
+    {
+     "name": "Cam Ward",
+     "pos": "QB"
+    },
+    {
+     "name": "Jonah Coleman",
+     "pos": "RB"
+    },
+    {
+     "name": "Sean Tucker",
+     "pos": "RB"
+    },
+    {
+     "name": "Rome Odunze",
+     "pos": "WR"
+    },
+    {
+     "name": "Tetairoa McMillan",
+     "pos": "WR"
+    },
+    {
+     "name": "Travis Etienne Jr.",
+     "pos": "RB"
+    },
+    {
+     "name": "T.J. Hockenson",
+     "pos": "TE"
+    },
+    {
+     "name": "NYG DEF",
+     "pos": "DEF"
+    }
+   ],
+   "trend": 4.8,
+   "trend_label": "rising",
+   "sos_remaining": 107.08,
+   "power": 94.2,
+   "power_rank": 7,
+   "pf_rank": 10
   },
   {
    "roster_id": 6,
@@ -751,7 +1007,7 @@
     }
    ],
    "byes_next": [],
-   "proj_next": 89.21,
+   "proj_next": 76.09,
    "future_opps": [
     12,
     1,
@@ -795,265 +1051,9 @@
    "trend": 0.0,
    "trend_label": "flat",
    "sos_remaining": 114.34,
-   "power": 97.4,
-   "power_rank": 6,
-   "pf_rank": 6
-  },
-  {
-   "roster_id": 10,
-   "team": "Derrelick my Balls",
-   "manager": "dlamas",
-   "is_mine": false,
-   "wins": 12,
-   "losses": 16,
-   "ties": 0,
-   "h2h": "6-9",
-   "median": "6-9",
-   "allplay": "72-93",
-   "allplay_pct": 0.436,
-   "scores": [
-    106.59,
-    124.18,
-    117.54,
-    110.0,
-    102.62,
-    89.18,
-    68.62,
-    119.14,
-    89.76,
-    117.64,
-    92.46,
-    120.56,
-    63.67,
-    94.26,
-    61.11
-   ],
-   "avg": 98.49,
-   "last": 61.11,
-   "pf": 1477.33,
-   "proj_totals": [
-    96.09,
-    92.16,
-    101.35,
-    118.53,
-    104.35,
-    104.28,
-    107.36,
-    92.94,
-    100.01,
-    98.42,
-    106.37,
-    112.25,
-    96.34,
-    119.73,
-    106.86
-   ],
-   "vs_proj": -79.71,
-   "bench_left": [
-    39.22,
-    1.6,
-    38.0,
-    28.8,
-    0.0,
-    1.9,
-    21.5,
-    9.3,
-    41.03,
-    26.78,
-    3.0,
-    46.68,
-    9.98,
-    10.86,
-    21.69
-   ],
-   "efficiency": 0.84,
-   "injured_starters": [
-    {
-     "name": "Patrick Mahomes",
-     "pos": "QB",
-     "status": "Questionable",
-     "body": "Hamstring"
-    },
-    {
-     "name": "Bijan Robinson",
-     "pos": "RB",
-     "status": "Questionable",
-     "body": "Knee"
-    }
-   ],
-   "byes_next": [],
-   "proj_next": 92.09,
-   "future_opps": [
-    9,
-    1,
-    1
-   ],
-   "faab_used": 200,
-   "starters_now": [
-    {
-     "name": "Patrick Mahomes",
-     "pos": "QB"
-    },
-    {
-     "name": "Bijan Robinson",
-     "pos": "RB"
-    },
-    {
-     "name": "Derrick Henry",
-     "pos": "RB"
-    },
-    {
-     "name": "Nico Collins",
-     "pos": "WR"
-    },
-    {
-     "name": "Josh Downs",
-     "pos": "WR"
-    },
-    {
-     "name": "Jonathan Taylor",
-     "pos": "RB"
-    },
-    {
-     "name": "Brock Bowers",
-     "pos": "TE"
-    },
-    {
-     "name": "MIN DEF",
-     "pos": "DEF"
-    }
-   ],
-   "trend": -2.4,
-   "trend_label": "flat",
-   "sos_remaining": 107.21,
-   "power": 95.9,
-   "power_rank": 7,
-   "pf_rank": 7
-  },
-  {
-   "roster_id": 2,
-   "team": "Amateur Hour",
-   "manager": "cjgordon819",
-   "is_mine": false,
-   "wins": 9,
-   "losses": 19,
-   "ties": 0,
-   "h2h": "6-9",
-   "median": "5-10",
-   "allplay": "62-103",
-   "allplay_pct": 0.376,
-   "scores": [
-    59.72,
-    57.72,
-    37.96,
-    114.34,
-    62.01,
-    83.15,
-    84.04,
-    129.96,
-    94.56,
-    52.32,
-    109.52,
-    105.76,
-    138.5,
-    91.94,
-    141.86
-   ],
-   "avg": 90.89,
-   "last": 141.86,
-   "pf": 1363.36,
-   "proj_totals": [
-    106.79,
-    94.32,
-    88.99,
-    78.27,
-    72.7,
-    90.71,
-    87.27,
-    92.05,
-    84.94,
-    85.26,
-    89.34,
-    88.35,
-    84.32,
-    89.55,
-    101.41
-   ],
-   "vs_proj": 29.09,
-   "bench_left": [
-    8.3,
-    11.9,
-    18.5,
-    32.72,
-    0.7,
-    4.3,
-    1.95,
-    3.1,
-    13.8,
-    3.2,
-    14.56,
-    19.06,
-    5.7,
-    7.55,
-    11.2
-   ],
-   "efficiency": 0.89,
-   "injured_starters": [
-    {
-     "name": "T.J. Hockenson",
-     "pos": "TE",
-     "status": "Questionable",
-     "body": "Chest"
-    }
-   ],
-   "byes_next": [],
-   "proj_next": 99.23,
-   "future_opps": [
-    8,
-    1,
-    1
-   ],
-   "faab_used": 184,
-   "starters_now": [
-    {
-     "name": "Cam Ward",
-     "pos": "QB"
-    },
-    {
-     "name": "Jonah Coleman",
-     "pos": "RB"
-    },
-    {
-     "name": "Sean Tucker",
-     "pos": "RB"
-    },
-    {
-     "name": "Rome Odunze",
-     "pos": "WR"
-    },
-    {
-     "name": "Tetairoa McMillan",
-     "pos": "WR"
-    },
-    {
-     "name": "Travis Etienne Jr.",
-     "pos": "RB"
-    },
-    {
-     "name": "T.J. Hockenson",
-     "pos": "TE"
-    },
-    {
-     "name": "NYG DEF",
-     "pos": "DEF"
-    }
-   ],
-   "trend": 4.8,
-   "trend_label": "rising",
-   "sos_remaining": 107.08,
-   "power": 94.2,
+   "power": 92.1,
    "power_rank": 8,
-   "pf_rank": 10
+   "pf_rank": 6
   },
   {
    "roster_id": 8,
@@ -1132,7 +1132,7 @@
     }
    ],
    "byes_next": [],
-   "proj_next": 78.46,
+   "proj_next": 78.85,
    "future_opps": [
     2,
     1,
@@ -1176,7 +1176,7 @@
    "trend": -1.2,
    "trend_label": "flat",
    "sos_remaining": 104.85,
-   "power": 89.9,
+   "power": 90.1,
    "power_rank": 9,
    "pf_rank": 9
   },
@@ -1257,7 +1257,7 @@
     }
    ],
    "byes_next": [],
-   "proj_next": 72.38,
+   "proj_next": 72.37,
    "future_opps": [
     10,
     1,
@@ -1384,7 +1384,7 @@
     }
    ],
    "byes_next": [],
-   "proj_next": 90.61,
+   "proj_next": 91.98,
    "future_opps": [
     4,
     1,
@@ -1428,7 +1428,7 @@
    "trend": -1.0,
    "trend_label": "flat",
    "sos_remaining": 102.29,
-   "power": 86.9,
+   "power": 87.5,
    "power_rank": 11,
    "pf_rank": 11
   },
@@ -1502,7 +1502,7 @@
    "efficiency": 0.85,
    "injured_starters": [],
    "byes_next": [],
-   "proj_next": 67.3,
+   "proj_next": 67.52,
    "future_opps": [
     5,
     1,
@@ -1654,7 +1654,7 @@
  ],
  "projection_source": {
   "kind": "pre-kickoff snapshot",
-  "taken_at_utc": "2026-12-26T16:46:12Z",
-  "label": "sat_late_am"
+  "taken_at_utc": "2026-12-29T00:14:38Z",
+  "label": "mon_pm"
  }
 }

@@ -5,11 +5,11 @@
  "opponent": "Amateur Hour",
  "manager": "cjgordon819",
  "roster_id": 2,
- "my_total": 88.5,
+ "my_total": 88.8,
  "opp_set_total": 92.8,
  "opp_best_total": 92.8,
  "verdict": "toss-up",
- "margin": -4.3,
+ "margin": -4.0,
  "verdict_vs_best": "toss-up",
  "opp_injured": [],
  "opp_byes": [],
@@ -17,7 +17,7 @@
   {
    "name": "Cam Ward",
    "pos": "QB",
-   "expected": 19.79,
+   "expected": 20.08,
    "injury_status": null,
    "baseline_only": false
   },
@@ -31,7 +31,7 @@
   {
    "name": "Sean Tucker",
    "pos": "RB",
-   "expected": 12.47,
+   "expected": 12.38,
    "injury_status": null,
    "baseline_only": false
   },
@@ -45,41 +45,41 @@
   {
    "name": "Tetairoa McMillan",
    "pos": "WR",
-   "expected": 12.78,
+   "expected": 12.75,
    "injury_status": null,
    "baseline_only": false
   },
   {
    "name": "Travis Etienne Jr.",
    "pos": "RB",
-   "expected": 10.06,
+   "expected": 10.02,
    "injury_status": null,
    "baseline_only": false
   },
   {
    "name": "T.J. Hockenson",
    "pos": "TE",
-   "expected": 9.22,
+   "expected": 9.14,
    "injury_status": null,
    "baseline_only": false
   },
   {
    "name": "NYG DEF",
    "pos": "DEF",
-   "expected": 5.33,
+   "expected": 5.26,
    "injury_status": null,
    "baseline_only": false
   }
  ],
- "median_total": 91.2,
+ "median_total": 91.3,
  "median_verdict": "toss-up",
- "median_margin": -2.7,
+ "median_margin": -2.5,
  "source": {
   "kind": "pre-kickoff snapshot",
-  "taken_at_utc": "2026-12-26T16:46:12Z",
-  "label": "sat_late_am"
+  "taken_at_utc": "2026-12-29T00:14:38Z",
+  "label": "mon_pm"
  },
  "opp_baseline_only": 0,
- "why": "Your recommended lineup projects 88.5; Amateur Hour's set lineup 92.8 (best possible from their roster 92.8). Margin -4.3: toss-up, with a 5-point band called a toss-up.",
+ "why": "Your recommended lineup projects 88.8; Amateur Hour's set lineup 92.8 (best possible from their roster 92.8). Margin -4.0: toss-up, with a 5-point band called a toss-up.",
  "note": "Both sides use the engine blend (0.65 x Sleeper + 0.35 x baseline, injury multipliers), so the totals are comparable. Inside +/-5 points the game is called a toss-up [Guessing]. Your own lineup still follows max expected points; the matchup does not change who you start."
 }

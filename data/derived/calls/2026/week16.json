@@ -2,7 +2,7 @@
  "week": 16,
  "first_recorded_utc": "2026-12-23T17:44:24Z",
  "source": "live build",
- "updated_utc": "2026-12-28T21:45:55Z",
+ "updated_utc": "2026-12-29T00:14:38Z",
  "start_sit": [
   {
    "type": "start_sit",
@@ -78,7 +78,9 @@
    "alt_name": "Audric Estime",
    "expected": 7.77,
    "alt_expected": 6.66,
-   "started": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-28T21:45:55Z"
   },
   {
    "type": "start_sit",
@@ -89,7 +91,9 @@
    "alt_name": "Malachi Fields",
    "expected": 8.03,
    "alt_expected": 6.61,
-   "started": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-28T21:45:55Z"
   },
   {
    "type": "start_sit",
@@ -100,7 +104,9 @@
    "alt_name": "Audric Estime",
    "expected": 7.77,
    "alt_expected": 6.66,
-   "started": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-28T21:45:55Z"
   },
   {
    "type": "start_sit",
@@ -111,7 +117,9 @@
    "alt_name": "Malachi Fields",
    "expected": 7.77,
    "alt_expected": 6.61,
-   "started": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-28T21:45:55Z"
   }
  ],
  "lineup": [
@@ -138,24 +146,27 @@
    "player_id": "7021",
    "name": "Rico Dowdle",
    "expected": 8.87,
-   "started": false,
-   "frozen": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-28T21:45:55Z"
   },
   {
    "slot": "WR",
    "player_id": "11635",
    "name": "Ladd McConkey",
    "expected": 10.9,
-   "started": false,
-   "frozen": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-28T21:45:55Z"
   },
   {
    "slot": "WR",
    "player_id": "5947",
    "name": "Jakobi Meyers",
    "expected": 8.03,
-   "started": false,
-   "frozen": false
+   "started": true,
+   "frozen": true,
+   "frozen_at_utc": "2026-12-28T21:45:55Z"
   },
   {
    "slot": "FLEX",
