@@ -1,9 +1,9 @@
 {
  "week": 16,
- "generated_at_utc": "2026-12-29T00:14:38Z",
+ "generated_at_utc": "2026-12-29T00:42:31Z",
  "source": {
   "kind": "pre-kickoff snapshot",
-  "taken_at_utc": "2026-12-29T00:14:38Z",
+  "taken_at_utc": "2026-12-29T00:42:31Z",
   "label": "mon_pm"
  },
  "lineup": [
@@ -854,7 +854,7 @@
  ],
  "expected_total": 88.8,
  "notes": [
-  "Projections are from the mon_pm snapshot taken Mon Dec 28 06:14 PM Central.",
+  "Projections are from the mon_pm snapshot taken Mon Dec 28 06:42 PM Central.",
   "13 of your players have already kicked off this week; their rows show points so far."
  ],
  "warnings": [],
